@@ -1,0 +1,16 @@
+<svg width="150" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 稀有品质边框 - 蓝色 -->
+  <defs>
+    <linearGradient id="rareGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4169E1"/>
+      <stop offset="100%" style="stop-color:#0000CD"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="140" height="190" fill="#F0F8FF" stroke="url(#rareGrad)" stroke-width="4" rx="10"/>
+  <rect x="12" y="12" width="126" height="176" fill="none" stroke="#87CEEB" stroke-width="2" rx="8"/>
+  <!-- 装饰星星 -->
+  <polygon points="15,15 17,20 22,20 18,23 20,28 15,25 10,28 12,23 8,20 13,20" fill="#4169E1"/>
+  <polygon points="135,15 137,20 142,20 138,23 140,28 135,25 130,28 132,23 128,20 133,20" fill="#4169E1"/>
+  <polygon points="15,185 17,190 22,190 18,193 20,198 15,195 10,198 12,193 8,190 13,190" fill="#4169E1"/>
+  <polygon points="135,185 137,190 142,190 138,193 140,198 135,195 130,198 132,193 128,190 133,190" fill="#4169E1"/>
+</svg>

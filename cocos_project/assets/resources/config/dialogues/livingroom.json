@@ -1,0 +1,331 @@
+{
+  "chapter_id": "livingroom",
+  "chapter_name": "客厅修罗场",
+  "description": "七大姑八大姨的连环追问",
+  "rounds": 5,
+  "relatives": [
+    {
+      "id": "aunt1",
+      "name": "大姑",
+      "avatar": "aunt1",
+      "difficulty": 2,
+      "tags": ["婚姻", "工作"]
+    },
+    {
+      "id": "aunt2", 
+      "name": "二姨",
+      "avatar": "aunt2",
+      "difficulty": 3,
+      "tags": ["收入", "房子"]
+    },
+    {
+      "id": "uncle3",
+      "name": "三舅",
+      "avatar": "uncle3",
+      "difficulty": 2,
+      "tags": ["车子", "孩子"]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "living_01",
+      "character": "大姑",
+      "text": "哎呀，小明来了！快让大姑看看，怎么又瘦了？是不是在外面吃不好啊？",
+      "mood": "关心",
+      "answers": [
+        {
+          "text": "大姑，我这是健身瘦的，现在可健康了！",
+          "effects": {"reputation": 5, "sanity": -2},
+          "next": "living_01_reply1"
+        },
+        {
+          "text": "是啊，外面工作太忙了，都没时间好好吃饭。",
+          "effects": {"reputation": -3, "sanity": -5},
+          "next": "living_01_reply2"
+        },
+        {
+          "text": "（转移话题）大姑，您这衣服真好看，在哪买的？",
+          "effects": {"reputation": 8, "sanity": 3},
+          "next": "living_01_reply3"
+        }
+      ]
+    },
+    {
+      "id": "living_01_reply1",
+      "character": "大姑",
+      "text": "健身好啊！年轻人就是要多运动。对了，有对象了吗？",
+      "mood": "八卦",
+      "answers": [
+        {
+          "text": "有了有了，过年就带回来给您看！",
+          "effects": {"reputation": 10, "sanity": -5},
+          "next": "living_02",
+          "flags": {"lies": 1}
+        },
+        {
+          "text": "还在找呢，大姑有合适的给我介绍介绍？",
+          "effects": {"reputation": 5, "sanity": -3},
+          "next": "living_02"
+        },
+        {
+          "text": "现在工作忙，暂时不考虑这些。",
+          "effects": {"reputation": -2, "sanity": 2},
+          "next": "living_02"
+        }
+      ]
+    },
+    {
+      "id": "living_01_reply2",
+      "character": "大姑",
+      "text": "哎哟，那可不行！身体是革命的本钱啊。要不要大姑给你炖点汤补补？",
+      "mood": "心疼",
+      "answers": [
+        {
+          "text": "谢谢大姑，我最爱喝您炖的汤了！",
+          "effects": {"reputation": 8, "sanity": 5},
+          "next": "living_02"
+        },
+        {
+          "text": "不用麻烦了，我挺好的。",
+          "effects": {"reputation": 0, "sanity": 0},
+          "next": "living_02"
+        }
+      ]
+    },
+    {
+      "id": "living_01_reply3",
+      "character": "大姑",
+      "text": "哈哈，你这孩子嘴真甜！这是我家闺女给我买的，可贵了！",
+      "mood": "开心",
+      "answers": [
+        {
+          "text": "表姐真孝顺，我要向她学习！",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "living_02"
+        }
+      ]
+    },
+    {
+      "id": "living_02",
+      "character": "二姨",
+      "text": "小明啊，听说你在城里工作，一个月能挣多少啊？",
+      "mood": "好奇",
+      "answers": [
+        {
+          "text": "也就够养活自己，城里开销大。",
+          "effects": {"reputation": -5, "sanity": -3},
+          "next": "living_02_reply1"
+        },
+        {
+          "text": "还行吧，比上不足比下有余。",
+          "effects": {"reputation": 3, "sanity": 0},
+          "next": "living_02_reply2"
+        },
+        {
+          "text": "（神秘一笑）二姨，咱们不谈钱，谈钱伤感情！",
+          "effects": {"reputation": 8, "sanity": 5},
+          "next": "living_02_reply3"
+        }
+      ]
+    },
+    {
+      "id": "living_02_reply1",
+      "character": "二姨",
+      "text": "哎，城里是不好混。要不要考虑回来？二姨给你介绍个工作。",
+      "mood": "同情",
+      "answers": [
+        {
+          "text": "谢谢二姨，我再打拼几年看看。",
+          "effects": {"reputation": 5, "sanity": 0},
+          "next": "living_03"
+        },
+        {
+          "text": "好啊，有合适的您跟我说！",
+          "effects": {"reputation": 8, "sanity": 3},
+          "next": "living_03"
+        }
+      ]
+    },
+    {
+      "id": "living_02_reply2",
+      "character": "二姨",
+      "text": "谦虚了不是？我听说你们这行可赚钱了。买房了吗？",
+      "mood": "追问",
+      "answers": [
+        {
+          "text": "还在攒首付呢，房价太高了。",
+          "effects": {"reputation": 3, "sanity": -3},
+          "next": "living_03"
+        },
+        {
+          "text": "买了买了，就是个小户型。",
+          "effects": {"reputation": 10, "sanity": -5},
+          "next": "living_03",
+          "flags": {"lies": 1}
+        }
+      ]
+    },
+    {
+      "id": "living_02_reply3",
+      "character": "二姨",
+      "text": "哈哈，你这孩子！那买房了吗？现在没房可不好找对象啊。",
+      "mood": "执着",
+      "answers": [
+        {
+          "text": "正在看呢，二姨有推荐的吗？",
+          "effects": {"reputation": 5, "sanity": 0},
+          "next": "living_03"
+        }
+      ]
+    },
+    {
+      "id": "living_03",
+      "character": "三舅",
+      "text": "小明，会开车了吗？现在年轻人不会开车可不行啊。",
+      "mood": "教导",
+      "answers": [
+        {
+          "text": "会开了，去年就拿到驾照了！",
+          "effects": {"reputation": 8, "sanity": 3},
+          "next": "living_03_reply1"
+        },
+        {
+          "text": "还没呢，正在学。",
+          "effects": {"reputation": 0, "sanity": 0},
+          "next": "living_03_reply2"
+        },
+        {
+          "text": "城里堵车太严重，我坐地铁更方便。",
+          "effects": {"reputation": 3, "sanity": 5},
+          "next": "living_03_reply3"
+        }
+      ]
+    },
+    {
+      "id": "living_03_reply1",
+      "character": "三舅",
+      "text": "那买车了吗？男人要有辆车才有面子！",
+      "mood": "期待",
+      "answers": [
+        {
+          "text": "买了，就是个代步车。",
+          "effects": {"reputation": 10, "sanity": -3},
+          "next": "living_04",
+          "flags": {"lies": 1}
+        },
+        {
+          "text": "还在考虑，不知道买哪款好。",
+          "effects": {"reputation": 5, "sanity": 0},
+          "next": "living_04"
+        }
+      ]
+    },
+    {
+      "id": "living_03_reply2",
+      "character": "三舅",
+      "text": "要抓紧啊！过年让你爸给你报个驾校。",
+      "mood": "催促",
+      "answers": [
+        {
+          "text": "好的三舅，过完年就去报名。",
+          "effects": {"reputation": 8, "sanity": 3},
+          "next": "living_04"
+        }
+      ]
+    },
+    {
+      "id": "living_03_reply3",
+      "character": "三舅",
+      "text": "地铁是方便，但哪有自己开车舒服？你还是太年轻，不懂。",
+      "mood": "不以为然",
+      "answers": [
+        {
+          "text": "三舅说得对，我考虑考虑。",
+          "effects": {"reputation": 5, "sanity": -2},
+          "next": "living_04"
+        }
+      ]
+    },
+    {
+      "id": "living_04",
+      "character": "大姑",
+      "text": "对了小明，你表弟明年高考，想报你们那的专业，你给参谋参谋？",
+      "mood": "求助",
+      "answers": [
+        {
+          "text": "没问题大姑，让表弟加我微信，我详细跟他说。",
+          "effects": {"reputation": 15, "sanity": -3},
+          "next": "living_04_reply1"
+        },
+        {
+          "text": "现在专业变化快，得看表弟的兴趣。",
+          "effects": {"reputation": 8, "sanity": 0},
+          "next": "living_04_reply2"
+        }
+      ]
+    },
+    {
+      "id": "living_04_reply1",
+      "character": "大姑",
+      "text": "太好了！我就知道你最有出息了，表弟跟着你准没错！",
+      "mood": "感激",
+      "answers": [
+        {
+          "text": "大姑过奖了，我一定尽力帮忙。",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "living_05"
+        }
+      ]
+    },
+    {
+      "id": "living_04_reply2",
+      "character": "大姑",
+      "text": "也是，现在时代不同了。你们年轻人想法多，多交流交流。",
+      "mood": "理解",
+      "answers": [
+        {
+          "text": "是啊，让表弟自己选，我们给建议就行。",
+          "effects": {"reputation": 8, "sanity": 8},
+          "next": "living_05"
+        }
+      ]
+    },
+    {
+      "id": "living_05",
+      "character": "二姨",
+      "text": "小明啊，你爸妈年纪也大了，你什么时候回来发展啊？",
+      "mood": "关心",
+      "answers": [
+        {
+          "text": "我也想回来，但外面机会多一些。",
+          "effects": {"reputation": 3, "sanity": -5},
+          "next": "living_ending"
+        },
+        {
+          "text": "正在考虑呢，可能过两年就回来了。",
+          "effects": {"reputation": 10, "sanity": 0},
+          "next": "living_ending",
+          "flags": {"lies": 1}
+        },
+        {
+          "text": "我打算把爸妈接到城里住。",
+          "effects": {"reputation": 15, "sanity": -8},
+          "next": "living_ending"
+        }
+      ]
+    },
+    {
+      "id": "living_ending",
+      "character": "系统",
+      "text": "客厅修罗场结束！你成功应对了七大姑八大姨的盘问。",
+      "mood": "结算",
+      "answers": [
+        {
+          "text": "继续下一章",
+          "effects": {},
+          "next": null
+        }
+      ]
+    }
+  ]
+}

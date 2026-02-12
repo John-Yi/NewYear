@@ -1,0 +1,13 @@
+<svg width="750" height="1334" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a0000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bgGrad)"/>
+  <text x="375" y="600" font-family="Arial" font-size="80" fill="#FFD700" text-anchor="middle" font-weight="bold">🧧</text>
+  <text x="375" y="700" font-family="Arial" font-size="60" fill="#FFD700" text-anchor="middle">过年模拟器</text>
+  <text x="375" y="780" font-family="Arial" font-size="30" fill="#FFA500" text-anchor="middle">Spring Festival Survivor</text>
+</svg>

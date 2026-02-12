@@ -1,0 +1,50 @@
+{
+  "name": "scene-setup",
+  "version": "1.0.0",
+  "description": "快速搭建过年模拟器场景",
+  "main": "dist/main.js",
+  "contributions": {
+    "menu": [
+      {
+        "path": "SceneSetup",
+        "label": "场景搭建工具"
+      },
+      {
+        "path": "SceneSetup/Bootstrap",
+        "label": "创建Bootstrap场景",
+        "message": "create-bootstrap"
+      },
+      {
+        "path": "SceneSetup/MainMenu",
+        "label": "创建MainMenu场景",
+        "message": "create-mainmenu"
+      },
+      {
+        "path": "SceneSetup/Gameplay",
+        "label": "创建Gameplay场景",
+        "message": "create-gameplay"
+      },
+      {
+        "path": "SceneSetup/Blessing",
+        "label": "创建BlessingSelect场景",
+        "message": "create-blessing"
+      }
+    ],
+    "messages": {
+      "create-bootstrap": {
+        "methods": ["createBootstrap"]
+      },
+      "create-mainmenu": {
+        "methods": ["createMainMenu"]
+      },
+      "create-gameplay": {
+        "methods": ["createGameplay"]
+      },
+      "create-blessing": {
+        "methods": ["createBlessingSelect"]
+      }
+    }
+  },
+  "author": "",
+  "editor": ">=3.8.0"
+}

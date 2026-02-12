@@ -1,0 +1,38 @@
+{
+  "version": "3.8.5",
+  "type": "typescript",
+  "engine": "cocos-creator",
+  "name": "spring-festival-simulator",
+  "title": "过年模拟器",
+  "description": "Spring Festival Simulator - A rogue-lite dialogue game",
+  "platform": "wechatgame",
+  "template": "empty",
+  "startScene": "db://assets/scenes/Bootstrap.scene",
+  "scenes": [
+    "db://assets/scenes/Bootstrap.scene",
+    "db://assets/scenes/MainMenu.scene",
+    "db://assets/scenes/Gameplay.scene",
+    "db://assets/scenes/BlessingSelect.scene"
+  ],
+  "preview": {
+    "width": 750,
+    "height": 1334,
+    "fitScreen": true
+  },
+  "designResolution": {
+    "width": 750,
+    "height": 1334,
+    "fitWidth": true,
+    "fitHeight": false
+  },
+  "renderPipeline": "2d",
+  "physics": {
+    "enabled": false
+  },
+  "scripting": {
+    "language": "typescript"
+  },
+  "assets": {
+    "autoRelease": false
+  }
+}

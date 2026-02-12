@@ -1,0 +1,10 @@
+<svg width="150" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 普通品质边框 - 灰色 -->
+  <rect x="5" y="5" width="140" height="190" fill="#F5F5F5" stroke="#808080" stroke-width="3" rx="10"/>
+  <rect x="10" y="10" width="130" height="180" fill="none" stroke="#A9A9A9" stroke-width="1" rx="8"/>
+  <!-- 装饰角 -->
+  <circle cx="15" cy="15" r="3" fill="#808080"/>
+  <circle cx="135" cy="15" r="3" fill="#808080"/>
+  <circle cx="15" cy="185" r="3" fill="#808080"/>
+  <circle cx="135" cy="185" r="3" fill="#808080"/>
+</svg>

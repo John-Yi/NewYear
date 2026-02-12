@@ -1,0 +1,33 @@
+{
+  "version": "3.8.5",
+  "project_type": "typescript",
+  "debug": false,
+  "data": {
+    "start_scene": "db://assets/scenes/Bootstrap.scene",
+    "scenes": [
+      "db://assets/scenes/Bootstrap.scene",
+      "db://assets/scenes/MainMenu.scene",
+      "db://assets/scenes/Gameplay.scene",
+      "db://assets/scenes/BlessingSelect.scene"
+    ],
+    "preview": {
+      "width": 750,
+      "height": 1334,
+      "fit_screen": true,
+      "use_wechat": false
+    },
+    "platform": {
+      "wechatgame": {
+        "appid": "",
+        "orientation": "portrait"
+      }
+    },
+    "renderPipeline": "2d",
+    "designResolution": {
+      "width": 750,
+      "height": 1334,
+      "fitWidth": true,
+      "fitHeight": false
+    }
+  }
+}

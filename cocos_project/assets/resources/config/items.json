@@ -1,0 +1,101 @@
+[
+  {
+    "id": "fake_partner_photo",
+    "name": "假对象照片",
+    "icon": "👫",
+    "price": 888,
+    "desc": "免疫婚恋问题，持续3回合",
+    "effect": "block_love",
+    "duration": 3,
+    "usable": true
+  },
+  {
+    "id": "fake_offer",
+    "name": "伪造Offer",
+    "icon": "📄",
+    "price": 666,
+    "desc": "面子+30，一次性",
+    "effect": "rep_up",
+    "value": 30,
+    "usable": true
+  },
+  {
+    "id": "fake_wine",
+    "name": "假茅台",
+    "icon": "🍶",
+    "price": 399,
+    "desc": "长辈好感+50，红包+200",
+    "effect": "gift",
+    "value": 50,
+    "usable": true
+  },
+  {
+    "id": "fake_call",
+    "name": "假来电",
+    "icon": "📱",
+    "price": 200,
+    "desc": "跳过当前对话",
+    "effect": "skip",
+    "usable": true
+  },
+  {
+    "id": "candy",
+    "name": "大白兔",
+    "icon": "🍬",
+    "price": 50,
+    "desc": "耐心+20",
+    "effect": "heal",
+    "value": 20,
+    "usable": true
+  },
+  {
+    "id": "mystery_seed",
+    "name": "神秘种子",
+    "icon": "🌱",
+    "price": 2024,
+    "desc": "解锁真结局线索",
+    "effect": "meta",
+    "usable": false
+  },
+  {
+    "id": "red_envelope",
+    "name": "红包炸弹",
+    "icon": "🧧",
+    "price": 500,
+    "desc": "给亲戚发红包，面子+20，红包-500",
+    "effect": "bribe",
+    "value": 20,
+    "cost": 500,
+    "usable": true
+  },
+  {
+    "id": "medical_report",
+    "name": "体检报告",
+    "icon": "📋",
+    "price": 150,
+    "desc": "结束当前对话，面子-10",
+    "effect": "force_end",
+    "value": -10,
+    "usable": true
+  },
+  {
+    "id": "melon_seeds",
+    "name": "瓜子",
+    "icon": "🥜",
+    "price": 30,
+    "desc": "跳过对话但扣面子",
+    "effect": "skip_with_cost",
+    "value": -10,
+    "usable": true
+  },
+  {
+    "id": "lucky_charm",
+    "name": "护身符",
+    "icon": "🧿",
+    "price": 128,
+    "desc": "下次回答效果+50%",
+    "effect": "boost",
+    "value": 0.5,
+    "usable": true
+  }
+]

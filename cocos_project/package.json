@@ -1,0 +1,24 @@
+{
+  "name": "spring-festival-simulator",
+  "version": "3.8.5",
+  "cocos": "3.8.5",
+  "description": "过年模拟器 - Spring Festival Simulator",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc --build",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "cocos-creator",
+    "game",
+    "wechat-minigame"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "creator": {
+    "version": "3.8.5"
+  },
+  "uuid": "1ec8baf9-5d66-4cba-8868-e83237d56e59"
+}

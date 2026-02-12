@@ -1,0 +1,15 @@
+<svg width="750" height="1334" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5DC;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bgGrad)"/>
+  <!-- 顶部装饰条 -->
+  <rect x="0" y="0" width="750" height="100" fill="#8B0000"/>
+  <rect x="0" y="100" width="750" height="5" fill="#FFD700"/>
+  <!-- 底部装饰条 -->
+  <rect x="0" y="1229" width="750" height="5" fill="#FFD700"/>
+  <rect x="0" y="1234" width="750" height="100" fill="#8B0000"/>
+</svg>

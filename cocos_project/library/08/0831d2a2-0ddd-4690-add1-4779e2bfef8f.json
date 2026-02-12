@@ -1,0 +1,266 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "bedroom",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": {
+    "chapter_id": "bedroom",
+    "chapter_name": "卧室密谈",
+    "description": "表兄弟姐妹的私密对话",
+    "rounds": 4,
+    "relatives": [
+      {
+        "id": "cousin_bro",
+        "name": "表哥",
+        "avatar": "cousin_male",
+        "difficulty": 2,
+        "tags": [
+          "工作",
+          "投资"
+        ]
+      },
+      {
+        "id": "cousin_sis",
+        "name": "表妹",
+        "avatar": "cousin_female",
+        "difficulty": 1,
+        "tags": [
+          "学习",
+          "恋爱"
+        ]
+      }
+    ],
+    "dialogues": [
+      {
+        "id": "bedroom_01",
+        "character": "表哥",
+        "text": "小明，过来抽根烟。咱们哥俩聊聊，在外面混得怎么样？",
+        "mood": "随意",
+        "answers": [
+          {
+            "text": "还行吧，就是压力大。表哥你呢？",
+            "effects": {
+              "reputation": 5,
+              "sanity": 0
+            },
+            "next": "bedroom_01_reply1"
+          },
+          {
+            "text": "我不抽烟，谢谢表哥。",
+            "effects": {
+              "reputation": 3,
+              "sanity": 3
+            },
+            "next": "bedroom_01_reply2"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_01_reply1",
+        "character": "表哥",
+        "text": "我？就那样吧。对了，听说你在搞互联网？现在不是有个什么比特币很火吗？",
+        "mood": "试探",
+        "answers": [
+          {
+            "text": "那个风险太大了，我不碰。",
+            "effects": {
+              "reputation": 8,
+              "sanity": 5
+            },
+            "next": "bedroom_02"
+          },
+          {
+            "text": "略知一二，表哥有兴趣可以研究研究。",
+            "effects": {
+              "reputation": 5,
+              "sanity": -3
+            },
+            "next": "bedroom_02"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_01_reply2",
+        "character": "表哥",
+        "text": "好习惯！现在年轻人抽烟的太多了。对了，你在外面有投资什么吗？",
+        "mood": "赞赏",
+        "answers": [
+          {
+            "text": "就买了点基金，不敢投太多。",
+            "effects": {
+              "reputation": 10,
+              "sanity": 3
+            },
+            "next": "bedroom_02"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_02",
+        "character": "表妹",
+        "text": "哥！你们在这呢！表哥，你又抽烟，小心我告诉大伯！",
+        "mood": "俏皮",
+        "answers": [
+          {
+            "text": "哈哈，表妹你还是这么机灵。",
+            "effects": {
+              "reputation": 8,
+              "sanity": 5
+            },
+            "next": "bedroom_02_reply1"
+          },
+          {
+            "text": "表妹大学快毕业了吧？",
+            "effects": {
+              "reputation": 5,
+              "sanity": 0
+            },
+            "next": "bedroom_02_reply2"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_02_reply1",
+        "character": "表妹",
+        "text": "那当然！对了小明哥，你有女朋友了吗？要不要我给你介绍？",
+        "mood": "八卦",
+        "answers": [
+          {
+            "text": "不用不用，我自己来就行。",
+            "effects": {
+              "reputation": 3,
+              "sanity": 3
+            },
+            "next": "bedroom_03"
+          },
+          {
+            "text": "好啊，表妹眼光肯定不错！",
+            "effects": {
+              "reputation": 10,
+              "sanity": -5
+            },
+            "next": "bedroom_03"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_02_reply2",
+        "character": "表妹",
+        "text": "是啊，明年就毕业了。正在愁找工作呢，哥你能帮忙内推吗？",
+        "mood": "求助",
+        "answers": [
+          {
+            "text": "没问题，简历发我邮箱。",
+            "effects": {
+              "reputation": 15,
+              "sanity": -5
+            },
+            "next": "bedroom_03"
+          },
+          {
+            "text": "现在招聘都很正规，得走流程。",
+            "effects": {
+              "reputation": 5,
+              "sanity": 0
+            },
+            "next": "bedroom_03"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_03",
+        "character": "表哥",
+        "text": "行了行了，别闹了。小明，晚上要不要去网吧开黑？咱们三排！",
+        "mood": "邀请",
+        "answers": [
+          {
+            "text": "好啊，好久没一起玩了！",
+            "effects": {
+              "reputation": 10,
+              "sanity": 10
+            },
+            "next": "bedroom_03_reply1"
+          },
+          {
+            "text": "今晚可能要陪爸妈，改天吧。",
+            "effects": {
+              "reputation": 5,
+              "sanity": 0
+            },
+            "next": "bedroom_03_reply2"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_03_reply1",
+        "character": "表哥",
+        "text": "就这么说定了！晚上10点，老地方见！",
+        "mood": "兴奋",
+        "answers": [
+          {
+            "text": "没问题，准时到！",
+            "effects": {
+              "reputation": 8,
+              "sanity": 8
+            },
+            "next": "bedroom_04"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_03_reply2",
+        "character": "表哥",
+        "text": "理解理解，难得回来一趟。那明天？",
+        "mood": "理解",
+        "answers": [
+          {
+            "text": "明天应该可以，到时候联系。",
+            "effects": {
+              "reputation": 8,
+              "sanity": 5
+            },
+            "next": "bedroom_04"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_04",
+        "character": "表妹",
+        "text": "你们就知道玩游戏！小明哥，你帮我看看这个毕业论文选题怎么样？",
+        "mood": "认真",
+        "answers": [
+          {
+            "text": "我看看...这个方向挺好的，有前景。",
+            "effects": {
+              "reputation": 10,
+              "sanity": -3
+            },
+            "next": "bedroom_ending"
+          },
+          {
+            "text": "我不太懂你们专业，得问导师。",
+            "effects": {
+              "reputation": 5,
+              "sanity": 0
+            },
+            "next": "bedroom_ending"
+          }
+        ]
+      },
+      {
+        "id": "bedroom_ending",
+        "character": "系统",
+        "text": "卧室密谈结束！你和表兄弟姐妹增进了感情。",
+        "mood": "结算",
+        "answers": [
+          {
+            "text": "准备年夜饭",
+            "effects": {},
+            "next": null
+          }
+        ]
+      }
+    ]
+  }
+}

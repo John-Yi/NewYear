@@ -1,0 +1,307 @@
+{
+  "chapter_id": "dinner",
+  "chapter_name": "年夜饭大作战",
+  "description": "全家团圆的最终考验",
+  "rounds": 6,
+  "relatives": [
+    {
+      "id": "grandpa",
+      "name": "爷爷",
+      "avatar": "grandpa",
+      "difficulty": 1,
+      "tags": ["传统", "健康"]
+    },
+    {
+      "id": "grandma",
+      "name": "奶奶",
+      "avatar": "grandma",
+      "difficulty": 1,
+      "tags": ["关心", "食物"]
+    },
+    {
+      "id": "father",
+      "name": "爸爸",
+      "avatar": "father",
+      "difficulty": 2,
+      "tags": ["期望", "事业"]
+    },
+    {
+      "id": "mother",
+      "name": "妈妈",
+      "avatar": "mother",
+      "difficulty": 2,
+      "tags": ["关心", "生活"]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dinner_01",
+      "character": "爷爷",
+      "text": "来来来，都到齐了！小明，坐爷爷旁边。这一年在外头，想家不想？",
+      "mood": "慈祥",
+      "answers": [
+        {
+          "text": "想！天天都想您和奶奶！",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "dinner_01_reply1"
+        },
+        {
+          "text": "工作忙的时候顾不上想，闲下来就想。",
+          "effects": {"reputation": 5, "sanity": 0},
+          "next": "dinner_01_reply2"
+        }
+      ]
+    },
+    {
+      "id": "dinner_01_reply1",
+      "character": "爷爷",
+      "text": "好孩子！爷爷就知道你有孝心。来，陪爷爷喝一杯！",
+      "mood": "高兴",
+      "answers": [
+        {
+          "text": "爷爷您少喝点，注意身体。",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_02"
+        },
+        {
+          "text": "好，我敬爷爷一杯！",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "dinner_02"
+        }
+      ]
+    },
+    {
+      "id": "dinner_01_reply2",
+      "character": "爷爷",
+      "text": "工作要紧，但也要常回家看看。你奶奶天天念叨你。",
+      "mood": "理解",
+      "answers": [
+        {
+          "text": "以后我一定常回来。",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "dinner_02"
+        }
+      ]
+    },
+    {
+      "id": "dinner_02",
+      "character": "奶奶",
+      "text": "小明，多吃点！看你瘦的，奶奶心疼。这个红烧肉是你最爱吃的。",
+      "mood": "心疼",
+      "answers": [
+        {
+          "text": "奶奶做的红烧肉最好吃了！",
+          "effects": {"reputation": 10, "sanity": 8},
+          "next": "dinner_02_reply1"
+        },
+        {
+          "text": "奶奶您也吃，别光给我夹菜。",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_02_reply2"
+        }
+      ]
+    },
+    {
+      "id": "dinner_02_reply1",
+      "character": "奶奶",
+      "text": "好吃就多吃点！锅里还有呢，管够！",
+      "mood": "满足",
+      "answers": [
+        {
+          "text": "谢谢奶奶，我都快吃不下了。",
+          "effects": {"reputation": 8, "sanity": 5},
+          "next": "dinner_03"
+        }
+      ]
+    },
+    {
+      "id": "dinner_02_reply2",
+      "character": "奶奶",
+      "text": "奶奶不饿，看着你吃就高兴。你小时候最爱吃这个了。",
+      "mood": "回忆",
+      "answers": [
+        {
+          "text": "那时候不懂事，老惹您生气。",
+          "effects": {"reputation": 10, "sanity": 8},
+          "next": "dinner_03"
+        }
+      ]
+    },
+    {
+      "id": "dinner_03",
+      "character": "爸爸",
+      "text": "小明，爸跟你说几句。在外面工作，要踏实，别想着走捷径。",
+      "mood": "严肃",
+      "answers": [
+        {
+          "text": "爸，我知道，您放心。",
+          "effects": {"reputation": 10, "sanity": 5},
+          "next": "dinner_03_reply1"
+        },
+        {
+          "text": "爸，我一直很努力，领导都很认可我。",
+          "effects": {"reputation": 15, "sanity": 0},
+          "next": "dinner_03_reply2"
+        }
+      ]
+    },
+    {
+      "id": "dinner_03_reply1",
+      "character": "爸爸",
+      "text": "知道就好。爸不求你大富大贵，就希望你平平安安。",
+      "mood": "欣慰",
+      "answers": [
+        {
+          "text": "我会照顾好自己的，爸您也是。",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_04"
+        }
+      ]
+    },
+    {
+      "id": "dinner_03_reply2",
+      "character": "爸爸",
+      "text": "那就好！年轻人要有上进心，但也要脚踏实地。",
+      "mood": "鼓励",
+      "answers": [
+        {
+          "text": "我明白，谢谢爸的教导。",
+          "effects": {"reputation": 12, "sanity": 5},
+          "next": "dinner_04"
+        }
+      ]
+    },
+    {
+      "id": "dinner_04",
+      "character": "妈妈",
+      "text": "行了行了，大过年的别说教了。小明，妈给你织了件毛衣，试试合不合身。",
+      "mood": "温柔",
+      "answers": [
+        {
+          "text": "妈，您眼睛不好，别老织毛衣了。",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_04_reply1"
+        },
+        {
+          "text": "谢谢妈，我现在就试试！",
+          "effects": {"reputation": 12, "sanity": 8},
+          "next": "dinner_04_reply2"
+        }
+      ]
+    },
+    {
+      "id": "dinner_04_reply1",
+      "character": "妈妈",
+      "text": "没事，妈高兴。你穿着暖和，妈就满足了。",
+      "mood": "感动",
+      "answers": [
+        {
+          "text": "妈...（眼眶湿润）",
+          "effects": {"reputation": 20, "sanity": 15},
+          "next": "dinner_05"
+        }
+      ]
+    },
+    {
+      "id": "dinner_04_reply2",
+      "character": "妈妈",
+      "text": "合身就好！妈还怕你长胖了穿不下呢。",
+      "mood": "开心",
+      "answers": [
+        {
+          "text": "妈织的肯定合身，我天天穿着！",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_05"
+        }
+      ]
+    },
+    {
+      "id": "dinner_05",
+      "character": "爷爷",
+      "text": "好了好了，咱们全家举杯！祝小明新的一年工作顺利，早点找个对象！",
+      "mood": "祝福",
+      "answers": [
+        {
+          "text": "谢谢爷爷！也祝爷爷奶奶身体健康，长命百岁！",
+          "effects": {"reputation": 20, "sanity": 15},
+          "next": "dinner_05_reply1"
+        },
+        {
+          "text": "爷爷，对象的事我会努力的！",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_05_reply2"
+        }
+      ]
+    },
+    {
+      "id": "dinner_05_reply1",
+      "character": "爷爷",
+      "text": "好！好！咱们全家都健康平安！",
+      "mood": "激动",
+      "answers": [
+        {
+          "text": "干杯！",
+          "effects": {"reputation": 15, "sanity": 10},
+          "next": "dinner_06"
+        }
+      ]
+    },
+    {
+      "id": "dinner_05_reply2",
+      "character": "爷爷",
+      "text": "哈哈，爷爷等着喝你的喜酒呢！",
+      "mood": "期待",
+      "answers": [
+        {
+          "text": "一定一定，到时候请您坐主桌！",
+          "effects": {"reputation": 20, "sanity": 10},
+          "next": "dinner_06"
+        }
+      ]
+    },
+    {
+      "id": "dinner_06",
+      "character": "系统",
+      "text": "年夜饭吃完了，红包也收了不少。这个年，你过得怎么样？",
+      "mood": "结算",
+      "answers": [
+        {
+          "text": "虽然累，但很温暖。（完美结局）",
+          "effects": {"reputation": 30, "sanity": 20},
+          "next": "dinner_perfect"
+        },
+        {
+          "text": "明年还是找个借口不回来了...（遗憾结局）",
+          "effects": {"reputation": -10, "sanity": -20},
+          "next": "dinner_bad"
+        }
+      ]
+    },
+    {
+      "id": "dinner_perfect",
+      "character": "系统",
+      "text": "🏆 完美结局：你成功应对了所有亲戚，收获了满满的亲情和红包！",
+      "mood": "完美",
+      "answers": [
+        {
+          "text": "游戏结束",
+          "effects": {},
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "dinner_bad",
+      "character": "系统",
+      "text": "😔 遗憾结局：你度过了艰难的一个年，但也许明年会更好？",
+      "mood": "遗憾",
+      "answers": [
+        {
+          "text": "重新开始",
+          "effects": {},
+          "next": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "village",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": {
+    "chapterId": "village",
+    "chapterName": "村口遭遇战",
+    "difficulty": "easy",
+    "relatives": [
+      {
+        "id": "aunt_wang",
+        "name": "王姨妈",
+        "type": "investigator",
+        "avatar": "characters/aunt_wang",
+        "dialogues": [
+          {
+            "id": "aunt_01_greeting",
+            "relativeId": "aunt_wang",
+            "question": "哎呀，小王回来了！让姨妈看看，是不是瘦了？工作太辛苦了吧？",
+            "tags": [
+              "greeting",
+              "concern"
+            ],
+            "difficulty": 1,
+            "pressureCost": 5,
+            "answers": [
+              {
+                "id": "a1_polite",
+                "text": "姨妈好！最近工作确实有点忙，但挺充实的",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a1_deflect",
+                "text": "在健身呢，姨妈您身体还好吧？血压稳定吗？",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "a1_escape",
+                "text": "（假装接电话）喂？什么？我马上来！",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              }
+            ]
+          },
+          {
+            "id": "aunt_02_salary",
+            "relativeId": "aunt_wang",
+            "question": "工资涨了吗？现在一个月挣多少钱啊？年终奖发了多少？",
+            "tags": [
+              "salary",
+              "privacy"
+            ],
+            "difficulty": 2,
+            "pressureCost": 10,
+            "answers": [
+              {
+                "id": "a2_honest",
+                "text": "如实回答：月薪8000，年终奖2个月",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0,
+                  "nextDialogueId": "aunt_03_comparison"
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a2_vague",
+                "text": "糊弄学：够花，够花，现在物价挺高的",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "a2_deflection",
+                "text": "【太极宗师】反问：阿姨您退休金多少？听说现在涨了不少？",
+                "requiredBlessing": "master_of_deflection",
+                "outcomes": {
+                  "reputationDelta": 15,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 100,
+                  "triggerEvent": "relative_counter_attack"
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "a2_tech",
+                "text": "【赛博祭司】我在做AI大模型，您听说过ChatGPT吗？",
+                "requiredBlessing": "tech_priest",
+                "outcomes": {
+                  "reputationDelta": 20,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 200
+                },
+                "tag": "trick"
+              }
+            ]
+          },
+          {
+            "id": "aunt_03_comparison",
+            "relativeId": "aunt_wang",
+            "question": "你表哥在国企，一个月一万多呢！还有五险一金！你要多向他学习！",
+            "tags": [
+              "comparison",
+              "pressure"
+            ],
+            "difficulty": 3,
+            "pressureCost": 15,
+            "answers": [
+              {
+                "id": "a3_agree",
+                "text": "是是是，表哥确实厉害，我会努力的",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -10,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a3_fight",
+                "text": "【战斗】各有各的活法，我觉得现在挺好的",
+                "outcomes": {
+                  "reputationDelta": -10,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              },
+              {
+                "id": "a3_humble",
+                "text": "表哥确实优秀，我还在学习阶段",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 50
+                },
+                "tag": "honest"
+              }
+            ]
+          },
+          {
+            "id": "aunt_04_marriage",
+            "relativeId": "aunt_wang",
+            "question": "有对象了吗？什么时候结婚？姨妈给你介绍一个？",
+            "tags": [
+              "marriage",
+              "pressure"
+            ],
+            "difficulty": 2,
+            "pressureCost": 12,
+            "answers": [
+              {
+                "id": "a4_vague",
+                "text": "还在找呢，缘分没到",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": -8,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a4_photo",
+                "text": "（掏出假照片）已经有对象了，在外地工作",
+                "outcomes": {
+                  "reputationDelta": 15,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "a4_deflect",
+                "text": "【太极宗师】表弟不是也没对象吗？您先操心他吧",
+                "requiredBlessing": "master_of_deflection",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0,
+                  "triggerEvent": "shift_attention"
+                },
+                "tag": "trick"
+              }
+            ]
+          },
+          {
+            "id": "aunt_05_child",
+            "relativeId": "aunt_wang",
+            "question": "什么时候要孩子啊？趁年轻赶紧生，你爸妈等着抱孙子呢！",
+            "tags": [
+              "child",
+              "family"
+            ],
+            "difficulty": 3,
+            "pressureCost": 15,
+            "answers": [
+              {
+                "id": "a5_plan",
+                "text": "在计划中，顺其自然",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a5_busy",
+                "text": "现在工作太忙了，等稳定下来再说",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "a5_fight",
+                "text": "【战斗】您先给我找个对象再说孩子的事？",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": 10,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "neighbor_li",
+        "name": "李大妈",
+        "type": "gossip",
+        "avatar": "characters/neighbor_li",
+        "dialogues": [
+          {
+            "id": "neighbor_01_gossip",
+            "relativeId": "neighbor_li",
+            "question": "听说你在大城市工作？买房了吗？车子买了什么牌子的？",
+            "tags": [
+              "property",
+              "status"
+            ],
+            "difficulty": 2,
+            "pressureCost": 8,
+            "answers": [
+              {
+                "id": "n1_truth",
+                "text": "还在租房呢，车子也没买",
+                "outcomes": {
+                  "reputationDelta": -10,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "n1_exaggerate",
+                "text": "在看房了，准备买套大的",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -8,
+                  "redPacketDelta": 0
+                },
+                "tag": "lie"
+              },
+              {
+                "id": "n1_deflect",
+                "text": "李大妈，您儿子不是也在北京吗？他买房了吗？",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              }
+            ]
+          },
+          {
+            "id": "neighbor_02_weight",
+            "relativeId": "neighbor_li",
+            "question": "哎呀，你怎么胖/瘦了这么多？是不是在外面吃不好/压力太大？",
+            "tags": [
+              "appearance",
+              "concern"
+            ],
+            "difficulty": 1,
+            "pressureCost": 5,
+            "answers": [
+              {
+                "id": "n2_thanks",
+                "text": "谢谢关心，最近确实有点忙",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "n2_diet",
+                "text": "最近在健身/减肥，效果还不错吧？",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "n2_change",
+                "text": "是吗？我没注意呢，可能最近作息不规律",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              }
+            ]
+          },
+          {
+            "id": "neighbor_03_gossip",
+            "relativeId": "neighbor_li",
+            "question": "听说隔壁老张家的儿子年薪50万！还在深圳买了房！你认识他不？",
+            "tags": [
+              "gossip",
+              "comparison"
+            ],
+            "difficulty": 2,
+            "pressureCost": 10,
+            "answers": [
+              {
+                "id": "n3_polite",
+                "text": "是吗？那挺厉害的，恭喜他",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "n3_deflect",
+                "text": "每个人情况不一样，我不太在意这些",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "n3_fight",
+                "text": "【战斗】您这么关心他，让他给您养老吧",
+                "outcomes": {
+                  "reputationDelta": -15,
+                  "sanityDelta": 15,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uncle_zhang",
+        "name": "张叔叔",
+        "type": "advisor",
+        "avatar": "characters/uncle_zhang",
+        "dialogues": [
+          {
+            "id": "uncle_01_job",
+            "relativeId": "uncle_zhang",
+            "question": "你现在做什么工作？稳定吗？要不要考个公务员？",
+            "tags": [
+              "job",
+              "career"
+            ],
+            "difficulty": 2,
+            "pressureCost": 10,
+            "answers": [
+              {
+                "id": "u1_explain",
+                "text": "在互联网公司，做技术/产品/运营",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "u1_consider",
+                "text": "在考虑呢，明年准备考",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -8,
+                  "redPacketDelta": 0
+                },
+                "tag": "lie"
+              },
+              {
+                "id": "u1_proud",
+                "text": "我现在年薪30万，比公务员高多了",
+                "outcomes": {
+                  "reputationDelta": 15,
+                  "sanityDelta": -10,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              }
+            ]
+          },
+          {
+            "id": "uncle_02_education",
+            "relativeId": "uncle_zhang",
+            "question": "要不要继续深造？读个研究生或者考个证？",
+            "tags": [
+              "education",
+              "future"
+            ],
+            "difficulty": 2,
+            "pressureCost": 8,
+            "answers": [
+              {
+                "id": "u2_plan",
+                "text": "有这个打算，正在准备",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "u2_work",
+                "text": "现在工作太忙了，暂时没精力",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "u2_fight",
+                "text": "【战斗】您当年怎么没读研究生？",
+                "outcomes": {
+                  "reputationDelta": -10,
+                  "sanityDelta": 10,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              }
+            ]
+          },
+          {
+            "id": "uncle_03_hometown",
+            "relativeId": "uncle_zhang",
+            "question": "在外面混不下去就回来吧，家里至少有口饭吃",
+            "tags": [
+              "hometown",
+              "concern"
+            ],
+            "difficulty": 1,
+            "pressureCost": 5,
+            "answers": [
+              {
+                "id": "u3_thanks",
+                "text": "谢谢叔叔关心，我在外面挺好的",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "u3_consider",
+                "text": "会考虑的，等过几年再说",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "u3_fight",
+                "text": "【战斗】我在外面年薪几十万，回来干什么？",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cousin_xiao",
+        "name": "小表弟",
+        "type": "competitor",
+        "avatar": "characters/cousin_xiao",
+        "dialogues": [
+          {
+            "id": "cousin_01_redpacket",
+            "relativeId": "cousin_xiao",
+            "question": "哥，新年快乐！红包呢？",
+            "tags": [
+              "redpacket",
+              "money"
+            ],
+            "difficulty": 1,
+            "pressureCost": 3,
+            "answers": [
+              {
+                "id": "c1_give",
+                "text": "给，500块，拿去买糖吃",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 0,
+                  "redPacketDelta": -500
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "c1_bargain",
+                "text": "叫声好听的再给",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": 0,
+                  "redPacketDelta": -200
+                },
+                "tag": "trick"
+              },
+              {
+                "id": "c1_refuse",
+                "text": "【战斗】你工作了该你给我红包",
+                "outcomes": {
+                  "reputationDelta": -5,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0
+                },
+                "tag": "fight"
+              }
+            ]
+          },
+          {
+            "id": "cousin_02_game",
+            "relativeId": "cousin_xiao",
+            "question": "哥，你玩王者荣耀吗？什么段位了？",
+            "tags": [
+              "game",
+              "hobby"
+            ],
+            "difficulty": 1,
+            "pressureCost": 2,
+            "answers": [
+              {
+                "id": "c2_truth",
+                "text": "偶尔玩，钻石段位",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "c2_lie",
+                "text": "王者50星，随便打打",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -3,
+                  "redPacketDelta": 0
+                },
+                "tag": "lie"
+              },
+              {
+                "id": "c2_deny",
+                "text": "不玩游戏，太幼稚了",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              }
+            ]
+          },
+          {
+            "id": "cousin_03_car",
+            "relativeId": "cousin_xiao",
+            "question": "哥，你开车回来的吗？什么车啊？多少钱？",
+            "tags": [
+              "car",
+              "status"
+            ],
+            "difficulty": 2,
+            "pressureCost": 8,
+            "answers": [
+              {
+                "id": "c3_truth",
+                "text": "坐地铁回来的，环保",
+                "outcomes": {
+                  "reputationDelta": 0,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 0
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "c3_lie",
+                "text": "【谎言】宝马，停在村口了",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": -5,
+                  "redPacketDelta": 0
+                },
+                "tag": "lie"
+              },
+              {
+                "id": "c3_reverse",
+                "text": "你呢？考驾照了吗？",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 0
+                },
+                "tag": "trick"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grandpa",
+        "name": "爷爷",
+        "type": "elder",
+        "avatar": "characters/grandpa",
+        "dialogues": [
+          {
+            "id": "grandpa_01_health",
+            "relativeId": "grandpa",
+            "question": "孙子啊，在外面要注意身体，别太累了",
+            "tags": [
+              "health",
+              "concern"
+            ],
+            "difficulty": 1,
+            "pressureCost": 2,
+            "answers": [
+              {
+                "id": "g1_thanks",
+                "text": "爷爷放心，我会注意的",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 100
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "g1_promise",
+                "text": "嗯，我每周都锻炼，身体挺好的",
+                "outcomes": {
+                  "reputationDelta": 5,
+                  "sanityDelta": 0,
+                  "redPacketDelta": 50
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "g1_hug",
+                "text": "（给爷爷一个拥抱）爷爷您也要注意身体",
+                "outcomes": {
+                  "reputationDelta": 15,
+                  "sanityDelta": 10,
+                  "redPacketDelta": 200
+                },
+                "tag": "honest"
+              }
+            ]
+          },
+          {
+            "id": "grandpa_02_memory",
+            "relativeId": "grandpa",
+            "question": "还记得你小时候吗？经常在我这儿玩，一眨眼都这么大了",
+            "tags": [
+              "memory",
+              "emotion"
+            ],
+            "difficulty": 1,
+            "pressureCost": 3,
+            "answers": [
+              {
+                "id": "g2_remember",
+                "text": "当然记得，那时候最开心了",
+                "outcomes": {
+                  "reputationDelta": 10,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 100
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "g2_story",
+                "text": "记得您给我讲故事，教我下棋",
+                "outcomes": {
+                  "reputationDelta": 15,
+                  "sanityDelta": 5,
+                  "redPacketDelta": 150
+                },
+                "tag": "honest"
+              },
+              {
+                "id": "g2_emotional",
+                "text": "爷爷，我好想您...",
+                "outcomes": {
+                  "reputationDelta": 20,
+                  "sanityDelta": 10,
+                  "redPacketDelta": 300
+                },
+                "tag": "honest"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

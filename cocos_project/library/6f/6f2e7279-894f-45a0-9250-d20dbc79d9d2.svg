@@ -1,0 +1,9 @@
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- 理智图标 - 大脑 -->
+  <ellipse cx="32" cy="35" rx="25" ry="22" fill="#E6E6FA" stroke="#9370DB" stroke-width="2"/>
+  <!-- 大脑纹理 -->
+  <path d="M 20 30 Q 32 25 44 30" stroke="#9370DB" stroke-width="2" fill="none"/>
+  <path d="M 18 38 Q 32 33 46 38" stroke="#9370DB" stroke-width="2" fill="none"/>
+  <!-- 闪电符号 -->
+  <polygon points="35,15 28,30 33,30 30,45 42,28 36,28" fill="#FFD700" stroke="#FFA500" stroke-width="1"/>
+</svg>

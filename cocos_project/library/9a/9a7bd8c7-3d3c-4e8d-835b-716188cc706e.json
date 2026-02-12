@@ -1,0 +1,117 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "blessings",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": [
+    {
+      "id": "sweet_talker",
+      "name": "嘴甜王者",
+      "desc": "所有回答+20%好感，但红包-30%",
+      "rarity": "rare",
+      "effects": {
+        "statModifier": {
+          "charm": 0.2,
+          "redPacketMultiplier": 0.7,
+          "reputationMod": 1.2
+        }
+      }
+    },
+    {
+      "id": "master_of_deflection",
+      "name": "太极宗师",
+      "desc": "解锁转移话题选项，50%概率让亲戚互攻",
+      "rarity": "epic",
+      "effects": {
+        "unlockSkill": [
+          "deflection"
+        ],
+        "immuneTags": [
+          "salary",
+          "marriage"
+        ]
+      }
+    },
+    {
+      "id": "calm_mind",
+      "name": "佛系青年",
+      "desc": "耐心消耗-30%，恢复+20%",
+      "rarity": "rare",
+      "effects": {
+        "statModifier": {
+          "sanityMod": 0.7
+        }
+      }
+    },
+    {
+      "id": "rich_start",
+      "name": "带资进组",
+      "desc": "开局+1000红包，可购买高级道具",
+      "rarity": "rare",
+      "effects": {
+        "startStats": {
+          "redPacket": 1000
+        }
+      }
+    },
+    {
+      "id": "trick_master",
+      "name": "糊弄学大师",
+      "desc": "解锁\"糊弄\"选项，大概率免疫伤害",
+      "rarity": "epic",
+      "effects": {
+        "unlockSkill": [
+          "trick"
+        ],
+        "immuneTags": [
+          "pressure"
+        ]
+      }
+    },
+    {
+      "id": "tech_priest",
+      "name": "赛博祭司",
+      "desc": "工作类问题必定完美回答",
+      "rarity": "legendary",
+      "effects": {
+        "unlockSkill": [
+          "tech_answer"
+        ],
+        "immuneTags": [
+          "work",
+          "salary"
+        ]
+      }
+    },
+    {
+      "id": "fighter",
+      "name": "战斗狂人",
+      "desc": "可怼亲戚，高风险高回报",
+      "rarity": "epic",
+      "effects": {
+        "unlockSkill": [
+          "fight_back"
+        ],
+        "statModifier": {
+          "reputationMod": 0.8,
+          "sanityMod": 1.5
+        }
+      }
+    },
+    {
+      "id": "smooth_operator",
+      "name": "社交牛逼症",
+      "desc": "开局+20面子，所有社交选项+10",
+      "rarity": "rare",
+      "effects": {
+        "startStats": {
+          "reputation": 20
+        },
+        "statModifier": {
+          "reputationMod": 1.1
+        }
+      }
+    }
+  ]
+}

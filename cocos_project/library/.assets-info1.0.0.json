@@ -1,0 +1,3381 @@
+{
+  "version": "1.0.0",
+  "map": {
+    "G:\\过年模拟器\\cocos_project\\assets\\resources": {
+      "time": 1770865281592.3513,
+      "uuid": "d8d749ed-beb0-43df-a69d-a6c8ce175207"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes": {
+      "time": 1770804154496.6067,
+      "uuid": "9a100943-7e35-47ad-afa7-98ffe0aee003"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts": {
+      "time": 1770807503445.2898,
+      "uuid": "b05d00b0-731b-4175-bd0e-ded89136297c"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config": {
+      "time": 1770804154497.5898,
+      "uuid": "fb02df1a-2444-4b4f-8fec-1943aa95d73b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs": {
+      "time": 1770804140936.8342,
+      "uuid": "fb64871e-633b-46df-b762-09bc2edeb756"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core": {
+      "time": 1770812812562.485,
+      "uuid": "b3617486-007e-4d55-867b-f026453c33fa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay": {
+      "time": 1770804140950.541,
+      "uuid": "1048fa6d-b7d7-47a2-88e4-bbf1e910447c"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui": {
+      "time": 1770815994338.845,
+      "uuid": "00b6067d-a056-46d4-a699-9a601c67ff76"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\utils": {
+      "time": 1770804140961.3335,
+      "uuid": "f8aa609c-e97e-4ea3-8b68-28cdcc787ac3"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues": {
+      "time": 1770805478270.124,
+      "uuid": "f56c6dc5-1639-4e2a-8d26-dc3a0b5a8091"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\effects": {
+      "time": 1770798918515.1506,
+      "uuid": "839eb595-6841-479e-87ba-eca0a648765e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\relatives": {
+      "time": 1770798918514.1633,
+      "uuid": "8c168b30-e852-4152-aca8-754b9dddf8b5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\ui": {
+      "time": 1770798918514.1633,
+      "uuid": "61436ab2-362c-45f4-bc8e-3ea3a5339c66"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\Bootstrap.ts": {
+      "time": 1770800954395.088,
+      "uuid": "efd5b77c-0d87-4a31-90f8-296127625989"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\EventBus.ts": {
+      "time": 1770798936816.2627,
+      "uuid": "a3966c06-ebdb-4993-abac-7a6508841629"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\SaveManager.ts": {
+      "time": 1770799026030.5088,
+      "uuid": "66ab0f50-5441-4564-80bc-e3eb6e83463f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\ShareManager.ts": {
+      "time": 1770800101228.164,
+      "uuid": "c31bc2e7-a0c1-4e67-833d-71f03a79f74e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\WechatAdapter.ts": {
+      "time": 1770800189685.1982,
+      "uuid": "49aca215-bcc3-44ea-aebe-a879dc1ca3f3"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\BlessingManager.ts": {
+      "time": 1770799125357.756,
+      "uuid": "8b6d8c6d-6372-4bce-a72f-ba1b3c090394"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\DialogueSystem.ts": {
+      "time": 1770818307896.565,
+      "uuid": "95e9d172-5435-469f-a2c4-3b584b57bf12"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\DifficultyDirector.ts": {
+      "time": 1770799173578.2769,
+      "uuid": "3813efac-b1eb-4435-b4ed-f355b2f8fa4a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\GameContext.ts": {
+      "time": 1770812246138.2122,
+      "uuid": "8b73924b-2182-4b84-995e-baab1834a39b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\PlayerStats.ts": {
+      "time": 1770798964088.235,
+      "uuid": "8276f7e4-a203-4fe7-ba20-69b2283a89bd"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\BlessingSelect.ts": {
+      "time": 1770800784849.6987,
+      "uuid": "9abb3585-3b08-4606-97bd-1b1087cb97bb"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\DialoguePanel.ts": {
+      "time": 1770865606648.0437,
+      "uuid": "891277d6-aa91-4798-a33d-ac03d858f204"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\GameplayController.ts": {
+      "time": 1770814480138.5017,
+      "uuid": "eb51b03f-35b3-412b-a029-1847c5c4c420"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\MainMenu.ts": {
+      "time": 1770801079619.9868,
+      "uuid": "260c41c6-d93f-4773-ab91-e0b96a476d60"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\ResultPanel.ts": {
+      "time": 1770801187315.3477,
+      "uuid": "a68954c2-6f05-452d-be7e-ad9c67b4e824"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\ShopPanel.ts": {
+      "time": 1770800693745.434,
+      "uuid": "026e5d91-f53d-4ef4-aab3-17042c2d7ff9"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\UIManager.ts": {
+      "time": 1770818871081.0403,
+      "uuid": "5a321a18-0cd6-466a-af2e-07d69de75975"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\utils\\ShareExample.ts": {
+      "time": 1770800249853.0276,
+      "uuid": "a91d63fe-0b6f-437a-86d0-24b39f37080f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources.meta": {
+      "time": 1770804140964.8115
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes.meta": {
+      "time": 1770804140965.8003
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts.meta": {
+      "time": 1770804140966.778
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config.meta": {
+      "time": 1770804140969.2659
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs.meta": {
+      "time": 1770804140973.917
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core.meta": {
+      "time": 1770804140975.8704
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay.meta": {
+      "time": 1770804140977.825
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui.meta": {
+      "time": 1770804140980.945
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\utils.meta": {
+      "time": 1770804140981.9229
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues.meta": {
+      "time": 1770804140993.438
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\effects.meta": {
+      "time": 1770804140996.412
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\relatives.meta": {
+      "time": 1770804140998.3599
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\prefabs\\ui.meta": {
+      "time": 1770804141000.9397
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\Bootstrap.ts.meta": {
+      "time": 1770804141007.8857
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\EventBus.ts.meta": {
+      "time": 1770804141009.3965
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\SaveManager.ts.meta": {
+      "time": 1770804141010.574
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\ShareManager.ts.meta": {
+      "time": 1770804141011.56
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\WechatAdapter.ts.meta": {
+      "time": 1770804141011.56
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\BlessingManager.ts.meta": {
+      "time": 1770804141021.0298
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\DialogueSystem.ts.meta": {
+      "time": 1770804141022.0156
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\DifficultyDirector.ts.meta": {
+      "time": 1770804141023.5244
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\GameContext.ts.meta": {
+      "time": 1770804141024.5122
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\gameplay\\PlayerStats.ts.meta": {
+      "time": 1770804141025.4922
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\BlessingSelect.ts.meta": {
+      "time": 1770804141030.972
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\DialoguePanel.ts.meta": {
+      "time": 1770804141032.4832
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\GameplayController.ts.meta": {
+      "time": 1770804141034.104
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\MainMenu.ts.meta": {
+      "time": 1770804141035.0886
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\ResultPanel.ts.meta": {
+      "time": 1770804141037.2175
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\ShopPanel.ts.meta": {
+      "time": 1770804141041.1785
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\UIManager.ts.meta": {
+      "time": 1770804141043.659
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\utils\\ShareExample.ts.meta": {
+      "time": 1770804141044.8147
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\BlessingSelect.scene": {
+      "time": 1770804154545.8872,
+      "uuid": "94b606ab-cf8f-4d59-a928-90f3e2d583a2"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\Bootstrap.scene": {
+      "time": 1770812864498.1658,
+      "uuid": "dbb86198-a623-4705-ae04-5f78c91c17bd"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\Gameplay.scene": {
+      "time": 1770816070956.716,
+      "uuid": "fb3774b4-af33-410f-b97c-58c8fa03db11"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\MainMenu.scene": {
+      "time": 1770812901364.3955,
+      "uuid": "bd2e373c-e6b6-4410-ac6e-e620bc0596ce"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\blessings.json": {
+      "time": 1770799344685.5088,
+      "uuid": "9a7bd8c7-3d3c-4e8d-835b-716188cc706e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\items.json": {
+      "time": 1770799366794.6306,
+      "uuid": "200134ce-f0d1-4f0d-a189-dabc410bafd6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\village.json": {
+      "time": 1770818174644.465,
+      "uuid": "7edc41fe-2f08-4895-a54c-4e66f0ab1f2a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\blessings.json.meta": {
+      "time": 1770804154547.8398
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\Gameplay.scene.meta": {
+      "time": 1770804154566.8389
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\MainMenu.scene.meta": {
+      "time": 1770804154593.2217
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\BlessingSelect.scene.meta": {
+      "time": 1770804154596.312
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scenes\\Bootstrap.scene.meta": {
+      "time": 1770804154598.2676
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\items.json.meta": {
+      "time": 1770804154604.3784
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\village.json.meta": {
+      "time": 1770804154606.9497
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\bedroom.json": {
+      "time": 1770804354636.2712,
+      "uuid": "0831d2a2-0ddd-4690-add1-4779e2bfef8f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\dinner.json": {
+      "time": 1770804434699.4363,
+      "uuid": "47c79650-4499-408c-ae3c-bdc0106e64e1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\livingroom.json": {
+      "time": 1770804307805.8816,
+      "uuid": "1328e53a-dbc2-4df2-8094-a755b5dfa751"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\bedroom.json.meta": {
+      "time": 1770805478360.1123
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\dinner.json.meta": {
+      "time": 1770805478362.1016
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\config\\dialogues\\livingroom.json.meta": {
+      "time": 1770805478365.5754
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor.meta": {
+      "time": 1770807503462.0837
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor\\SceneSetup.ts.meta": {
+      "time": 1770807503464.0356
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor": {
+      "time": 1770808773192.8948,
+      "uuid": "ecfd33f3-4b30-4c09-897f-8b1f40066fc0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor\\SceneSetup.ts": {
+      "time": 1770806582392.1677,
+      "uuid": "b286ca22-6969-4e26-adf8-bacd115eca2e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor\\EditorSceneSetup.ts.meta": {
+      "time": 1770808773206.7185
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\editor\\EditorSceneSetup.ts": {
+      "time": 1770810966543.3,
+      "uuid": "b4de8614-b0e3-4f53-a8e6-aff2ab9fae46"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\BootstrapSimple.ts.meta": {
+      "time": 1770812812575.9639
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\MainMenuSimple.ts.meta": {
+      "time": 1770812812577.9287
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\core\\BootstrapSimple.ts": {
+      "time": 1770813900525.7886,
+      "uuid": "939a29a8-ebfe-4a3f-9db8-8a8766eb195e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\MainMenuSimple.ts": {
+      "time": 1770814490815.764,
+      "uuid": "e03f3e1b-f159-424c-a328-8e47bc3dddf1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\GameplaySimple.ts.meta": {
+      "time": 1770815994352.131
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\scripts\\ui\\GameplaySimple.ts": {
+      "time": 1770865618190.6052,
+      "uuid": "38d75715-87d6-4d80-9167-7aa04d95ea74"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture.meta": {
+      "time": 1770804140967.7544
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg.meta": {
+      "time": 1770804140986.9944
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters.meta": {
+      "time": 1770804140989.9675
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui.meta": {
+      "time": 1770804140991.4756
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材.meta": {
+      "time": 1770861052637.661
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture": {
+      "time": 1770864869935.637,
+      "uuid": "ca82ffd3-2b3e-416e-b817-8cf24f5746fb"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg": {
+      "time": 1770861481891.8142,
+      "uuid": "832695ef-e09f-4bfb-8e6e-c7678c888379"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters": {
+      "time": 1770861481893.7676,
+      "uuid": "0f76b6ea-7091-453b-bd47-240d35b8270e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui": {
+      "time": 1770861481901.181,
+      "uuid": "758b3591-6149-494d-be70-fcd7d896d54b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材": {
+      "time": 1770861047485.6692,
+      "uuid": "96face8d-6a35-4768-9751-0b870ce8b099"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack.meta": {
+      "time": 1770861052637.661
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack": {
+      "time": 1770861047480.7356,
+      "uuid": "d8036c43-bdce-4619-8498-f4bef042fce8"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_bootstrap.svg.meta": {
+      "time": 1770806005517.871
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_bootstrap.svg": {
+      "time": 1770805985401.5657,
+      "uuid": "714d0852-67c4-46b8-aa34-ad08fa8005a5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_gameplay.svg.meta": {
+      "time": 1770806033853.9395
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_gameplay.svg": {
+      "time": 1770806027896.105,
+      "uuid": "b74f8267-e24b-476f-b28a-b57d1b9ae18e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_gameplay.png.meta": {
+      "time": 1770861482285.5732
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_gameplay.png": {
+      "time": 1770861385096.0576,
+      "uuid": "1fb7f1f3-91e9-4694-b485-78712e1c9791"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_bootstrap.png.meta": {
+      "time": 1770865403330.4297
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_bootstrap.png": {
+      "time": 1770861411749.3748,
+      "uuid": "36e561b0-6bac-41f5-b5ec-66a306b2e707"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_mainmenu.svg.meta": {
+      "time": 1770806033854.9255
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_mainmenu.svg": {
+      "time": 1770806018142.2666,
+      "uuid": "40d227f7-0f3e-4b31-9b57-8bac9e156672"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_mainmenu.png.meta": {
+      "time": 1770861482290.0261
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\bg\\bg_mainmenu.png": {
+      "time": 1770861411528.26,
+      "uuid": "210593d4-7729-4fc2-aa25-c20a0aa7fc7e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\aunt2.svg.meta": {
+      "time": 1770806234159.079
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\aunt2.svg": {
+      "time": 1770806054836.6182,
+      "uuid": "cfd5deaa-6a3a-4011-8478-0a986158f576"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\aunt2.png.meta": {
+      "time": 1770861482273.2668
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\aunt2.png": {
+      "time": 1770861434329.1572,
+      "uuid": "524f374d-358d-431a-96f9-16cba4389148"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\cousin3.svg.meta": {
+      "time": 1770806234154.639
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\cousin3.svg": {
+      "time": 1770806068309.746,
+      "uuid": "e6271f7f-aa7a-413f-9556-77ca6394d8b0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\cousin3.png.meta": {
+      "time": 1770861482280.1467
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\cousin3.png": {
+      "time": 1770861434893.143,
+      "uuid": "85d9bd06-9e9d-452e-afa7-af3dc8cd8c86"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\uncle1.svg.meta": {
+      "time": 1770806043663.044
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\uncle1.svg": {
+      "time": 1770806040154.6165,
+      "uuid": "a61295aa-1047-4acc-8b75-0770a5f9229b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\uncle1.png.meta": {
+      "time": 1770861482336.8665
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\characters\\uncle1.png": {
+      "time": 1770861435123.8867,
+      "uuid": "c92ff99a-a9aa-4303-af8b-70fd191de156"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_common.svg.meta": {
+      "time": 1770806234156.596
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_common.svg": {
+      "time": 1770806105235.5764,
+      "uuid": "caf8ed31-4f24-4613-b4b2-cb7f745f712f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_common.png.meta": {
+      "time": 1770861482333.898
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_common.png": {
+      "time": 1770861457666.599,
+      "uuid": "5ff5f502-8a82-4c6c-ac16-a61675225fa1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_epic.svg.meta": {
+      "time": 1770806234162.992
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_epic.svg": {
+      "time": 1770806133771.856,
+      "uuid": "378a7950-2e81-4f5f-990c-60dc3d577d31"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_legend.svg.meta": {
+      "time": 1770806234170.8904
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_legend.svg": {
+      "time": 1770806149248.841,
+      "uuid": "a8646ab8-c1a6-4fab-bb47-3c83b24ec583"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_epic.png.meta": {
+      "time": 1770861482341.801
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_epic.png": {
+      "time": 1770861458454.13,
+      "uuid": "dfb3335c-724b-4d92-a5c8-0b8a1bb7a340"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_legend.png.meta": {
+      "time": 1770861482351.4104
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_legend.png": {
+      "time": 1770861458867.024,
+      "uuid": "c19c55f5-4243-4756-bc09-86de573d689d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_rare.svg.meta": {
+      "time": 1770806234192.565
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_rare.svg": {
+      "time": 1770806119167.984,
+      "uuid": "9623f12a-a59b-44ed-b076-27c3ff8989f5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_rare.png.meta": {
+      "time": 1770861482372.947
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\frame_rare.png": {
+      "time": 1770861459078.9133,
+      "uuid": "b55cd112-de5e-44ac-ab0c-cb8b774091dc"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_redpacket.svg.meta": {
+      "time": 1770806234180.7007
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_redpacket.svg": {
+      "time": 1770806096406.577,
+      "uuid": "7f552444-3240-4a14-9ec2-a50ed9fa4bfb"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_reputation.svg.meta": {
+      "time": 1770806234190.0798
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_reputation.svg": {
+      "time": 1770806076591.8096,
+      "uuid": "d352a231-c1a3-477b-b617-e8aa9cca8e71"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_redpacket.png.meta": {
+      "time": 1770861482369.032
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_redpacket.png": {
+      "time": 1770861459241.4858,
+      "uuid": "58e4fa56-b3d1-4736-95eb-966767c23d3d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_reputation.png.meta": {
+      "time": 1770861482376.8523
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_reputation.png": {
+      "time": 1770861456846.361,
+      "uuid": "9bb583f1-74c8-4ba0-8cb5-3af439990c62"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_sanity.svg.meta": {
+      "time": 1770806234194.5305
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_sanity.svg": {
+      "time": 1770806086996.3625,
+      "uuid": "6f2e7279-894f-45a0-9250-d20dbc79d9d2"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\scene.scene.meta": {
+      "time": 1770861054180.7168
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\scene.scene": {
+      "time": 1770861054166.8691,
+      "uuid": "b4f17cb5-43a9-4c3f-afe8-b59bec820cce"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_sanity.png.meta": {
+      "time": 1770861482380.8184
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\ui\\icon_sanity.png": {
+      "time": 1770861457880.6204,
+      "uuid": "b3783bc7-571c-489a-b877-817dcdbba398"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxCheckmark.png.meta": {
+      "time": 1770861054198.5488
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxCheckmark.png": {
+      "time": 1770861046086.5576,
+      "uuid": "0d3165cc-510c-4e1f-a7df-09945d113984"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxCross.png.meta": {
+      "time": 1770861054211.869
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxCross.png": {
+      "time": 1770861046323.9856,
+      "uuid": "6a9c01d1-f27f-4e3b-991b-1fb69175f6ae"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxTick.png.meta": {
+      "time": 1770861054204.9995
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_boxTick.png": {
+      "time": 1770861046063.8838,
+      "uuid": "af937998-1047-4784-9ade-520f2e5d9607"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button00.png.meta": {
+      "time": 1770861054202.0137
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button00.png": {
+      "time": 1770861046357.5728,
+      "uuid": "422a6acf-5e50-4590-afaa-793d9b182933"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button01.png.meta": {
+      "time": 1770861054239.0076
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button01.png": {
+      "time": 1770861046387.7031,
+      "uuid": "95b2ff4b-4191-4055-9fbf-a3d8772286ac"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button02.png.meta": {
+      "time": 1770861054257.8264
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button02.png": {
+      "time": 1770861046355.6196,
+      "uuid": "1fc55099-8e31-4d1c-a096-46d3685f7410"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button03.png.meta": {
+      "time": 1770861054247.85
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button03.png": {
+      "time": 1770861046313.193,
+      "uuid": "f2705e71-23a8-4518-9f9e-800d148c9173"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button04.png.meta": {
+      "time": 1770861054252.9368
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button04.png": {
+      "time": 1770861046423.1135,
+      "uuid": "950b800f-ca1e-4c55-84e2-67ea42b5899b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button05.png.meta": {
+      "time": 1770861054273.6836
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button05.png": {
+      "time": 1770861046397.0786,
+      "uuid": "ed1c2100-6a9c-4405-99d8-cbb22c68cd02"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button06.png.meta": {
+      "time": 1770861054288.0771
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button06.png": {
+      "time": 1770861046432.0442,
+      "uuid": "75b8e718-703b-4567-90e0-a34e5b860b43"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button07.png.meta": {
+      "time": 1770861054297.449
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button07.png": {
+      "time": 1770861046455.6904,
+      "uuid": "0e267cec-2b85-4903-9d44-20fed4407108"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button08.png.meta": {
+      "time": 1770861054304.8406
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button08.png": {
+      "time": 1770861046250.9275,
+      "uuid": "bcc36d9b-bdd5-42f2-9920-af60318b9798"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button09.png.meta": {
+      "time": 1770861054313.7285
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button09.png": {
+      "time": 1770861046190.792,
+      "uuid": "033d0bb6-a451-4e4b-82b6-19d0ce98e15b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button10.png.meta": {
+      "time": 1770861054330.498
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button10.png": {
+      "time": 1770861046416.8855,
+      "uuid": "ce7c2645-0e76-4030-8e42-c18dbfb88268"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button11.png.meta": {
+      "time": 1770861054339.8457
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button11.png": {
+      "time": 1770861046399.0303,
+      "uuid": "c791c6fe-3808-497a-9d7b-81ef06f782f4"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button12.png.meta": {
+      "time": 1770861054348.3281
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button12.png": {
+      "time": 1770861046431.468,
+      "uuid": "f03e86b2-4693-4cb8-a010-78a96a5eeaf4"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button13.png.meta": {
+      "time": 1770861054356.7622
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_button13.png": {
+      "time": 1770861046458.6545,
+      "uuid": "cd8588e8-4363-4b36-87d7-334cc8f1b0d1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_checkmark.png.meta": {
+      "time": 1770861054370.061
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_checkmark.png": {
+      "time": 1770861046164.7024,
+      "uuid": "0196bf05-23d2-4470-a85f-50ceb22b6d0b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_circle.png.meta": {
+      "time": 1770861054384.8633
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_circle.png": {
+      "time": 1770861046469.9985,
+      "uuid": "142ad0b2-7710-4c17-878c-bbcbb7aba813"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_cross.png.meta": {
+      "time": 1770861054391.7422
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_cross.png": {
+      "time": 1770861046640.985,
+      "uuid": "c7f17bde-0028-4625-bd9f-6daac402691e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderDown.png.meta": {
+      "time": 1770861054406.5867
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderDown.png": {
+      "time": 1770861046321.0144,
+      "uuid": "e64439cb-2e7b-4a79-93f8-d7f917f06a9f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_panel.png.meta": {
+      "time": 1770861054401.6565
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_panel.png": {
+      "time": 1770861046661.9497,
+      "uuid": "ca36542a-2623-49cc-b344-98b2fc51d649"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderLeft.png.meta": {
+      "time": 1770861054421.8533
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderLeft.png": {
+      "time": 1770861046229.7307,
+      "uuid": "290b6717-5125-43be-97ea-70fc83f1e9be"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderUp.png.meta": {
+      "time": 1770861054447.6885
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderUp.png": {
+      "time": 1770861046447.8125,
+      "uuid": "12d535d1-2db2-4236-863d-37d0b529f518"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderRight.png.meta": {
+      "time": 1770861054439.2742
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_sliderRight.png": {
+      "time": 1770861046645.56,
+      "uuid": "6698448f-8500-40e2-b3a4-46f67ed1cd8a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_tick.png.meta": {
+      "time": 1770861054455.623
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\blue_tick.png": {
+      "time": 1770861046566.8643,
+      "uuid": "965607ef-f94e-47d1-bbb4-054baec022fd"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownMid.png.meta": {
+      "time": 1770861054478.7896
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownMid.png": {
+      "time": 1770861046752.8545,
+      "uuid": "45621582-c435-4084-a768-f45f03470d0a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownBottom.png.meta": {
+      "time": 1770861054470.932
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownBottom.png": {
+      "time": 1770861046289.4077,
+      "uuid": "84947e17-0051-44ab-8fb4-dd2b13d79009"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownTop.png.meta": {
+      "time": 1770861054496.6936
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\dropdownTop.png": {
+      "time": 1770861046411.98,
+      "uuid": "060e7771-353f-4273-8086-c5374f348498"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxCheckmark.png.meta": {
+      "time": 1770861054503.5684
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxCheckmark.png": {
+      "time": 1770861046749.8833,
+      "uuid": "3ae9961f-14b6-47e6-a607-214f7f54f4c6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxCross.png.meta": {
+      "time": 1770861054519.8257
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxCross.png": {
+      "time": 1770861046694.0564,
+      "uuid": "14956278-4ad4-4803-bffc-ae9685ce973d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxTick.png.meta": {
+      "time": 1770861054529.6804
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_boxTick.png": {
+      "time": 1770861046467.5012,
+      "uuid": "64941505-c9b9-495f-ae5e-89fffaecfeaa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button00.png.meta": {
+      "time": 1770861054538.5725
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button00.png": {
+      "time": 1770861046737.538,
+      "uuid": "7e76baba-311b-4d31-9ec3-34f52b472589"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button01.png.meta": {
+      "time": 1770861054552.9922
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button01.png": {
+      "time": 1770861046786.0469,
+      "uuid": "20b55ee3-51bb-4b41-b84c-32c68c5aea73"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button02.png.meta": {
+      "time": 1770861054560.8452
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button02.png": {
+      "time": 1770861046733.5908,
+      "uuid": "2138b203-0016-4dcf-9cf0-de6c7d83be4f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button03.png.meta": {
+      "time": 1770861054570.71
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button03.png": {
+      "time": 1770861046638.9917,
+      "uuid": "b032404d-12c2-4248-90cc-75f3d2a8f9a5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button05.png.meta": {
+      "time": 1770861054592.9043
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button05.png": {
+      "time": 1770861046462.6145,
+      "uuid": "2d32b8d3-a553-4ffe-8040-d42840bef4da"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button04.png.meta": {
+      "time": 1770861054584.0303
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button04.png": {
+      "time": 1770861046519.7566,
+      "uuid": "8511ac08-d69f-413c-8983-2a00b63cb751"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button07.png.meta": {
+      "time": 1770861054618.2402
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button07.png": {
+      "time": 1770861046590.4902,
+      "uuid": "a2b60103-aab1-48c0-acad-6c055a8af5ab"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button06.png.meta": {
+      "time": 1770861054600.3008
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button06.png": {
+      "time": 1770861046523.8408,
+      "uuid": "81ca4145-9849-4acf-be53-753f04aca561"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button09.png.meta": {
+      "time": 1770861054645.878
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button09.png": {
+      "time": 1770861046099.4038,
+      "uuid": "5b018bba-fa94-4159-9977-b2fe0bb68ae0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button08.png.meta": {
+      "time": 1770861054627.605
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button08.png": {
+      "time": 1770861046140.5159,
+      "uuid": "f7cec609-ba85-4ad8-a733-c0288801c7a9"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button10.png.meta": {
+      "time": 1770861054653.9617
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button10.png": {
+      "time": 1770861046504.9526,
+      "uuid": "1269f39d-b3e2-4f42-b871-0f689f30c65d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button11.png.meta": {
+      "time": 1770861054665.8184
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button11.png": {
+      "time": 1770861046464.5725,
+      "uuid": "adb100cb-a042-46b3-9914-2fc15946c6aa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button12.png.meta": {
+      "time": 1770861054683.3657
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button12.png": {
+      "time": 1770861046521.8801,
+      "uuid": "6d678453-751c-4515-bbc0-c390ab9f6e39"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_checkmark.png.meta": {
+      "time": 1770861054720.8508
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_checkmark.png": {
+      "time": 1770861046376.8247,
+      "uuid": "b6bfad9e-567b-499a-92b4-9990b64ac9c6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button13.png.meta": {
+      "time": 1770861054694.7405
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_button13.png": {
+      "time": 1770861046627.6418,
+      "uuid": "991c4db3-8492-437b-9196-632c1a32e677"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_circle.png.meta": {
+      "time": 1770861054714.957
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_circle.png": {
+      "time": 1770861046248.9722,
+      "uuid": "18995b93-e63c-4ee7-a73e-826d83f1cf13"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_cross.png.meta": {
+      "time": 1770861054738.1682
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_cross.png": {
+      "time": 1770861045968.5845,
+      "uuid": "d65fb1cd-c5e3-44e2-8cc8-15ce9211cfab"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_panel.png.meta": {
+      "time": 1770861054750.0337
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_panel.png": {
+      "time": 1770861045955.802,
+      "uuid": "c8e60522-2405-4952-a46d-07ec6c5be2e5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderDown.png.meta": {
+      "time": 1770861054763.8752
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderDown.png": {
+      "time": 1770861045975.0554,
+      "uuid": "32efee78-0b0a-4bf2-a0de-8fc7e93f528c"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderLeft.png.meta": {
+      "time": 1770861054770.7192
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderLeft.png": {
+      "time": 1770861046581.6538,
+      "uuid": "07e5648d-e65b-4253-a429-7d35cf471e65"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderRight.png.meta": {
+      "time": 1770861054784.0652
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderRight.png": {
+      "time": 1770861046743.009,
+      "uuid": "99d04422-6483-4071-b1f4-16fd1a36cd8e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderUp.png.meta": {
+      "time": 1770861054800.797
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_sliderUp.png": {
+      "time": 1770861046585.6104,
+      "uuid": "196cd0ea-b5a8-4435-85e8-fe2d6454a3ee"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_tick.png.meta": {
+      "time": 1770861054809.642
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\green_tick.png": {
+      "time": 1770861046089.042,
+      "uuid": "7570c2b4-92bc-44c9-ad73-ac1878abc4e9"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowDownGrey.png.meta": {
+      "time": 1770861054819.089
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowDownGrey.png": {
+      "time": 1770861046750.8577,
+      "uuid": "424cfb9f-77c8-4c28-bccb-018837000caa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowUpGrey.png.meta": {
+      "time": 1770861054847.8606
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowUpGrey.png": {
+      "time": 1770861046698.498,
+      "uuid": "c782ab8e-57a1-45d7-bbce-e3f4daace010"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowDownWhite.png.meta": {
+      "time": 1770861054833.0117
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowDownWhite.png": {
+      "time": 1770861046071.7715,
+      "uuid": "8eceeda4-57a4-4bbc-86ea-93f7b0c92af0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowUpWhite.png.meta": {
+      "time": 1770861054854.7976
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_arrowUpWhite.png": {
+      "time": 1770861046771.089,
+      "uuid": "a683e1e5-4369-4bd1-a777-f0f1bdf42019"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_box.png.meta": {
+      "time": 1770861054872.045
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_box.png": {
+      "time": 1770861045966.632,
+      "uuid": "571f1a74-95b2-476d-bf3f-a02fd81ddf36"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxCross.png.meta": {
+      "time": 1770861054898.171
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxCross.png": {
+      "time": 1770861046588.5398,
+      "uuid": "188be20a-38ff-44ff-94f2-ed53ab8931c6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxCheckmark.png.meta": {
+      "time": 1770861054881.8665
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxCheckmark.png": {
+      "time": 1770861046471.98,
+      "uuid": "7802ad30-5d79-49e2-881b-874107c553d9"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxTick.png.meta": {
+      "time": 1770861054906.5881
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_boxTick.png": {
+      "time": 1770861046109.432,
+      "uuid": "3277df55-0851-4955-9e11-770116effe76"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button00.png.meta": {
+      "time": 1770861054916.0334
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button00.png": {
+      "time": 1770861046489.6763,
+      "uuid": "6db849fc-1c90-49e4-bc44-f1207c24b8db"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button01.png.meta": {
+      "time": 1770861054932.608
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button01.png": {
+      "time": 1770861046485.77,
+      "uuid": "f3bf0ca3-b0ab-4220-b89e-a84acc7c9b05"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button02.png.meta": {
+      "time": 1770861054940.4692
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button02.png": {
+      "time": 1770861046562.9192,
+      "uuid": "a7e713a4-aabe-473c-bcc4-a74f12275bf3"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button03.png.meta": {
+      "time": 1770861054959.718
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button03.png": {
+      "time": 1770861046579.171,
+      "uuid": "303b95b5-717d-4498-86c9-09125fa83060"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button04.png.meta": {
+      "time": 1770861054967.6875
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button04.png": {
+      "time": 1770861046761.7412,
+      "uuid": "fcf7e2ea-dc92-41ff-9fa1-a0aed87601a7"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button05.png.meta": {
+      "time": 1770861054974.5955
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button05.png": {
+      "time": 1770861046773.1785,
+      "uuid": "c6e3926e-4626-499f-9930-559799333a21"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button06.png.meta": {
+      "time": 1770861054991.9077
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button06.png": {
+      "time": 1770861046726.2058,
+      "uuid": "41726c26-7c4d-4be9-afcc-6e98da93de10"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button08.png.meta": {
+      "time": 1770861055019.9717
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button08.png": {
+      "time": 1770861045973.0945,
+      "uuid": "2391bc2a-02c1-42de-9ad2-11d617299416"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button07.png.meta": {
+      "time": 1770861055012.586
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button07.png": {
+      "time": 1770861046670.8647,
+      "uuid": "4e151407-0eed-47b3-99e6-3b55e0dc869c"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button09.png.meta": {
+      "time": 1770861055028.8396
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button09.png": {
+      "time": 1770861045977.9844,
+      "uuid": "113da8b5-02fc-4514-b488-e8300dda9813"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button10.png.meta": {
+      "time": 1770861055045.6338
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button10.png": {
+      "time": 1770861046759.74,
+      "uuid": "0269d5fe-f061-41eb-92af-0c0545b8181f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button11.png.meta": {
+      "time": 1770861055065.837
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button11.png": {
+      "time": 1770861046775.1309,
+      "uuid": "ed58a021-51bc-4379-8dad-90871eca2695"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button12.png.meta": {
+      "time": 1770861055076.7395
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button12.png": {
+      "time": 1770861046712.9314,
+      "uuid": "00e81909-98ad-40c6-8855-c8b3bd3f782b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button13.png.meta": {
+      "time": 1770861055084.615
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button13.png": {
+      "time": 1770861046674.3655,
+      "uuid": "ed27023e-0c31-43e7-b354-e32f65e8d5cf"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button14.png.meta": {
+      "time": 1770861055102.838
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button14.png": {
+      "time": 1770861046490.6501,
+      "uuid": "b11d29e6-43d2-4489-92f0-5c7fac636348"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button15.png.meta": {
+      "time": 1770861055112.7664
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_button15.png": {
+      "time": 1770861046483.8088,
+      "uuid": "7c36240b-8421-4f2f-b1a7-c2430e9f5825"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_checkmarkGrey.png.meta": {
+      "time": 1770861055120.158
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_checkmarkGrey.png": {
+      "time": 1770861046286.9255,
+      "uuid": "e1c2d190-85fc-4dbf-bf6e-8fd6d763556b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_checkmarkWhite.png.meta": {
+      "time": 1770861055136.8806
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_checkmarkWhite.png": {
+      "time": 1770861046442.8877,
+      "uuid": "e49b370c-1646-4a12-985a-3eac795cc966"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_crossGrey.png.meta": {
+      "time": 1770861055164.7498
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_crossGrey.png": {
+      "time": 1770861046667.9307,
+      "uuid": "fac9e093-b6bd-4d0d-b19b-d58adb3bce78"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_crossWhite.png.meta": {
+      "time": 1770861055170.611
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_crossWhite.png": {
+      "time": 1770861046480.8342,
+      "uuid": "0aea71a9-970d-4351-999e-03f1b077ec23"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_circle.png.meta": {
+      "time": 1770861055144.8003
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_circle.png": {
+      "time": 1770861045985.9045,
+      "uuid": "97ba0e0a-4720-4ebf-9771-edaab7dbf37f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_panel.png.meta": {
+      "time": 1770861055191.9573
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_panel.png": {
+      "time": 1770861046780.0137,
+      "uuid": "470d67bf-9757-4391-a257-b93eecce45d7"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderDown.png.meta": {
+      "time": 1770861055201.776
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderDown.png": {
+      "time": 1770861046506.9062,
+      "uuid": "de0d46df-99e0-40c7-867b-1e4761f20eaa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderEnd.png.meta": {
+      "time": 1770861055203.7427
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderEnd.png": {
+      "time": 1770861046382.8127,
+      "uuid": "b4a8d665-aff8-40a0-a9d9-fb2583399531"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderHorizontal.png.meta": {
+      "time": 1770861055217.5486
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderHorizontal.png": {
+      "time": 1770861046740.0305,
+      "uuid": "d66ba4b3-ab2a-4c20-ba2c-ef2704552199"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderLeft.png.meta": {
+      "time": 1770861055239.7888
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderLeft.png": {
+      "time": 1770861045993.8828,
+      "uuid": "887466e1-7aff-42ff-b3b3-314a7aaaa0d0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderRight.png.meta": {
+      "time": 1770861055253.1702
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderRight.png": {
+      "time": 1770861046526.7693,
+      "uuid": "e26fdc1f-5be2-4687-bce8-582a2d9ff5f6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderVertical.png.meta": {
+      "time": 1770861055264.9883
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderVertical.png": {
+      "time": 1770861046158.2852,
+      "uuid": "7d0c6e38-5066-4236-a19c-4247ae3d2620"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderUp.png.meta": {
+      "time": 1770861055274.384
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_sliderUp.png": {
+      "time": 1770861046650.4407,
+      "uuid": "e6cb4f64-7f04-479c-b42f-07d3f1ef4b00"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_tickGrey.png.meta": {
+      "time": 1770861055288.6084
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_tickGrey.png": {
+      "time": 1770861046354.6436,
+      "uuid": "01a10a47-3d2f-49d4-ac35-8bece454762b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_tickWhite.png.meta": {
+      "time": 1770861055307.379
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\grey_tickWhite.png": {
+      "time": 1770861046240.571,
+      "uuid": "f54f0585-2f2b-485d-a1de-02ad545cf0a6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxCheckmark.png.meta": {
+      "time": 1770861055321.8074
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxCheckmark.png": {
+      "time": 1770861046330.3933,
+      "uuid": "66234915-40c5-4537-b935-32628bea29b1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxCross.png.meta": {
+      "time": 1770861055331.6333
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxCross.png": {
+      "time": 1770861046284.9714,
+      "uuid": "fc98cafc-ecd9-426f-b42e-b84930e5c74a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxTick.png.meta": {
+      "time": 1770861055350.3872
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_boxTick.png": {
+      "time": 1770861046439.905,
+      "uuid": "c24b956d-1b76-4b6b-a965-c8d8a514b3e5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button00.png.meta": {
+      "time": 1770861055365.9292
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button00.png": {
+      "time": 1770861046259.8044,
+      "uuid": "3d1c33bc-0f8b-4d15-90af-92e40b53065e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button01.png.meta": {
+      "time": 1770861055373.7803
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button01.png": {
+      "time": 1770861046275.5898,
+      "uuid": "e512dec7-4cd5-44c4-b15c-75c59fa043b5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button02.png.meta": {
+      "time": 1770861055386.1318
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button02.png": {
+      "time": 1770861046311.0972,
+      "uuid": "a7b377b6-fb6e-4ac6-b3d2-21499eaeefbb"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button04.png.meta": {
+      "time": 1770861055413.7278
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button04.png": {
+      "time": 1770861046255.8867,
+      "uuid": "b0d8ac2b-2c81-4f83-817c-9f712413e358"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button03.png.meta": {
+      "time": 1770861055395.9392
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button03.png": {
+      "time": 1770861046276.566,
+      "uuid": "8e9ac21b-51aa-421e-b1ef-95c81f769d10"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button05.png.meta": {
+      "time": 1770861055421.7688
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button05.png": {
+      "time": 1770861046186.8855,
+      "uuid": "a6f15d29-6bfd-4fff-99f1-37c734f3cacc"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button06.png.meta": {
+      "time": 1770861055441.663
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button06.png": {
+      "time": 1770861046149.8997,
+      "uuid": "369b767d-1b48-449b-9ddc-97acc8221c3a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button07.png.meta": {
+      "time": 1770861055445.63
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button07.png": {
+      "time": 1770861046180.969,
+      "uuid": "135cd7b2-acd4-409e-afc5-9e24b6fa39b4"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button09.png.meta": {
+      "time": 1770861055473.9502
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button09.png": {
+      "time": 1770861046395.1138,
+      "uuid": "5deaa043-d384-4b3e-b87c-2cea9e2a5801"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button08.png.meta": {
+      "time": 1770861055462.069
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button08.png": {
+      "time": 1770861046426.0515,
+      "uuid": "ed0c4705-c247-4b68-8b7c-0b3e8c844a7b"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button10.png.meta": {
+      "time": 1770861055484.8823
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button10.png": {
+      "time": 1770861046252.9214,
+      "uuid": "8678f460-d16e-4526-a172-2c202832b80c"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button11.png.meta": {
+      "time": 1770861055500.6626
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button11.png": {
+      "time": 1770861046187.8623,
+      "uuid": "c95cf1f4-d9ab-4654-bc24-74e538bb3fb6"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button12.png.meta": {
+      "time": 1770861055513.015
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button12.png": {
+      "time": 1770861046146.923,
+      "uuid": "b817290f-9b5e-4825-967f-bcfaf9069bd5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_checkmark.png.meta": {
+      "time": 1770861055546.009
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_checkmark.png": {
+      "time": 1770861046753.8315,
+      "uuid": "7b8bc423-b17b-4150-be1f-9eb0b19f3e05"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button13.png.meta": {
+      "time": 1770861055525.363
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_button13.png": {
+      "time": 1770861046183.946,
+      "uuid": "b9cac3d7-ec6e-441b-ac8b-58dbf4b8ce66"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_cross.png.meta": {
+      "time": 1770861055575.5627
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_cross.png": {
+      "time": 1770861046530.6792,
+      "uuid": "5652a7a7-4c93-4c3a-91b1-c12572d6b0b0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_circle.png.meta": {
+      "time": 1770861055548.9348
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_circle.png": {
+      "time": 1770861046255.8867,
+      "uuid": "19ed2603-3f59-42a5-a527-413763bd9f3f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_panel.png.meta": {
+      "time": 1770861055605.6008
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_panel.png": {
+      "time": 1770861046536.5876,
+      "uuid": "94a92fa2-2495-454d-9657-6d2b6567774d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderDown.png.meta": {
+      "time": 1770861055617.0437
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderDown.png": {
+      "time": 1770861046363.047,
+      "uuid": "8daaea64-09d8-4450-b944-c041235109b5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderLeft.png.meta": {
+      "time": 1770861055615.0908
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderLeft.png": {
+      "time": 1770861046181.979,
+      "uuid": "005ff47d-7422-4865-b28c-c3ffab606069"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderRight.png.meta": {
+      "time": 1770861055595.745
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderRight.png": {
+      "time": 1770861046634.1096,
+      "uuid": "6bb17132-7122-4f70-a4d5-673c020b86b1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderUp.png.meta": {
+      "time": 1770861055688.3877
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_sliderUp.png": {
+      "time": 1770861046171.6165,
+      "uuid": "45ec13c8-1ebc-4881-a2da-563949cc3cfd"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_tick.png.meta": {
+      "time": 1770861055677.0078
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\red_tick.png": {
+      "time": 1770861045981.9827,
+      "uuid": "1486433e-deba-4618-a01a-b7120b450ba1"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxCheckmark.png.meta": {
+      "time": 1770861055675.0522
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxCheckmark.png": {
+      "time": 1770861046784.0886,
+      "uuid": "4e2c5e17-ca13-4a38-a476-c031c27abbd7"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxCross.png.meta": {
+      "time": 1770861055690.3418
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxCross.png": {
+      "time": 1770861045998.764,
+      "uuid": "598de91f-67ef-4984-a4bc-330dd1dc6eaa"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button00.png.meta": {
+      "time": 1770861055755.0996
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button00.png": {
+      "time": 1770861045987.859,
+      "uuid": "012987ae-464b-43fc-b9ab-d8c9f88a95b7"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxTick.png.meta": {
+      "time": 1770861055696.7603
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_boxTick.png": {
+      "time": 1770861046427.0288,
+      "uuid": "87e5875b-6a2a-4ca6-b4b6-4a9e1cbe283e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button01.png.meta": {
+      "time": 1770861055738.783
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button01.png": {
+      "time": 1770861045960.723,
+      "uuid": "0c649195-967e-4f4f-97f5-5ad1f2906d27"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button02.png.meta": {
+      "time": 1770861055753.151
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button02.png": {
+      "time": 1770861045989.813,
+      "uuid": "7d436de9-1dcb-48b2-bfda-04c0b2cd1e27"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button05.png.meta": {
+      "time": 1770861055826.8132
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button05.png": {
+      "time": 1770861046138.5234,
+      "uuid": "c08860e5-c421-4f44-b92f-af9eeedf2064"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button04.png.meta": {
+      "time": 1770861055775.831
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button04.png": {
+      "time": 1770861046097.4507,
+      "uuid": "7b5638ad-cf1e-46e4-b761-c8d72e10b52d"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button03.png.meta": {
+      "time": 1770861055763.9692
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button03.png": {
+      "time": 1770861046013.0518,
+      "uuid": "e8a2a00a-1c03-497c-8699-7b250b14f60f"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button06.png.meta": {
+      "time": 1770861055817.889
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button06.png": {
+      "time": 1770861046093.5364,
+      "uuid": "558e9b9c-eeb3-438c-ab96-3de4bf10e700"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button07.png.meta": {
+      "time": 1770861055833.6875
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button07.png": {
+      "time": 1770861046021.94,
+      "uuid": "ebaa9af5-0b65-447b-885d-b74890bd6e78"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button08.png.meta": {
+      "time": 1770861055838.6255
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button08.png": {
+      "time": 1770861046459.6404,
+      "uuid": "63c4b982-6f44-4a91-832d-77e076791c08"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button09.png.meta": {
+      "time": 1770861055855.9333
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button09.png": {
+      "time": 1770861046512.912,
+      "uuid": "1001403f-e441-4160-b215-aff491b1d276"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button10.png.meta": {
+      "time": 1770861055890.5703
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button10.png": {
+      "time": 1770861046094.5222,
+      "uuid": "bd1c8fce-85dc-45b3-ae46-603d95f3c3b5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button11.png.meta": {
+      "time": 1770861055880.7102
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button11.png": {
+      "time": 1770861046143.0046,
+      "uuid": "6ddb64d1-2afb-4f17-bbbb-1855b11c1be0"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button12.png.meta": {
+      "time": 1770861055882.7097
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button12.png": {
+      "time": 1770861046091.0078,
+      "uuid": "48cc9ab1-928c-4683-a0a3-209b6f76e940"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_checkmark.png.meta": {
+      "time": 1770861055949.6733
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_checkmark.png": {
+      "time": 1770861046437.9226,
+      "uuid": "9ac9d331-2230-43ff-88fe-af521fb3c17e"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button13.png.meta": {
+      "time": 1770861055905.8667
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_button13.png": {
+      "time": 1770861046024.8774,
+      "uuid": "3b66b5e8-ef11-4a7e-b8c1-23f57ec426d8"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_circle.png.meta": {
+      "time": 1770861055923.5952
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_circle.png": {
+      "time": 1770861046531.6897,
+      "uuid": "e55471fc-abd5-4bbb-aab1-b83f47cee391"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_cross.png.meta": {
+      "time": 1770861055928.0469
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_cross.png": {
+      "time": 1770861045958.7693,
+      "uuid": "27483696-a3ca-4b24-a58f-ed549bf60d71"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_panel.png.meta": {
+      "time": 1770861055957.6482
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_panel.png": {
+      "time": 1770861045968.5845,
+      "uuid": "54bef4ae-77b9-487d-8149-d95b83b74c3a"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderDown.png.meta": {
+      "time": 1770861055965.6162
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderDown.png": {
+      "time": 1770861046335.8547,
+      "uuid": "872ca782-724d-4e85-ba49-dbb115b23675"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderLeft.png.meta": {
+      "time": 1770861055979.8975
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderLeft.png": {
+      "time": 1770861046202.6467,
+      "uuid": "f6a8b162-91c6-4354-aff3-0520d7614c43"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderRight.png.meta": {
+      "time": 1770861055984.8438
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderRight.png": {
+      "time": 1770861046422.1277,
+      "uuid": "fab6b780-ba03-4e55-bec2-7e8b15f65d04"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderUp.png.meta": {
+      "time": 1770861056000.5134
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_sliderUp.png": {
+      "time": 1770861046069.7844,
+      "uuid": "9d33a7ce-495a-4736-a82a-f4ac55ccd7e5"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_tick.png.meta": {
+      "time": 1770861056005.0005
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\texture\\免费通用UI素材\\uipack\\yellow_tick.png": {
+      "time": 1770861046705.8867,
+      "uuid": "35e4f4ed-9c9b-4c39-8420-25e1d5b55a39"
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture.meta": {
+      "time": 1770865281604.1672
+    },
+    "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture": {
+      "time": 1770865931905.315,
+      "uuid": "29b07a93-a793-4816-b7fc-a20d25d509f6"
+    }
+  },
+  "missing": {
+    "d1180b2a-71f6-456e-bbc5-7ddd7b41d3f1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture",
+      "time": 1770861637233.825,
+      "removeTime": 1770864837490
+    },
+    "64588205-4f9c-478c-a7fd-da6926b32f9a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg",
+      "time": 1770864026261.289,
+      "removeTime": 1770864837490
+    },
+    "72eb8940-4226-4a5d-95a1-e6888d0f22e6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters",
+      "time": 1770861637231.87,
+      "removeTime": 1770864837490
+    },
+    "9fbb0fd4-5374-4e62-8796-65019269cf76": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui",
+      "time": 1770861637270.745,
+      "removeTime": 1770864837490
+    },
+    "e873afdc-f221-4ae1-a827-e6e1d4e994fa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_bootstrap.png",
+      "time": 1770863986469.148,
+      "removeTime": 1770864837490
+    },
+    "af30468b-9f2d-449e-bf2c-0c8066cfbaf9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_bootstrap.svg",
+      "time": 1770805985401.5657,
+      "removeTime": 1770864837490
+    },
+    "596a6df2-1a8c-41cc-8bfc-6d99562b750e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_gameplay.png",
+      "time": 1770861385096.0576,
+      "removeTime": 1770864837490
+    },
+    "d1ed86ef-e29b-4f9e-9585-9b54983607a8": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_gameplay.svg",
+      "time": 1770806027896.105,
+      "removeTime": 1770864837490
+    },
+    "94d2407e-7159-4d65-9c6d-424606da94bf": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_mainmenu.png",
+      "time": 1770861411528.26,
+      "removeTime": 1770864837490
+    },
+    "dc521bc3-530e-4d5f-953f-3e94fff1a672": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_mainmenu.svg",
+      "time": 1770806018142.2666,
+      "removeTime": 1770864837491
+    },
+    "35bdd6b3-e62a-412a-96ac-2880c45306d3": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\aunt2.png",
+      "time": 1770861434329.1572,
+      "removeTime": 1770864837491
+    },
+    "ce09fc96-1dd8-465d-997c-b79f35d134d7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\aunt2.svg",
+      "time": 1770806054836.6182,
+      "removeTime": 1770864837491
+    },
+    "fc4489c7-12e5-42e5-ac23-04dd6535fb14": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\cousin3.png",
+      "time": 1770861434893.143,
+      "removeTime": 1770864837491
+    },
+    "2b968023-999d-471e-ab74-932c545fc12f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\cousin3.svg",
+      "time": 1770806068309.746,
+      "removeTime": 1770864837491
+    },
+    "67c1fa12-180b-4a71-a925-a3370d998dcd": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\uncle1.png",
+      "time": 1770861435123.8867,
+      "removeTime": 1770864837491
+    },
+    "5bdcf165-9964-44da-abc3-5b829680cca9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\uncle1.svg",
+      "time": 1770806040154.6165,
+      "removeTime": 1770864837491
+    },
+    "305957ed-a6ed-4ef4-8e0a-fd89ef6a6bf2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_common.png",
+      "time": 1770861457666.599,
+      "removeTime": 1770864837491
+    },
+    "1d487de9-3cf3-42dc-a522-c2b47f3dd1f6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_common.svg",
+      "time": 1770806105235.5764,
+      "removeTime": 1770864837491
+    },
+    "df1ea397-6543-46d0-90ac-6967e0feeb5a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_epic.png",
+      "time": 1770861458454.13,
+      "removeTime": 1770864837491
+    },
+    "ca2cee1b-6e14-44cb-9f38-d5d9bdef51e4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_epic.svg",
+      "time": 1770806133771.856,
+      "removeTime": 1770864837491
+    },
+    "3f16cfad-9e45-4a70-9cfe-988c23d95d3f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_legend.png",
+      "time": 1770861458867.024,
+      "removeTime": 1770864837491
+    },
+    "e2515fa9-52b2-4d74-8f7f-af497b20344b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_legend.svg",
+      "time": 1770806149248.841,
+      "removeTime": 1770864837491
+    },
+    "e773aa0e-47ac-40a1-9794-008821f5e305": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_rare.png",
+      "time": 1770861459078.9133,
+      "removeTime": 1770864837491
+    },
+    "ea5e5235-c341-43ad-9649-3af2ffb30ad7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_rare.svg",
+      "time": 1770806119167.984,
+      "removeTime": 1770864837492
+    },
+    "94d31285-add9-4442-af2a-08664a329c2a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_redpacket.png",
+      "time": 1770861459241.4858,
+      "removeTime": 1770864837492
+    },
+    "cc25aa28-07d0-45de-837c-a0413d73f894": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_redpacket.svg",
+      "time": 1770806096406.577,
+      "removeTime": 1770864837492
+    },
+    "accecf6f-eec9-4e41-9939-3f5c032e7d2f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_reputation.png",
+      "time": 1770861456846.361,
+      "removeTime": 1770864837492
+    },
+    "7c1c8f82-910d-472a-ad31-eeef15fda5fa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_reputation.svg",
+      "time": 1770806076591.8096,
+      "removeTime": 1770864837492
+    },
+    "fb156b12-801d-419f-8a7e-c58ce9cf2ade": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_sanity.png",
+      "time": 1770861457880.6204,
+      "removeTime": 1770864837492
+    },
+    "c2128199-d385-4a96-a7cc-6d21e42afa22": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_sanity.svg",
+      "time": 1770806086996.3625,
+      "removeTime": 1770864837492
+    },
+    "ca82ffd3-2b3e-416e-b817-8cf24f5746fb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture",
+      "time": 1770864869935.637,
+      "removeTime": 1770865260472
+    },
+    "832695ef-e09f-4bfb-8e6e-c7678c888379": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg",
+      "time": 1770861481891.8142,
+      "removeTime": 1770865260473
+    },
+    "0f76b6ea-7091-453b-bd47-240d35b8270e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters",
+      "time": 1770861481893.7676,
+      "removeTime": 1770865260473
+    },
+    "758b3591-6149-494d-be70-fcd7d896d54b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui",
+      "time": 1770861481901.181,
+      "removeTime": 1770865260474
+    },
+    "36e561b0-6bac-41f5-b5ec-66a306b2e707": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_bootstrap.png",
+      "time": 1770861411749.3748,
+      "removeTime": 1770865260477
+    },
+    "714d0852-67c4-46b8-aa34-ad08fa8005a5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_bootstrap.svg",
+      "time": 1770805985401.5657,
+      "removeTime": 1770865260477
+    },
+    "1fb7f1f3-91e9-4694-b485-78712e1c9791": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_gameplay.png",
+      "time": 1770861385096.0576,
+      "removeTime": 1770865260478
+    },
+    "b74f8267-e24b-476f-b28a-b57d1b9ae18e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_gameplay.svg",
+      "time": 1770806027896.105,
+      "removeTime": 1770865260478
+    },
+    "210593d4-7729-4fc2-aa25-c20a0aa7fc7e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_mainmenu.png",
+      "time": 1770861411528.26,
+      "removeTime": 1770865260479
+    },
+    "40d227f7-0f3e-4b31-9b57-8bac9e156672": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\bg\\bg_mainmenu.svg",
+      "time": 1770806018142.2666,
+      "removeTime": 1770865260479
+    },
+    "524f374d-358d-431a-96f9-16cba4389148": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\aunt2.png",
+      "time": 1770861434329.1572,
+      "removeTime": 1770865260480
+    },
+    "cfd5deaa-6a3a-4011-8478-0a986158f576": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\aunt2.svg",
+      "time": 1770806054836.6182,
+      "removeTime": 1770865260480
+    },
+    "85d9bd06-9e9d-452e-afa7-af3dc8cd8c86": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\cousin3.png",
+      "time": 1770861434893.143,
+      "removeTime": 1770865260480
+    },
+    "e6271f7f-aa7a-413f-9556-77ca6394d8b0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\cousin3.svg",
+      "time": 1770806068309.746,
+      "removeTime": 1770865260481
+    },
+    "c92ff99a-a9aa-4303-af8b-70fd191de156": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\uncle1.png",
+      "time": 1770861435123.8867,
+      "removeTime": 1770865260481
+    },
+    "a61295aa-1047-4acc-8b75-0770a5f9229b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\characters\\uncle1.svg",
+      "time": 1770806040154.6165,
+      "removeTime": 1770865260482
+    },
+    "5ff5f502-8a82-4c6c-ac16-a61675225fa1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_common.png",
+      "time": 1770861457666.599,
+      "removeTime": 1770865260482
+    },
+    "caf8ed31-4f24-4613-b4b2-cb7f745f712f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_common.svg",
+      "time": 1770806105235.5764,
+      "removeTime": 1770865260483
+    },
+    "dfb3335c-724b-4d92-a5c8-0b8a1bb7a340": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_epic.png",
+      "time": 1770861458454.13,
+      "removeTime": 1770865260484
+    },
+    "378a7950-2e81-4f5f-990c-60dc3d577d31": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_epic.svg",
+      "time": 1770806133771.856,
+      "removeTime": 1770865260484
+    },
+    "c19c55f5-4243-4756-bc09-86de573d689d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_legend.png",
+      "time": 1770861458867.024,
+      "removeTime": 1770865260485
+    },
+    "a8646ab8-c1a6-4fab-bb47-3c83b24ec583": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_legend.svg",
+      "time": 1770806149248.841,
+      "removeTime": 1770865260485
+    },
+    "b55cd112-de5e-44ac-ab0c-cb8b774091dc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_rare.png",
+      "time": 1770861459078.9133,
+      "removeTime": 1770865260485
+    },
+    "9623f12a-a59b-44ed-b076-27c3ff8989f5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\frame_rare.svg",
+      "time": 1770806119167.984,
+      "removeTime": 1770865260486
+    },
+    "58e4fa56-b3d1-4736-95eb-966767c23d3d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_redpacket.png",
+      "time": 1770861459241.4858,
+      "removeTime": 1770865260486
+    },
+    "7f552444-3240-4a14-9ec2-a50ed9fa4bfb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_redpacket.svg",
+      "time": 1770806096406.577,
+      "removeTime": 1770865260486
+    },
+    "9bb583f1-74c8-4ba0-8cb5-3af439990c62": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_reputation.png",
+      "time": 1770861456846.361,
+      "removeTime": 1770865260487
+    },
+    "d352a231-c1a3-477b-b617-e8aa9cca8e71": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_reputation.svg",
+      "time": 1770806076591.8096,
+      "removeTime": 1770865260487
+    },
+    "b3783bc7-571c-489a-b877-817dcdbba398": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_sanity.png",
+      "time": 1770861457880.6204,
+      "removeTime": 1770865260488
+    },
+    "6f2e7279-894f-45a0-9250-d20dbc79d9d2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\ui\\icon_sanity.svg",
+      "time": 1770806086996.3625,
+      "removeTime": 1770865260488
+    },
+    "96face8d-6a35-4768-9751-0b870ce8b099": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材",
+      "time": 1770861047485.6692,
+      "removeTime": 1770865260474
+    },
+    "d8036c43-bdce-4619-8498-f4bef042fce8": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack",
+      "time": 1770861047480.7356,
+      "removeTime": 1770865260474
+    },
+    "b4f17cb5-43a9-4c3f-afe8-b59bec820cce": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\scene.scene",
+      "time": 1770861054166.8691,
+      "removeTime": 1770865260488
+    },
+    "0d3165cc-510c-4e1f-a7df-09945d113984": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_boxCheckmark.png",
+      "time": 1770861046086.5576,
+      "removeTime": 1770865260489
+    },
+    "6a9c01d1-f27f-4e3b-991b-1fb69175f6ae": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_boxCross.png",
+      "time": 1770861046323.9856,
+      "removeTime": 1770865260489
+    },
+    "af937998-1047-4784-9ade-520f2e5d9607": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_boxTick.png",
+      "time": 1770861046063.8838,
+      "removeTime": 1770865260490
+    },
+    "422a6acf-5e50-4590-afaa-793d9b182933": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button00.png",
+      "time": 1770861046357.5728,
+      "removeTime": 1770865260490
+    },
+    "95b2ff4b-4191-4055-9fbf-a3d8772286ac": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button01.png",
+      "time": 1770861046387.7031,
+      "removeTime": 1770865260491
+    },
+    "1fc55099-8e31-4d1c-a096-46d3685f7410": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button02.png",
+      "time": 1770861046355.6196,
+      "removeTime": 1770865260491
+    },
+    "f2705e71-23a8-4518-9f9e-800d148c9173": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button03.png",
+      "time": 1770861046313.193,
+      "removeTime": 1770865260492
+    },
+    "950b800f-ca1e-4c55-84e2-67ea42b5899b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button04.png",
+      "time": 1770861046423.1135,
+      "removeTime": 1770865260492
+    },
+    "ed1c2100-6a9c-4405-99d8-cbb22c68cd02": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button05.png",
+      "time": 1770861046397.0786,
+      "removeTime": 1770865260493
+    },
+    "75b8e718-703b-4567-90e0-a34e5b860b43": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button06.png",
+      "time": 1770861046432.0442,
+      "removeTime": 1770865260494
+    },
+    "0e267cec-2b85-4903-9d44-20fed4407108": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button07.png",
+      "time": 1770861046455.6904,
+      "removeTime": 1770865260494
+    },
+    "bcc36d9b-bdd5-42f2-9920-af60318b9798": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button08.png",
+      "time": 1770861046250.9275,
+      "removeTime": 1770865260495
+    },
+    "033d0bb6-a451-4e4b-82b6-19d0ce98e15b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button09.png",
+      "time": 1770861046190.792,
+      "removeTime": 1770865260495
+    },
+    "ce7c2645-0e76-4030-8e42-c18dbfb88268": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button10.png",
+      "time": 1770861046416.8855,
+      "removeTime": 1770865260496
+    },
+    "c791c6fe-3808-497a-9d7b-81ef06f782f4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button11.png",
+      "time": 1770861046399.0303,
+      "removeTime": 1770865260496
+    },
+    "f03e86b2-4693-4cb8-a010-78a96a5eeaf4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button12.png",
+      "time": 1770861046431.468,
+      "removeTime": 1770865260497
+    },
+    "cd8588e8-4363-4b36-87d7-334cc8f1b0d1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_button13.png",
+      "time": 1770861046458.6545,
+      "removeTime": 1770865260498
+    },
+    "0196bf05-23d2-4470-a85f-50ceb22b6d0b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_checkmark.png",
+      "time": 1770861046164.7024,
+      "removeTime": 1770865260498
+    },
+    "142ad0b2-7710-4c17-878c-bbcbb7aba813": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_circle.png",
+      "time": 1770861046469.9985,
+      "removeTime": 1770865260499
+    },
+    "c7f17bde-0028-4625-bd9f-6daac402691e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_cross.png",
+      "time": 1770861046640.985,
+      "removeTime": 1770865260499
+    },
+    "ca36542a-2623-49cc-b344-98b2fc51d649": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_panel.png",
+      "time": 1770861046661.9497,
+      "removeTime": 1770865260499
+    },
+    "e64439cb-2e7b-4a79-93f8-d7f917f06a9f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_sliderDown.png",
+      "time": 1770861046321.0144,
+      "removeTime": 1770865260500
+    },
+    "290b6717-5125-43be-97ea-70fc83f1e9be": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_sliderLeft.png",
+      "time": 1770861046229.7307,
+      "removeTime": 1770865260500
+    },
+    "6698448f-8500-40e2-b3a4-46f67ed1cd8a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_sliderRight.png",
+      "time": 1770861046645.56,
+      "removeTime": 1770865260501
+    },
+    "12d535d1-2db2-4236-863d-37d0b529f518": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_sliderUp.png",
+      "time": 1770861046447.8125,
+      "removeTime": 1770865260501
+    },
+    "965607ef-f94e-47d1-bbb4-054baec022fd": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\blue_tick.png",
+      "time": 1770861046566.8643,
+      "removeTime": 1770865260502
+    },
+    "84947e17-0051-44ab-8fb4-dd2b13d79009": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\dropdownBottom.png",
+      "time": 1770861046289.4077,
+      "removeTime": 1770865260502
+    },
+    "45621582-c435-4084-a768-f45f03470d0a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\dropdownMid.png",
+      "time": 1770861046752.8545,
+      "removeTime": 1770865260503
+    },
+    "060e7771-353f-4273-8086-c5374f348498": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\dropdownTop.png",
+      "time": 1770861046411.98,
+      "removeTime": 1770865260503
+    },
+    "3ae9961f-14b6-47e6-a607-214f7f54f4c6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_boxCheckmark.png",
+      "time": 1770861046749.8833,
+      "removeTime": 1770865260504
+    },
+    "14956278-4ad4-4803-bffc-ae9685ce973d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_boxCross.png",
+      "time": 1770861046694.0564,
+      "removeTime": 1770865260504
+    },
+    "64941505-c9b9-495f-ae5e-89fffaecfeaa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_boxTick.png",
+      "time": 1770861046467.5012,
+      "removeTime": 1770865260505
+    },
+    "7e76baba-311b-4d31-9ec3-34f52b472589": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button00.png",
+      "time": 1770861046737.538,
+      "removeTime": 1770865260505
+    },
+    "20b55ee3-51bb-4b41-b84c-32c68c5aea73": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button01.png",
+      "time": 1770861046786.0469,
+      "removeTime": 1770865260506
+    },
+    "2138b203-0016-4dcf-9cf0-de6c7d83be4f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button02.png",
+      "time": 1770861046733.5908,
+      "removeTime": 1770865260506
+    },
+    "b032404d-12c2-4248-90cc-75f3d2a8f9a5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button03.png",
+      "time": 1770861046638.9917,
+      "removeTime": 1770865260508
+    },
+    "8511ac08-d69f-413c-8983-2a00b63cb751": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button04.png",
+      "time": 1770861046519.7566,
+      "removeTime": 1770865260508
+    },
+    "2d32b8d3-a553-4ffe-8040-d42840bef4da": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button05.png",
+      "time": 1770861046462.6145,
+      "removeTime": 1770865260509
+    },
+    "81ca4145-9849-4acf-be53-753f04aca561": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button06.png",
+      "time": 1770861046523.8408,
+      "removeTime": 1770865260509
+    },
+    "a2b60103-aab1-48c0-acad-6c055a8af5ab": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button07.png",
+      "time": 1770861046590.4902,
+      "removeTime": 1770865260510
+    },
+    "f7cec609-ba85-4ad8-a733-c0288801c7a9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button08.png",
+      "time": 1770861046140.5159,
+      "removeTime": 1770865260510
+    },
+    "5b018bba-fa94-4159-9977-b2fe0bb68ae0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button09.png",
+      "time": 1770861046099.4038,
+      "removeTime": 1770865260511
+    },
+    "1269f39d-b3e2-4f42-b871-0f689f30c65d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button10.png",
+      "time": 1770861046504.9526,
+      "removeTime": 1770865260511
+    },
+    "adb100cb-a042-46b3-9914-2fc15946c6aa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button11.png",
+      "time": 1770861046464.5725,
+      "removeTime": 1770865260512
+    },
+    "6d678453-751c-4515-bbc0-c390ab9f6e39": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button12.png",
+      "time": 1770861046521.8801,
+      "removeTime": 1770865260512
+    },
+    "991c4db3-8492-437b-9196-632c1a32e677": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_button13.png",
+      "time": 1770861046627.6418,
+      "removeTime": 1770865260513
+    },
+    "b6bfad9e-567b-499a-92b4-9990b64ac9c6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_checkmark.png",
+      "time": 1770861046376.8247,
+      "removeTime": 1770865260513
+    },
+    "18995b93-e63c-4ee7-a73e-826d83f1cf13": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_circle.png",
+      "time": 1770861046248.9722,
+      "removeTime": 1770865260514
+    },
+    "d65fb1cd-c5e3-44e2-8cc8-15ce9211cfab": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_cross.png",
+      "time": 1770861045968.5845,
+      "removeTime": 1770865260515
+    },
+    "c8e60522-2405-4952-a46d-07ec6c5be2e5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_panel.png",
+      "time": 1770861045955.802,
+      "removeTime": 1770865260515
+    },
+    "32efee78-0b0a-4bf2-a0de-8fc7e93f528c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_sliderDown.png",
+      "time": 1770861045975.0554,
+      "removeTime": 1770865260516
+    },
+    "07e5648d-e65b-4253-a429-7d35cf471e65": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_sliderLeft.png",
+      "time": 1770861046581.6538,
+      "removeTime": 1770865260516
+    },
+    "99d04422-6483-4071-b1f4-16fd1a36cd8e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_sliderRight.png",
+      "time": 1770861046743.009,
+      "removeTime": 1770865260517
+    },
+    "196cd0ea-b5a8-4435-85e8-fe2d6454a3ee": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_sliderUp.png",
+      "time": 1770861046585.6104,
+      "removeTime": 1770865260517
+    },
+    "7570c2b4-92bc-44c9-ad73-ac1878abc4e9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\green_tick.png",
+      "time": 1770861046089.042,
+      "removeTime": 1770865260518
+    },
+    "424cfb9f-77c8-4c28-bccb-018837000caa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_arrowDownGrey.png",
+      "time": 1770861046750.8577,
+      "removeTime": 1770865260518
+    },
+    "8eceeda4-57a4-4bbc-86ea-93f7b0c92af0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_arrowDownWhite.png",
+      "time": 1770861046071.7715,
+      "removeTime": 1770865260519
+    },
+    "c782ab8e-57a1-45d7-bbce-e3f4daace010": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_arrowUpGrey.png",
+      "time": 1770861046698.498,
+      "removeTime": 1770865260519
+    },
+    "a683e1e5-4369-4bd1-a777-f0f1bdf42019": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_arrowUpWhite.png",
+      "time": 1770861046771.089,
+      "removeTime": 1770865260520
+    },
+    "571f1a74-95b2-476d-bf3f-a02fd81ddf36": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_box.png",
+      "time": 1770861045966.632,
+      "removeTime": 1770865260520
+    },
+    "7802ad30-5d79-49e2-881b-874107c553d9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_boxCheckmark.png",
+      "time": 1770861046471.98,
+      "removeTime": 1770865260521
+    },
+    "188be20a-38ff-44ff-94f2-ed53ab8931c6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_boxCross.png",
+      "time": 1770861046588.5398,
+      "removeTime": 1770865260521
+    },
+    "3277df55-0851-4955-9e11-770116effe76": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_boxTick.png",
+      "time": 1770861046109.432,
+      "removeTime": 1770865260522
+    },
+    "6db849fc-1c90-49e4-bc44-f1207c24b8db": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button00.png",
+      "time": 1770861046489.6763,
+      "removeTime": 1770865260522
+    },
+    "f3bf0ca3-b0ab-4220-b89e-a84acc7c9b05": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button01.png",
+      "time": 1770861046485.77,
+      "removeTime": 1770865260523
+    },
+    "a7e713a4-aabe-473c-bcc4-a74f12275bf3": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button02.png",
+      "time": 1770861046562.9192,
+      "removeTime": 1770865260523
+    },
+    "303b95b5-717d-4498-86c9-09125fa83060": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button03.png",
+      "time": 1770861046579.171,
+      "removeTime": 1770865260524
+    },
+    "fcf7e2ea-dc92-41ff-9fa1-a0aed87601a7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button04.png",
+      "time": 1770861046761.7412,
+      "removeTime": 1770865260524
+    },
+    "c6e3926e-4626-499f-9930-559799333a21": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button05.png",
+      "time": 1770861046773.1785,
+      "removeTime": 1770865260525
+    },
+    "41726c26-7c4d-4be9-afcc-6e98da93de10": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button06.png",
+      "time": 1770861046726.2058,
+      "removeTime": 1770865260525
+    },
+    "4e151407-0eed-47b3-99e6-3b55e0dc869c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button07.png",
+      "time": 1770861046670.8647,
+      "removeTime": 1770865260526
+    },
+    "2391bc2a-02c1-42de-9ad2-11d617299416": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button08.png",
+      "time": 1770861045973.0945,
+      "removeTime": 1770865260526
+    },
+    "113da8b5-02fc-4514-b488-e8300dda9813": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button09.png",
+      "time": 1770861045977.9844,
+      "removeTime": 1770865260527
+    },
+    "0269d5fe-f061-41eb-92af-0c0545b8181f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button10.png",
+      "time": 1770861046759.74,
+      "removeTime": 1770865260527
+    },
+    "ed58a021-51bc-4379-8dad-90871eca2695": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button11.png",
+      "time": 1770861046775.1309,
+      "removeTime": 1770865260527
+    },
+    "00e81909-98ad-40c6-8855-c8b3bd3f782b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button12.png",
+      "time": 1770861046712.9314,
+      "removeTime": 1770865260528
+    },
+    "ed27023e-0c31-43e7-b354-e32f65e8d5cf": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button13.png",
+      "time": 1770861046674.3655,
+      "removeTime": 1770865260528
+    },
+    "b11d29e6-43d2-4489-92f0-5c7fac636348": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button14.png",
+      "time": 1770861046490.6501,
+      "removeTime": 1770865260530
+    },
+    "7c36240b-8421-4f2f-b1a7-c2430e9f5825": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_button15.png",
+      "time": 1770861046483.8088,
+      "removeTime": 1770865260530
+    },
+    "e1c2d190-85fc-4dbf-bf6e-8fd6d763556b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_checkmarkGrey.png",
+      "time": 1770861046286.9255,
+      "removeTime": 1770865260531
+    },
+    "e49b370c-1646-4a12-985a-3eac795cc966": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_checkmarkWhite.png",
+      "time": 1770861046442.8877,
+      "removeTime": 1770865260531
+    },
+    "97ba0e0a-4720-4ebf-9771-edaab7dbf37f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_circle.png",
+      "time": 1770861045985.9045,
+      "removeTime": 1770865260532
+    },
+    "fac9e093-b6bd-4d0d-b19b-d58adb3bce78": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_crossGrey.png",
+      "time": 1770861046667.9307,
+      "removeTime": 1770865260532
+    },
+    "0aea71a9-970d-4351-999e-03f1b077ec23": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_crossWhite.png",
+      "time": 1770861046480.8342,
+      "removeTime": 1770865260533
+    },
+    "470d67bf-9757-4391-a257-b93eecce45d7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_panel.png",
+      "time": 1770861046780.0137,
+      "removeTime": 1770865260533
+    },
+    "de0d46df-99e0-40c7-867b-1e4761f20eaa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderDown.png",
+      "time": 1770861046506.9062,
+      "removeTime": 1770865260534
+    },
+    "b4a8d665-aff8-40a0-a9d9-fb2583399531": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderEnd.png",
+      "time": 1770861046382.8127,
+      "removeTime": 1770865260535
+    },
+    "d66ba4b3-ab2a-4c20-ba2c-ef2704552199": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderHorizontal.png",
+      "time": 1770861046740.0305,
+      "removeTime": 1770865260535
+    },
+    "887466e1-7aff-42ff-b3b3-314a7aaaa0d0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderLeft.png",
+      "time": 1770861045993.8828,
+      "removeTime": 1770865260536
+    },
+    "e26fdc1f-5be2-4687-bce8-582a2d9ff5f6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderRight.png",
+      "time": 1770861046526.7693,
+      "removeTime": 1770865260536
+    },
+    "e6cb4f64-7f04-479c-b42f-07d3f1ef4b00": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderUp.png",
+      "time": 1770861046650.4407,
+      "removeTime": 1770865260536
+    },
+    "7d0c6e38-5066-4236-a19c-4247ae3d2620": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_sliderVertical.png",
+      "time": 1770861046158.2852,
+      "removeTime": 1770865260537
+    },
+    "01a10a47-3d2f-49d4-ac35-8bece454762b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_tickGrey.png",
+      "time": 1770861046354.6436,
+      "removeTime": 1770865260537
+    },
+    "f54f0585-2f2b-485d-a1de-02ad545cf0a6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\grey_tickWhite.png",
+      "time": 1770861046240.571,
+      "removeTime": 1770865260538
+    },
+    "66234915-40c5-4537-b935-32628bea29b1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_boxCheckmark.png",
+      "time": 1770861046330.3933,
+      "removeTime": 1770865260538
+    },
+    "fc98cafc-ecd9-426f-b42e-b84930e5c74a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_boxCross.png",
+      "time": 1770861046284.9714,
+      "removeTime": 1770865260539
+    },
+    "c24b956d-1b76-4b6b-a965-c8d8a514b3e5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_boxTick.png",
+      "time": 1770861046439.905,
+      "removeTime": 1770865260539
+    },
+    "3d1c33bc-0f8b-4d15-90af-92e40b53065e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button00.png",
+      "time": 1770861046259.8044,
+      "removeTime": 1770865260540
+    },
+    "e512dec7-4cd5-44c4-b15c-75c59fa043b5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button01.png",
+      "time": 1770861046275.5898,
+      "removeTime": 1770865260540
+    },
+    "a7b377b6-fb6e-4ac6-b3d2-21499eaeefbb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button02.png",
+      "time": 1770861046311.0972,
+      "removeTime": 1770865260541
+    },
+    "8e9ac21b-51aa-421e-b1ef-95c81f769d10": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button03.png",
+      "time": 1770861046276.566,
+      "removeTime": 1770865260542
+    },
+    "b0d8ac2b-2c81-4f83-817c-9f712413e358": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button04.png",
+      "time": 1770861046255.8867,
+      "removeTime": 1770865260542
+    },
+    "a6f15d29-6bfd-4fff-99f1-37c734f3cacc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button05.png",
+      "time": 1770861046186.8855,
+      "removeTime": 1770865260543
+    },
+    "369b767d-1b48-449b-9ddc-97acc8221c3a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button06.png",
+      "time": 1770861046149.8997,
+      "removeTime": 1770865260543
+    },
+    "135cd7b2-acd4-409e-afc5-9e24b6fa39b4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button07.png",
+      "time": 1770861046180.969,
+      "removeTime": 1770865260544
+    },
+    "ed0c4705-c247-4b68-8b7c-0b3e8c844a7b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button08.png",
+      "time": 1770861046426.0515,
+      "removeTime": 1770865260544
+    },
+    "5deaa043-d384-4b3e-b87c-2cea9e2a5801": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button09.png",
+      "time": 1770861046395.1138,
+      "removeTime": 1770865260544
+    },
+    "8678f460-d16e-4526-a172-2c202832b80c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button10.png",
+      "time": 1770861046252.9214,
+      "removeTime": 1770865260545
+    },
+    "c95cf1f4-d9ab-4654-bc24-74e538bb3fb6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button11.png",
+      "time": 1770861046187.8623,
+      "removeTime": 1770865260546
+    },
+    "b817290f-9b5e-4825-967f-bcfaf9069bd5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button12.png",
+      "time": 1770861046146.923,
+      "removeTime": 1770865260546
+    },
+    "b9cac3d7-ec6e-441b-ac8b-58dbf4b8ce66": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_button13.png",
+      "time": 1770861046183.946,
+      "removeTime": 1770865260547
+    },
+    "7b8bc423-b17b-4150-be1f-9eb0b19f3e05": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_checkmark.png",
+      "time": 1770861046753.8315,
+      "removeTime": 1770865260547
+    },
+    "19ed2603-3f59-42a5-a527-413763bd9f3f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_circle.png",
+      "time": 1770861046255.8867,
+      "removeTime": 1770865260548
+    },
+    "5652a7a7-4c93-4c3a-91b1-c12572d6b0b0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_cross.png",
+      "time": 1770861046530.6792,
+      "removeTime": 1770865260548
+    },
+    "94a92fa2-2495-454d-9657-6d2b6567774d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_panel.png",
+      "time": 1770861046536.5876,
+      "removeTime": 1770865260549
+    },
+    "8daaea64-09d8-4450-b944-c041235109b5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_sliderDown.png",
+      "time": 1770861046363.047,
+      "removeTime": 1770865260549
+    },
+    "005ff47d-7422-4865-b28c-c3ffab606069": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_sliderLeft.png",
+      "time": 1770861046181.979,
+      "removeTime": 1770865260550
+    },
+    "6bb17132-7122-4f70-a4d5-673c020b86b1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_sliderRight.png",
+      "time": 1770861046634.1096,
+      "removeTime": 1770865260550
+    },
+    "45ec13c8-1ebc-4881-a2da-563949cc3cfd": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_sliderUp.png",
+      "time": 1770861046171.6165,
+      "removeTime": 1770865260551
+    },
+    "1486433e-deba-4618-a01a-b7120b450ba1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\red_tick.png",
+      "time": 1770861045981.9827,
+      "removeTime": 1770865260551
+    },
+    "4e2c5e17-ca13-4a38-a476-c031c27abbd7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_boxCheckmark.png",
+      "time": 1770861046784.0886,
+      "removeTime": 1770865260552
+    },
+    "598de91f-67ef-4984-a4bc-330dd1dc6eaa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_boxCross.png",
+      "time": 1770861045998.764,
+      "removeTime": 1770865260552
+    },
+    "87e5875b-6a2a-4ca6-b4b6-4a9e1cbe283e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_boxTick.png",
+      "time": 1770861046427.0288,
+      "removeTime": 1770865260553
+    },
+    "012987ae-464b-43fc-b9ab-d8c9f88a95b7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button00.png",
+      "time": 1770861045987.859,
+      "removeTime": 1770865260554
+    },
+    "0c649195-967e-4f4f-97f5-5ad1f2906d27": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button01.png",
+      "time": 1770861045960.723,
+      "removeTime": 1770865260554
+    },
+    "7d436de9-1dcb-48b2-bfda-04c0b2cd1e27": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button02.png",
+      "time": 1770861045989.813,
+      "removeTime": 1770865260555
+    },
+    "e8a2a00a-1c03-497c-8699-7b250b14f60f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button03.png",
+      "time": 1770861046013.0518,
+      "removeTime": 1770865260555
+    },
+    "7b5638ad-cf1e-46e4-b761-c8d72e10b52d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button04.png",
+      "time": 1770861046097.4507,
+      "removeTime": 1770865260556
+    },
+    "c08860e5-c421-4f44-b92f-af9eeedf2064": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button05.png",
+      "time": 1770861046138.5234,
+      "removeTime": 1770865260556
+    },
+    "558e9b9c-eeb3-438c-ab96-3de4bf10e700": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button06.png",
+      "time": 1770861046093.5364,
+      "removeTime": 1770865260557
+    },
+    "ebaa9af5-0b65-447b-885d-b74890bd6e78": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button07.png",
+      "time": 1770861046021.94,
+      "removeTime": 1770865260557
+    },
+    "63c4b982-6f44-4a91-832d-77e076791c08": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button08.png",
+      "time": 1770861046459.6404,
+      "removeTime": 1770865260558
+    },
+    "1001403f-e441-4160-b215-aff491b1d276": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button09.png",
+      "time": 1770861046512.912,
+      "removeTime": 1770865260558
+    },
+    "bd1c8fce-85dc-45b3-ae46-603d95f3c3b5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button10.png",
+      "time": 1770861046094.5222,
+      "removeTime": 1770865260559
+    },
+    "6ddb64d1-2afb-4f17-bbbb-1855b11c1be0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button11.png",
+      "time": 1770861046143.0046,
+      "removeTime": 1770865260559
+    },
+    "48cc9ab1-928c-4683-a0a3-209b6f76e940": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button12.png",
+      "time": 1770861046091.0078,
+      "removeTime": 1770865260560
+    },
+    "3b66b5e8-ef11-4a7e-b8c1-23f57ec426d8": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_button13.png",
+      "time": 1770861046024.8774,
+      "removeTime": 1770865260560
+    },
+    "9ac9d331-2230-43ff-88fe-af521fb3c17e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_checkmark.png",
+      "time": 1770861046437.9226,
+      "removeTime": 1770865260561
+    },
+    "e55471fc-abd5-4bbb-aab1-b83f47cee391": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_circle.png",
+      "time": 1770861046531.6897,
+      "removeTime": 1770865260561
+    },
+    "27483696-a3ca-4b24-a58f-ed549bf60d71": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_cross.png",
+      "time": 1770861045958.7693,
+      "removeTime": 1770865260562
+    },
+    "54bef4ae-77b9-487d-8149-d95b83b74c3a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_panel.png",
+      "time": 1770861045968.5845,
+      "removeTime": 1770865260562
+    },
+    "872ca782-724d-4e85-ba49-dbb115b23675": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_sliderDown.png",
+      "time": 1770861046335.8547,
+      "removeTime": 1770865260563
+    },
+    "f6a8b162-91c6-4354-aff3-0520d7614c43": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_sliderLeft.png",
+      "time": 1770861046202.6467,
+      "removeTime": 1770865260563
+    },
+    "fab6b780-ba03-4e55-bec2-7e8b15f65d04": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_sliderRight.png",
+      "time": 1770861046422.1277,
+      "removeTime": 1770865260564
+    },
+    "9d33a7ce-495a-4736-a82a-f4ac55ccd7e5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_sliderUp.png",
+      "time": 1770861046069.7844,
+      "removeTime": 1770865260564
+    },
+    "35e4f4ed-9c9b-4c39-8420-25e1d5b55a39": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\免费通用UI素材\\uipack\\yellow_tick.png",
+      "time": 1770861046705.8867,
+      "removeTime": 1770865260565
+    },
+    "384a56c1-d3eb-4f94-984a-f464c488c953": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\frame_common.png",
+      "time": 1770861457666.599,
+      "removeTime": 1770865312723
+    },
+    "5bf050ad-6125-4b5f-a869-0644d8c83d51": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack",
+      "time": 1770865674149.5552,
+      "removeTime": 1770865931988
+    },
+    "0b976dd4-1813-43a1-86b0-1912a1074bb8": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_boxCheckmark.png",
+      "time": 1770861046086.5576,
+      "removeTime": 1770865931988
+    },
+    "0fcf1461-343f-472e-90d3-192a1bc89c77": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_boxCross.png",
+      "time": 1770861046323.9856,
+      "removeTime": 1770865931989
+    },
+    "0e074a32-45a0-409b-871c-f3eaa38cf79a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_boxTick.png",
+      "time": 1770861046063.8838,
+      "removeTime": 1770865931989
+    },
+    "55f46103-6e09-4492-a2d8-bdff187d9e19": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button00.png",
+      "time": 1770861046357.5728,
+      "removeTime": 1770865931989
+    },
+    "c296294c-3db7-44f9-afcc-8b1ed97b0b4d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button01.png",
+      "time": 1770861046387.7031,
+      "removeTime": 1770865931989
+    },
+    "d88b488f-5fda-4b3a-a48a-1b2dd1f98d67": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button02.png",
+      "time": 1770861046355.6196,
+      "removeTime": 1770865931989
+    },
+    "81e49e19-a660-4a01-af70-b7ed964823c9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button03.png",
+      "time": 1770861046313.193,
+      "removeTime": 1770865931989
+    },
+    "0903204c-4607-416c-9d14-9bcb6a8d69d9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button04.png",
+      "time": 1770861046423.1135,
+      "removeTime": 1770865931989
+    },
+    "5545cbd4-34e0-4c5a-ae7d-dbaea9f519fb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button05.png",
+      "time": 1770861046397.0786,
+      "removeTime": 1770865931990
+    },
+    "18f07b30-2bac-46e5-9818-98986f9eb2aa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button06.png",
+      "time": 1770861046432.0442,
+      "removeTime": 1770865931990
+    },
+    "880deb71-377a-426c-9644-4a296d1f41c0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button07.png",
+      "time": 1770861046455.6904,
+      "removeTime": 1770865931990
+    },
+    "8630c044-0dc2-4197-8beb-1a1b83c61946": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button08.png",
+      "time": 1770861046250.9275,
+      "removeTime": 1770865931990
+    },
+    "1d870ee7-7c82-4e00-8c58-b0c73a51ddd4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button09.png",
+      "time": 1770861046190.792,
+      "removeTime": 1770865931990
+    },
+    "5d35f101-a812-4a85-b334-d1b99de32c67": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button10.png",
+      "time": 1770861046416.8855,
+      "removeTime": 1770865931990
+    },
+    "6119df39-f02e-4ecc-9706-0913f8c7048b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button11.png",
+      "time": 1770861046399.0303,
+      "removeTime": 1770865931990
+    },
+    "f72b60b0-eb95-4419-9e92-a27f2e8c6d57": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button12.png",
+      "time": 1770861046431.468,
+      "removeTime": 1770865931990
+    },
+    "0fea96fa-b846-45d6-8be6-0096b2c828c8": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_button13.png",
+      "time": 1770861046458.6545,
+      "removeTime": 1770865931990
+    },
+    "01c1252b-2328-4080-9c79-d7b741de2c33": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_checkmark.png",
+      "time": 1770861046164.7024,
+      "removeTime": 1770865931990
+    },
+    "d8435293-64cd-442a-87b0-31bf73639831": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_circle.png",
+      "time": 1770861046469.9985,
+      "removeTime": 1770865931990
+    },
+    "e9469285-d238-4811-b6e8-9134211a01e4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_cross.png",
+      "time": 1770861046640.985,
+      "removeTime": 1770865931991
+    },
+    "7a5514d2-b19f-46ab-8c8e-f60226edbe80": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_panel.png",
+      "time": 1770861046661.9497,
+      "removeTime": 1770865931991
+    },
+    "02b1afea-9dd3-466d-93f4-dd15b2ab180d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_sliderDown.png",
+      "time": 1770861046321.0144,
+      "removeTime": 1770865931991
+    },
+    "0e29bfa2-f281-4ccf-bec4-0c72529b155a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_sliderLeft.png",
+      "time": 1770861046229.7307,
+      "removeTime": 1770865931991
+    },
+    "ff5b60b9-fdb4-47a5-9211-e217375ee978": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_sliderRight.png",
+      "time": 1770861046645.56,
+      "removeTime": 1770865931991
+    },
+    "0befd4c7-592a-4305-bb9e-e451177fc9bc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_sliderUp.png",
+      "time": 1770861046447.8125,
+      "removeTime": 1770865931991
+    },
+    "7784efa4-061a-47e5-95c6-8757ecc82314": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\blue_tick.png",
+      "time": 1770861046566.8643,
+      "removeTime": 1770865931991
+    },
+    "ed43c8d6-c010-4a81-9f81-867cac60dae0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\dropdownBottom.png",
+      "time": 1770861046289.4077,
+      "removeTime": 1770865931991
+    },
+    "b45082e5-685c-4239-9df0-82fb938bea65": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\dropdownMid.png",
+      "time": 1770861046752.8545,
+      "removeTime": 1770865931991
+    },
+    "12050543-e170-4ff1-bbcd-e888d04d7ce7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\dropdownTop.png",
+      "time": 1770861046411.98,
+      "removeTime": 1770865931991
+    },
+    "66e55e3d-2fdf-4f12-8314-549f391cedff": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_boxCheckmark.png",
+      "time": 1770861046749.8833,
+      "removeTime": 1770865931992
+    },
+    "c39d34c4-5677-4b7e-8c0a-b252ba63c21a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_boxCross.png",
+      "time": 1770861046694.0564,
+      "removeTime": 1770865931992
+    },
+    "ca5ec87d-0650-48e7-8f92-37e9d54f8d7a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_boxTick.png",
+      "time": 1770861046467.5012,
+      "removeTime": 1770865931992
+    },
+    "10ea02c8-7e36-466d-9ffc-d8fd96f943eb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button00.png",
+      "time": 1770861046737.538,
+      "removeTime": 1770865931992
+    },
+    "8a81071b-81e8-4e9c-9fc9-4f1d32fa4045": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button01.png",
+      "time": 1770861046786.0469,
+      "removeTime": 1770865931992
+    },
+    "c43643c0-7601-4b3d-beb3-a11135db8f64": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button02.png",
+      "time": 1770861046733.5908,
+      "removeTime": 1770865931992
+    },
+    "ba11a057-9784-4535-93b8-99dfef4f65fb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button03.png",
+      "time": 1770861046638.9917,
+      "removeTime": 1770865931992
+    },
+    "a840d9de-4f05-4ebd-b6fc-199abd68fa72": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button04.png",
+      "time": 1770861046519.7566,
+      "removeTime": 1770865931992
+    },
+    "f5ad94d0-1367-4e52-b646-e48b0b1f54c5": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button05.png",
+      "time": 1770861046462.6145,
+      "removeTime": 1770865931992
+    },
+    "e750c1e6-40c2-45a3-8ff3-49354dce0f0b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button06.png",
+      "time": 1770861046523.8408,
+      "removeTime": 1770865931993
+    },
+    "f22864c8-ce04-4279-825f-3d5c5644a8db": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button07.png",
+      "time": 1770861046590.4902,
+      "removeTime": 1770865931993
+    },
+    "564cef15-c305-4c34-84b1-a80db8f3c2a7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button08.png",
+      "time": 1770861046140.5159,
+      "removeTime": 1770865931993
+    },
+    "b06c4ac6-ba92-41d0-8d0f-409cd515782c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button09.png",
+      "time": 1770861046099.4038,
+      "removeTime": 1770865931993
+    },
+    "3df57bdd-01af-4845-98e8-e3127482dea4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button10.png",
+      "time": 1770861046504.9526,
+      "removeTime": 1770865931993
+    },
+    "1238627b-057f-425e-9c0f-dc3324b9d21f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button11.png",
+      "time": 1770861046464.5725,
+      "removeTime": 1770865931993
+    },
+    "d4cb1794-400a-4050-91bc-d3c34afc130e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button12.png",
+      "time": 1770861046521.8801,
+      "removeTime": 1770865931993
+    },
+    "bdf73f55-d476-435e-9336-23ff75293306": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_button13.png",
+      "time": 1770861046627.6418,
+      "removeTime": 1770865931993
+    },
+    "eb568006-6ca3-4883-b7ad-834883db4203": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_checkmark.png",
+      "time": 1770861046376.8247,
+      "removeTime": 1770865931993
+    },
+    "2683463d-89a9-47c8-ade8-60f8aad7699b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_circle.png",
+      "time": 1770861046248.9722,
+      "removeTime": 1770865931993
+    },
+    "0015e8a5-adcd-4a67-b64d-7c71a37e578e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_cross.png",
+      "time": 1770861045968.5845,
+      "removeTime": 1770865931994
+    },
+    "79aeed89-cc42-4fd5-a772-4126dd0c0377": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_panel.png",
+      "time": 1770861045955.802,
+      "removeTime": 1770865931994
+    },
+    "a278aec5-a9f0-40d6-ab43-9f645bd3e412": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_sliderDown.png",
+      "time": 1770861045975.0554,
+      "removeTime": 1770865931994
+    },
+    "5a143e44-ac7a-4715-b660-4d60842c8842": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_sliderLeft.png",
+      "time": 1770861046581.6538,
+      "removeTime": 1770865931994
+    },
+    "152be6f9-7957-4d1d-9e29-5fb5dadb829c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_sliderRight.png",
+      "time": 1770861046743.009,
+      "removeTime": 1770865931994
+    },
+    "8ffaf4aa-f08f-4312-afae-f9cf518c3abc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_sliderUp.png",
+      "time": 1770861046585.6104,
+      "removeTime": 1770865931994
+    },
+    "3f20009f-c8aa-4ffa-93bd-4dff5141f82e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\green_tick.png",
+      "time": 1770861046089.042,
+      "removeTime": 1770865931994
+    },
+    "f555fc84-a6f9-4781-8787-b1edc3b6ce2d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_arrowDownGrey.png",
+      "time": 1770861046750.8577,
+      "removeTime": 1770865931994
+    },
+    "dca6b926-fc83-481b-9a6c-b4f8eed579cc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_arrowDownWhite.png",
+      "time": 1770861046071.7715,
+      "removeTime": 1770865931994
+    },
+    "2ea494a9-74ff-4349-8d7a-061955114329": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_arrowUpGrey.png",
+      "time": 1770861046698.498,
+      "removeTime": 1770865931994
+    },
+    "57587736-a23c-4825-9241-038c49725493": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_arrowUpWhite.png",
+      "time": 1770861046771.089,
+      "removeTime": 1770865931994
+    },
+    "6a09a3ce-10b5-4c8f-ac48-df2861ab814a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_box.png",
+      "time": 1770861045966.632,
+      "removeTime": 1770865931994
+    },
+    "2d3817e9-e8fa-4216-bf93-6e5f13a18aa2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_boxCheckmark.png",
+      "time": 1770861046471.98,
+      "removeTime": 1770865931995
+    },
+    "aa3c2aa8-2c21-4f5e-a65b-2c05773c89be": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_boxCross.png",
+      "time": 1770861046588.5398,
+      "removeTime": 1770865931995
+    },
+    "044a35c7-b194-4ce8-af69-a6ad3121e68f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_boxTick.png",
+      "time": 1770861046109.432,
+      "removeTime": 1770865931995
+    },
+    "0d5ab00e-a306-43b0-83e8-9eb83d747eec": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button00.png",
+      "time": 1770861046489.6763,
+      "removeTime": 1770865931995
+    },
+    "ed76c3a1-5713-4ee6-99fc-b778adc5e4d2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button01.png",
+      "time": 1770861046485.77,
+      "removeTime": 1770865931995
+    },
+    "312360f6-9b89-4d59-b8a4-b59fbd352bb9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button02.png",
+      "time": 1770861046562.9192,
+      "removeTime": 1770865931995
+    },
+    "65d625e4-5afc-45b1-981b-181d3b567c33": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button03.png",
+      "time": 1770861046579.171,
+      "removeTime": 1770865931995
+    },
+    "d32f1b4b-02f5-4c7f-b6cb-e103929d1640": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button04.png",
+      "time": 1770861046761.7412,
+      "removeTime": 1770865931995
+    },
+    "2c9aee54-bf7f-4bb7-8a28-d9ca7396db1c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button05.png",
+      "time": 1770861046773.1785,
+      "removeTime": 1770865931995
+    },
+    "51a55cbb-dcc4-4fb6-bb48-7622e4b33f61": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button06.png",
+      "time": 1770861046726.2058,
+      "removeTime": 1770865931995
+    },
+    "b08ef489-c599-470f-8c0b-5155e8f318d1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button07.png",
+      "time": 1770861046670.8647,
+      "removeTime": 1770865931996
+    },
+    "abbc04ca-a086-44d4-a987-76891b763dad": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button08.png",
+      "time": 1770861045973.0945,
+      "removeTime": 1770865931996
+    },
+    "2e0eff27-b802-4a71-a154-94fd17231466": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button09.png",
+      "time": 1770861045977.9844,
+      "removeTime": 1770865931996
+    },
+    "abddf715-bb8f-4442-b4d2-94243e6a28a7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button10.png",
+      "time": 1770861046759.74,
+      "removeTime": 1770865931996
+    },
+    "c2f466fe-166d-45c9-ad1d-85d4a2294338": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button11.png",
+      "time": 1770861046775.1309,
+      "removeTime": 1770865931996
+    },
+    "4b903459-455c-4235-90f2-3db85f2218d1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button12.png",
+      "time": 1770861046712.9314,
+      "removeTime": 1770865931996
+    },
+    "b45a2e25-9e6f-415e-a54b-163e6457eaea": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button13.png",
+      "time": 1770861046674.3655,
+      "removeTime": 1770865931996
+    },
+    "1315a46b-6321-497e-9f93-188059a29caa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button14.png",
+      "time": 1770861046490.6501,
+      "removeTime": 1770865931996
+    },
+    "a13f5ce7-b631-4670-b672-0c711e58c7e1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_button15.png",
+      "time": 1770861046483.8088,
+      "removeTime": 1770865931996
+    },
+    "abc069aa-4fa8-4056-9913-8526c67bfa31": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_checkmarkGrey.png",
+      "time": 1770861046286.9255,
+      "removeTime": 1770865931996
+    },
+    "2bfd5500-eaee-4b1d-80d8-43856efd0c41": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_checkmarkWhite.png",
+      "time": 1770861046442.8877,
+      "removeTime": 1770865931996
+    },
+    "7a10a1a7-98da-4501-a16a-d45fee6ce2da": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_circle.png",
+      "time": 1770861045985.9045,
+      "removeTime": 1770865931996
+    },
+    "2ced5dfa-135e-48f0-bdec-01fbea3624ae": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_crossGrey.png",
+      "time": 1770861046667.9307,
+      "removeTime": 1770865931996
+    },
+    "add2f190-af15-4eb0-abd7-54be32f3732c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_crossWhite.png",
+      "time": 1770861046480.8342,
+      "removeTime": 1770865931997
+    },
+    "d6328504-c3a7-41a0-ae3c-a01e5546385a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_panel.png",
+      "time": 1770861046780.0137,
+      "removeTime": 1770865931997
+    },
+    "44e59089-a8b9-40ab-9951-8e53640c1a7d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderDown.png",
+      "time": 1770861046506.9062,
+      "removeTime": 1770865931997
+    },
+    "41c7fc3d-32d7-4f44-943b-a32dc301b695": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderEnd.png",
+      "time": 1770861046382.8127,
+      "removeTime": 1770865931997
+    },
+    "07aa6d6f-8388-47df-b72e-62350eba69fd": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderHorizontal.png",
+      "time": 1770861046740.0305,
+      "removeTime": 1770865931997
+    },
+    "117ca8ef-9a43-49e7-9331-4a976887c9f3": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderLeft.png",
+      "time": 1770861045993.8828,
+      "removeTime": 1770865931997
+    },
+    "b9dbab94-fa19-4176-ad19-16d8fc170d9f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderRight.png",
+      "time": 1770861046526.7693,
+      "removeTime": 1770865931997
+    },
+    "8f770795-ff63-493a-ac3a-9a48cc12f2b0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderUp.png",
+      "time": 1770861046650.4407,
+      "removeTime": 1770865931997
+    },
+    "76198867-f4b9-4e80-9682-3d45223057b1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_sliderVertical.png",
+      "time": 1770861046158.2852,
+      "removeTime": 1770865931997
+    },
+    "0f73a1bc-0296-4a8d-aaac-2185b8b151d9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_tickGrey.png",
+      "time": 1770861046354.6436,
+      "removeTime": 1770865931998
+    },
+    "bf189474-28f6-4fbf-bcae-268938a40edc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\grey_tickWhite.png",
+      "time": 1770861046240.571,
+      "removeTime": 1770865931998
+    },
+    "7b3f1d47-f139-478d-a5d1-504a55b5ee9a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_boxCheckmark.png",
+      "time": 1770861046330.3933,
+      "removeTime": 1770865931998
+    },
+    "ee246121-90b1-49d7-a0f4-7c2b9b30259b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_boxCross.png",
+      "time": 1770861046284.9714,
+      "removeTime": 1770865931998
+    },
+    "7ac886e2-e6c5-4ef5-bbb2-514f74f32988": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_boxTick.png",
+      "time": 1770861046439.905,
+      "removeTime": 1770865931998
+    },
+    "6ef7254c-830b-4f8d-ac68-b3d98607265e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button00.png",
+      "time": 1770861046259.8044,
+      "removeTime": 1770865931998
+    },
+    "94f0025b-01a8-41f8-bcae-e4e4497f06eb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button01.png",
+      "time": 1770861046275.5898,
+      "removeTime": 1770865931998
+    },
+    "1ee4b44f-fa0c-41b8-94b8-43443ef60bb4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button02.png",
+      "time": 1770861046311.0972,
+      "removeTime": 1770865931998
+    },
+    "b1e55129-a88d-4365-8bbb-a903029bd2c2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button03.png",
+      "time": 1770861046276.566,
+      "removeTime": 1770865931998
+    },
+    "a3bbd301-952b-4b17-a18c-f274acd8e9c4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button04.png",
+      "time": 1770861046255.8867,
+      "removeTime": 1770865931998
+    },
+    "00a794e8-8484-4e6a-abb7-867f252cacf1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button05.png",
+      "time": 1770861046186.8855,
+      "removeTime": 1770865931999
+    },
+    "11a05da9-2d17-476d-90db-9a2418c5a9f7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button06.png",
+      "time": 1770861046149.8997,
+      "removeTime": 1770865931999
+    },
+    "02df01e8-e35c-416f-b7c6-53e929d6f510": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button07.png",
+      "time": 1770861046180.969,
+      "removeTime": 1770865931999
+    },
+    "1d59bc7e-f5f2-4538-808b-1596caf946e4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button08.png",
+      "time": 1770861046426.0515,
+      "removeTime": 1770865931999
+    },
+    "d9750eb8-500f-44ea-aa10-44e90fae1c3e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button09.png",
+      "time": 1770861046395.1138,
+      "removeTime": 1770865931999
+    },
+    "f0fd5f63-9c91-4e04-946a-0c78c7209ccc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button10.png",
+      "time": 1770861046252.9214,
+      "removeTime": 1770865931999
+    },
+    "1836969c-77d7-485f-831b-0c1aff925aae": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button11.png",
+      "time": 1770861046187.8623,
+      "removeTime": 1770865931999
+    },
+    "9b0cf671-82a5-44fe-91ba-a6ed44d2e83b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button12.png",
+      "time": 1770861046146.923,
+      "removeTime": 1770865931999
+    },
+    "6f03776a-698e-466a-9506-e48123ddbb4f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_button13.png",
+      "time": 1770861046183.946,
+      "removeTime": 1770865931999
+    },
+    "9035dea8-3c74-486f-9afb-9fc54fb44994": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_checkmark.png",
+      "time": 1770861046753.8315,
+      "removeTime": 1770865932000
+    },
+    "e8ee9586-cf0a-43e2-a39c-442fbc815fa2": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_circle.png",
+      "time": 1770861046255.8867,
+      "removeTime": 1770865932000
+    },
+    "bf0293ed-481d-4186-a4b6-06ae914edf40": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_cross.png",
+      "time": 1770861046530.6792,
+      "removeTime": 1770865932000
+    },
+    "caf1e3c0-eead-46b7-8e01-d3d32115a166": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_panel.png",
+      "time": 1770861046536.5876,
+      "removeTime": 1770865932000
+    },
+    "d9e6181b-8cd4-4d3d-a015-985975f9a895": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_sliderDown.png",
+      "time": 1770861046363.047,
+      "removeTime": 1770865932000
+    },
+    "26d60d7a-41c9-4cb4-b85a-2842aab01cca": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_sliderLeft.png",
+      "time": 1770861046181.979,
+      "removeTime": 1770865932000
+    },
+    "2177f089-3ee1-4462-9189-b70a93f3c2f4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_sliderRight.png",
+      "time": 1770861046634.1096,
+      "removeTime": 1770865932000
+    },
+    "25e3b6f5-e272-4bb3-acac-598eb1383d6b": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_sliderUp.png",
+      "time": 1770861046171.6165,
+      "removeTime": 1770865932000
+    },
+    "b117a442-8ebd-4632-bfc1-88981934ffcf": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\red_tick.png",
+      "time": 1770861045981.9827,
+      "removeTime": 1770865932000
+    },
+    "956307f0-3746-44c3-8b23-be443076532a": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_boxCheckmark.png",
+      "time": 1770861046784.0886,
+      "removeTime": 1770865932001
+    },
+    "8e0fbb3d-e467-4528-bf59-23963e0db7cb": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_boxCross.png",
+      "time": 1770861045998.764,
+      "removeTime": 1770865932001
+    },
+    "def790a0-0df9-4d1d-83ed-0a3cad9197de": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_boxTick.png",
+      "time": 1770861046427.0288,
+      "removeTime": 1770865932001
+    },
+    "1dbd4d40-2c19-45e0-bf65-04db4471f490": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button00.png",
+      "time": 1770861045987.859,
+      "removeTime": 1770865932001
+    },
+    "8f5f3504-a3d3-4877-9206-2c91068cbe0d": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button01.png",
+      "time": 1770861045960.723,
+      "removeTime": 1770865932001
+    },
+    "d9d8dcf3-264b-41a3-a5d6-c63d15549a1f": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button02.png",
+      "time": 1770861045989.813,
+      "removeTime": 1770865932001
+    },
+    "3fc48267-9874-49ae-b51f-6c439d96fce7": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button03.png",
+      "time": 1770861046013.0518,
+      "removeTime": 1770865932002
+    },
+    "abd6f514-f82f-4644-9f3d-27e93f0d17df": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button04.png",
+      "time": 1770861046097.4507,
+      "removeTime": 1770865932002
+    },
+    "4cd91621-5705-4042-958e-88a99ecbd5d1": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button05.png",
+      "time": 1770861046138.5234,
+      "removeTime": 1770865932002
+    },
+    "c82c414d-325e-4dc4-9124-0fc18caa6f9e": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button06.png",
+      "time": 1770861046093.5364,
+      "removeTime": 1770865932002
+    },
+    "51634a41-34e3-4624-a7d9-957da58832a9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button07.png",
+      "time": 1770861046021.94,
+      "removeTime": 1770865932002
+    },
+    "978e89bb-fe28-40e3-ac88-388683e45f29": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button08.png",
+      "time": 1770861046459.6404,
+      "removeTime": 1770865932002
+    },
+    "b93976a3-822f-4f71-aad5-5706681387c0": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button09.png",
+      "time": 1770861046512.912,
+      "removeTime": 1770865932002
+    },
+    "d5f0428a-18ab-4f1a-a6d8-4a2237d742dd": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button10.png",
+      "time": 1770861046094.5222,
+      "removeTime": 1770865932002
+    },
+    "3098303d-4cef-436f-9207-5d9360e410bc": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button11.png",
+      "time": 1770861046143.0046,
+      "removeTime": 1770865932002
+    },
+    "a9944ec8-5f19-48eb-a1c2-1cf678b3df79": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button12.png",
+      "time": 1770861046091.0078,
+      "removeTime": 1770865932002
+    },
+    "7c6b5260-fa6a-4e39-a20c-0478adfa70d9": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_button13.png",
+      "time": 1770861046024.8774,
+      "removeTime": 1770865932003
+    },
+    "a244cf38-fba4-440c-87a1-51a87df62bfa": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_checkmark.png",
+      "time": 1770861046437.9226,
+      "removeTime": 1770865932003
+    },
+    "f0bfd28a-af82-4969-b554-83b1c19dec79": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_circle.png",
+      "time": 1770861046531.6897,
+      "removeTime": 1770865932003
+    },
+    "2fccf4a1-188d-4ca9-b779-8f9c657cc7b6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_cross.png",
+      "time": 1770861045958.7693,
+      "removeTime": 1770865932003
+    },
+    "68360834-3e60-459b-a404-3f3c9b1475e6": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_panel.png",
+      "time": 1770861045968.5845,
+      "removeTime": 1770865932003
+    },
+    "3f546552-8c18-4644-ac4d-60cc0d9e4740": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_sliderDown.png",
+      "time": 1770861046335.8547,
+      "removeTime": 1770865932003
+    },
+    "a8965797-d922-4e5a-a619-9896c0f4b61c": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_sliderLeft.png",
+      "time": 1770861046202.6467,
+      "removeTime": 1770865932003
+    },
+    "fd5ba1a8-8975-42ed-9de2-563e7c2501af": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_sliderRight.png",
+      "time": 1770861046422.1277,
+      "removeTime": 1770865932003
+    },
+    "93679fc7-f26d-4740-9d30-0646542d5ff4": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_sliderUp.png",
+      "time": 1770861046069.7844,
+      "removeTime": 1770865932003
+    },
+    "4ddd1f85-4549-406b-833a-e091d233eaa3": {
+      "path": "G:\\过年模拟器\\cocos_project\\assets\\resources\\texture\\uipack\\yellow_tick.png",
+      "time": 1770861046705.8867,
+      "removeTime": 1770865932003
+    }
+  }
+}

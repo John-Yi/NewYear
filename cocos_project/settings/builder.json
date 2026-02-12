@@ -1,0 +1,26 @@
+{
+  "title": "过年模拟器",
+  "packageName": "com.example.springfestival",
+  "startScene": "db://assets/scenes/Bootstrap.scene",
+  "excludeScenes": [],
+  "orientation": {
+    "landscapeLeft": false,
+    "landscapeRight": false,
+    "portrait": true,
+    "upsideDown": false
+  },
+  "webOrientation": "portrait",
+  "inlineSpriteFrames": true,
+  "inlineSpriteFrames_native": true,
+  "mergeStartScene": false,
+  "optimizeHotUpdate": false,
+  "md5Cache": false,
+  "skipCompressTexture": false,
+  "wechatgame": {
+    "appid": "wx1234567890abcdef",
+    "orientation": "portrait",
+    "separate_engine": false,
+    "REMOTE_SERVER_ROOT": "",
+    "subContext": ""
+  }
+}

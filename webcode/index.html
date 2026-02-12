@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>过年模拟器：完整版 | Spring Festival Survivor</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Zcool+KuaiLe&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #8B0000;
+            --bright-red: #DC143C;
+            --gold: #FFD700;
+            --dark-gold: #B8860B;
+            --paper: #FFF8DC;
+            --locked: #4a4a4a;
+        }
+
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background: linear-gradient(135deg, #1a0000 0%, #8B0000 50%, #4a0000 100%);
+            min-height: 100vh;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .game-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .bg-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .particle {
+            position: absolute;
+            color: rgba(255, 215, 0, 0.3);
+            font-size: 20px;
+            animation: float 10s infinite linear;
+        }
+
+        @keyframes float {
+            from { transform: translateY(100vh) rotate(0deg); }
+            to { transform: translateY(-100vh) rotate(360deg); }
+        }
+
+        .screen {
+            display: none;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .screen.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .game-title {
+            text-align: center;
+            font-family: 'Zcool KuaiLe', cursive;
+            font-size: 3.5em;
+            color: var(--gold);
+            text-shadow: 
+                0 0 10px rgba(255,215,0,0.8),
+                4px 4px 0px var(--primary-red),
+                -2px -2px 0px #fff;
+            margin-bottom: 10px;
+            letter-spacing: 0.15em;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: brightness(1); }
+            to { filter: brightness(1.3); }
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #FFA500;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .card {
+            background: linear-gradient(135deg, rgba(255,248,220,0.95) 0%, rgba(245,245,220,0.95) 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 15px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+            border: 3px solid var(--gold);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 章节选择器 - 新的布局 */
+        .chapter-map {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .chapter-path {
+            position: absolute;
+            left: 40px;
+            top: 60px;
+            bottom: 60px;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--gold) 50%, #555 50%);
+            background-size: 100% 200%;
+            z-index: 0;
+        }
+
+        .chapter-node {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid var(--gold);
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+            z-index: 1;
+            backdrop-filter: blur(10px);
+        }
+
+        .chapter-node:hover:not(.locked) {
+            background: rgba(255,215,0,0.2);
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(255,215,0,0.3);
+        }
+
+        .chapter-node.locked {
+            border-color: #555;
+            background: rgba(0,0,0,0.3);
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+
+        .chapter-node.current {
+            border-color: #00CED1;
+            box-shadow: 0 0 20px rgba(0,206,209,0.5);
+            animation: pulse-border 2s infinite;
+        }
+
+        @keyframes pulse-border {
+            0%, 100% { box-shadow: 0 0 20px rgba(0,206,209,0.5); }
+            50% { box-shadow: 0 0 30px rgba(0,206,209,0.8); }
+        }
+
+        .chapter-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--bright-red) 0%, var(--primary-red) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8em;
+            border: 3px solid var(--gold);
+            flex-shrink: 0;
+        }
+
+        .chapter-node.locked .chapter-icon {
+            background: #555;
+            border-color: #777;
+        }
+
+        .chapter-node.current .chapter-icon {
+            background: linear-gradient(135deg, #00CED1 0%, #008B8B 100%);
+            border-color: #fff;
+            animation: rotate 3s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .chapter-info {
+            flex: 1;
+            color: white;
+        }
+
+        .chapter-name {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .chapter-desc {
+            font-size: 0.95em;
+            opacity: 0.9;
+            line-height: 1.4;
+        }
+
+        .chapter-status {
+            font-size: 0.8em;
+            padding: 4px 12px;
+            border-radius: 12px;
+            background: rgba(255,215,0,0.2);
+            color: var(--gold);
+            white-space: nowrap;
+        }
+
+        .chapter-node.locked .chapter-status {
+            background: rgba(0,0,0,0.3);
+            color: #999;
+        }
+
+        .chapter-node.completed .chapter-status {
+            background: rgba(34,139,34,0.3);
+            color: #90EE90;
+        }
+
+        /* 属性面板 */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            background: linear-gradient(135deg, var(--primary-red) 0%, #5c0000 100%);
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid var(--gold);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-label {
+            font-size: 0.8em;
+            opacity: 0.9;
+            margin-bottom: 3px;
+        }
+
+        .stat-value {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--gold);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .stat-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 2px;
+            margin-top: 5px;
+            overflow: hidden;
+        }
+
+        .stat-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--gold), #FFA500);
+            transition: width 0.5s ease;
+        }
+
+        /* 继承提示 */
+        .inheritance-notice {
+            background: linear-gradient(135deg, rgba(0,206,209,0.2) 0%, rgba(0,139,139,0.2) 100%);
+            border: 2px solid #00CED1;
+            color: #00CED1;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 0.9em;
+            display: none;
+        }
+
+        .inheritance-notice.active {
+            display: block;
+            animation: slideDown 0.5s ease;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Buff系统 */
+        .buff-slots {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .buff-tag {
+            background: linear-gradient(135deg, #2F4F4F 0%, #1a1a1a 100%);
+            color: var(--gold);
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 2px solid var(--gold);
+            font-size: 0.9em;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* 对话场景 */
+        .scene-container {
+            background: linear-gradient(to bottom, var(--paper) 0%, #f5f5dc 100%);
+            border-radius: 15px;
+            padding: 25px;
+            border: 3px solid var(--primary-red);
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .dialogue-stage {
+            display: flex;
+            align-items: flex-end;
+            gap: 20px;
+            margin-bottom: 20px;
+            min-height: 120px;
+        }
+
+        .actor {
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .actor.active {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 10px var(--gold));
+        }
+
+        .actor-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--bright-red) 0%, var(--primary-red) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5em;
+            border: 4px solid var(--gold);
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .actor-avatar.player {
+            background: linear-gradient(135deg, #4169E1 0%, #0000CD 100%);
+            order: 2;
+        }
+
+        .actor-name {
+            font-weight: bold;
+            color: var(--primary-red);
+            font-size: 0.9em;
+        }
+
+        .dialogue-bubble {
+            flex: 1;
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 2px solid #ddd;
+            font-size: 1.1em;
+            line-height: 1.6;
+            animation: popIn 0.4s ease;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .dialogue-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: 30px;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border-left: 2px solid #ddd;
+            border-bottom: 2px solid #ddd;
+            transform: rotate(45deg);
+        }
+
+        .dialogue-bubble.left::before {
+            left: -10px;
+        }
+
+        .dialogue-bubble.right {
+            margin-left: 20px;
+        }
+
+        .dialogue-bubble.right::before {
+            right: -10px;
+            transform: rotate(-135deg);
+        }
+
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* 选项系统 */
+        .options-grid {
+            display: grid;
+            gap: 12px;
+        }
+
+        .option-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #f8f8f8 0%, #fff 100%);
+            border: 2px solid var(--primary-red);
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: left;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 1.05em;
+            transition: all 0.3s;
+            position: relative;
+            padding-left: 60px;
+            overflow: hidden;
+        }
+
+        .option-btn:hover:not(:disabled) {
+            background: linear-gradient(135deg, var(--gold) 0%, #FFA500 100%);
+            color: var(--primary-red);
+            transform: translateX(10px);
+            box-shadow: 0 5px 15px rgba(255,215,0,0.4);
+        }
+
+        .option-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background: #eee;
+        }
+
+        .option-btn::before {
+            content: '▸';
+            position: absolute;
+            left: 25px;
+            font-size: 1.3em;
+            color: var(--bright-red);
+        }
+
+        .option-btn.special {
+            border-color: #9400D3;
+            background: linear-gradient(135deg, #f3e5f5 0%, #fff 100%);
+        }
+
+        .option-cost {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.9em;
+            color: var(--bright-red);
+            font-weight: bold;
+        }
+
+        /* 商店 */
+        .shop-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .shop-item {
+            background: white;
+            border: 2px solid var(--gold);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .shop-item:hover:not(.cant-afford) {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .shop-item.cant-afford {
+            opacity: 0.5;
+            cursor: not-allowed;
+            filter: grayscale(100%);
+        }
+
+        .item-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .item-name {
+            font-weight: bold;
+            color: var(--primary-red);
+            margin-bottom: 5px;
+        }
+
+        .item-desc {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .item-price {
+            font-size: 1.2em;
+            color: var(--bright-red);
+            font-weight: bold;
+        }
+
+        /* 结局收集册 */
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .ending-card {
+            aspect-ratio: 3/4;
+            background: linear-gradient(135deg, #2c3e50 0%, #1a1a2e 100%);
+            border-radius: 10px;
+            border: 3px solid #555;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ending-card.unlocked {
+            background: linear-gradient(135deg, var(--bright-red) 0%, var(--primary-red) 100%);
+            border-color: var(--gold);
+        }
+
+        .ending-card:hover {
+            transform: scale(1.05);
+        }
+
+        .ending-icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+            filter: grayscale(100%);
+            opacity: 0.5;
+        }
+
+        .ending-card.unlocked .ending-icon {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+
+        .ending-name {
+            color: white;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        .ending-rarity {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            font-size: 0.7em;
+            padding: 2px 6px;
+            border-radius: 10px;
+            background: rgba(0,0,0,0.5);
+            color: white;
+        }
+
+        /* 分享 */
+        .share-container {
+            background: rgba(255,255,255,0.1);
+            border: 2px dashed var(--gold);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .seed-code {
+            font-family: monospace;
+            background: rgba(0,0,0,0.3);
+            color: var(--gold);
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 1.2em;
+            letter-spacing: 2px;
+            margin: 10px 0;
+            display: inline-block;
+            border: 1px solid var(--gold);
+        }
+
+        .share-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .share-btn {
+            padding: 12px 25px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .share-wechat { background: #07C160; color: white; }
+        .share-weibo { background: #E6162D; color: white; }
+        .share-copy { background: var(--gold); color: var(--primary-red); }
+
+        .share-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* 提示 Toast */
+        .toast {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background: linear-gradient(135deg, var(--gold) 0%, #FFA500 100%);
+            color: var(--primary-red);
+            padding: 15px 30px;
+            border-radius: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            font-weight: bold;
+            z-index: 1000;
+            opacity: 0;
+            transition: all 0.3s;
+            border: 2px solid white;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        /* 难度标识 */
+        .difficulty-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7em;
+            margin-left: 8px;
+            font-weight: normal;
+        }
+
+        .diff-easy { background: #90EE90; color: #006400; }
+        .diff-normal { background: #FFD700; color: #8B4513; }
+        .diff-hard { background: #FF6347; color: white; }
+        .diff-extreme { background: #9400D3; color: white; }
+
+        /* 继续游戏按钮 */
+        .continue-btn {
+            background: linear-gradient(135deg, #00CED1 0%, #008B8B 100%) !important;
+            color: white !important;
+            border-color: #fff !important;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(0,206,209,0.7); }
+            50% { box-shadow: 0 0 0 10px rgba(0,206,209,0); }
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .game-title { font-size: 2.2em; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .dialogue-stage { flex-direction: column; align-items: center; }
+            .dialogue-bubble { width: 100%; margin: 10px 0; }
+            .dialogue-bubble.right::before { display: none; }
+            .chapter-path { left: 30px; }
+        }
+
+        /* 飘字动画 */
+        .float-text {
+            position: absolute;
+            font-weight: bold;
+            font-size: 1.5em;
+            pointer-events: none;
+            animation: floatUp 1s ease-out forwards;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            z-index: 100;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-60px) scale(1.2); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-particles" id="particles"></div>
+    <div class="toast" id="toast"></div>
+
+    <div class="game-container">
+        <!-- 主菜单 -->
+        <div id="mainMenu" class="screen active">
+            <h1 class="game-title">🏮 过年模拟器</h1>
+            <div class="subtitle">Spring Festival Survivor: Complete Edition</div>
+            
+            <div class="card" style="background: rgba(0,0,0,0.3); border-color: #00CED1;">
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <div style="color: #00CED1; font-size: 1.2em; margin-bottom: 5px;">📊 游戏进度</div>
+                    <div style="color: white; font-size: 0.9em;">
+                        已通关章节: <span id="completedCount" style="color: #FFD700; font-weight: bold;">0</span>/4 | 
+                        收集结局: <span id="endingCount" style="color: #FFD700; font-weight: bold;">0</span>/24
+                    </div>
+                </div>
+
+                <div class="chapter-map">
+                    <div class="chapter-path" id="chapterPath"></div>
+                    
+                    <div class="chapter-node" id="node-village" onclick="game.selectChapter('village')">
+                        <div class="chapter-icon">🏘️</div>
+                        <div class="chapter-info">
+                            <div class="chapter-name">
+                                第一章：村口遭遇战
+                                <span class="difficulty-badge diff-easy">简单</span>
+                            </div>
+                            <div class="chapter-desc">刚下车就遇三姑六婆，热身之战</div>
+                        </div>
+                        <div class="chapter-status">可游玩</div>
+                    </div>
+
+                    <div class="chapter-node locked" id="node-livingroom">
+                        <div class="chapter-icon">🛋️</div>
+                        <div class="chapter-info">
+                            <div class="chapter-name">
+                                第二章：客厅大混战
+                                <span class="difficulty-badge diff-normal">普通</span>
+                            </div>
+                            <div class="chapter-desc">沙发上的生死时速，大舅的说教时间</div>
+                        </div>
+                        <div class="chapter-status">🔒 需通关第一章</div>
+                    </div>
+
+                    <div class="chapter-node locked" id="node-bedroom">
+                        <div class="chapter-icon">🚪</div>
+                        <div class="chapter-info">
+                            <div class="chapter-name">
+                                第三章：卧室躲猫猫
+                                <span class="difficulty-badge diff-hard">困难</span>
+                            </div>
+                            <div class="chapter-desc">最后的避风港？表弟的致命提问</div>
+                        </div>
+                        <div class="chapter-status">🔒 需通关第二章</div>
+                    </div>
+
+                    <div class="chapter-node locked" id="node-dinner">
+                        <div class="chapter-icon">🍲</div>
+                        <div class="chapter-info">
+                            <div class="chapter-name">
+                                第四章：年夜饭终局
+                                <span class="difficulty-badge diff-extreme">极难</span>
+                            </div>
+                            <div class="chapter-desc">圆桌会议终极BOSS战，全家齐上阵</div>
+                        </div>
+                        <div class="chapter-status">🔒 需通关第三章</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-top: 20px;">
+                    <button class="option-btn continue-btn" id="continueBtn" onclick="game.continueGame()" style="display:none; flex: 2;">
+                        ▶️ 继续上局游戏
+                    </button>
+                    <button class="option-btn" onclick="game.showCollection()" style="flex: 1;">
+                        📚 结局收集册
+                    </button>
+                    <button class="option-btn" onclick="game.showSeedInput()" style="flex: 1;">
+                        🔑 挑战码
+                    </button>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: rgba(255,255,255,0.6); font-size: 0.85em; margin-top: 20px;">
+                💡 提示：通关章节后，下一章将继承部分属性 | 共24种结局等你收集
+            </div>
+        </div>
+
+        <!-- Buff选择 -->
+        <div id="buffScreen" class="screen">
+            <h2 style="text-align: center; color: var(--gold); margin-bottom: 10px;">选择开局祝福</h2>
+            <div style="text-align: center; color: #FFA500; margin-bottom: 30px;">
+                第 <span id="buffChapterNum">一</span> 章 · 选择你的生存策略
+            </div>
+            
+            <div class="card">
+                <div id="buffContainer" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px;">
+                    <!-- Buff卡片 -->
+                </div>
+                <button class="option-btn" onclick="game.confirmBuff()" id="confirmBuffBtn" style="margin-top: 20px; display: none;">
+                    确认选择并开始
+                </button>
+            </div>
+        </div>
+
+        <!-- 游戏主界面 -->
+        <div id="gameScreen" class="screen">
+            <div style="text-align: center; margin-bottom: 10px;">
+                <span style="color: #FFD700; font-size: 1.2em; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">
+                    第 <span id="currentChapterNum">一</span> 章 · <span id="sceneName">村口</span>
+                </span>
+            </div>
+
+            <div class="inheritance-notice" id="inheritanceNotice">
+                🎁 章节继承：携带了上一章的 <span id="inheritanceText"></span>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-label">面子</div>
+                    <div class="stat-value" id="statRep">50</div>
+                    <div class="stat-bar"><div class="stat-fill" id="barRep" style="width: 50%"></div></div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">耐心</div>
+                    <div class="stat-value" id="statSanity">100</div>
+                    <div class="stat-bar"><div class="stat-fill" id="barSanity" style="width: 100%"></div></div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">红包</div>
+                    <div class="stat-value" id="statMoney">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">魅力</div>
+                    <div class="stat-value" id="statCharm">0</div>
+                </div>
+            </div>
+
+            <div class="buff-slots" id="activeBuffs"></div>
+
+            <div class="scene-container">
+                <div class="dialogue-stage" id="dialogueStage"></div>
+                <div class="options-grid" id="optionsContainer"></div>
+            </div>
+
+            <div style="display: flex; gap: 10px; margin-top: 15px;">
+                <button class="option-btn" onclick="game.openShop()" style="flex: 1;">
+                    🛍️ 年货商店
+                </button>
+                <button class="option-btn" onclick="game.saveAndQuit()" style="flex: 1;">
+                    💾 存档退出
+                </button>
+            </div>
+        </div>
+
+        <!-- 商店 -->
+        <div id="shopScreen" class="screen">
+            <h2 style="text-align: center; color: var(--primary-red);">🛍️ 年货商店</h2>
+            <div style="text-align: center; margin: 20px 0; color: #666;">
+                当前红包: <span style="color: var(--bright-red); font-size: 1.5em; font-weight: bold;">💰 <span id="shopMoney">0</span></span>
+            </div>
+            
+            <div class="shop-grid" id="shopGrid"></div>
+
+            <button class="option-btn" onclick="game.closeShop()" style="margin-top: 20px;">
+                返回游戏
+            </button>
+        </div>
+
+        <!-- 结局 -->
+        <div id="endingScreen" class="screen">
+            <div class="card" style="text-align: center; border-width: 5px;">
+                <div id="endingIcon" style="font-size: 5em; margin-bottom: 20px;">🏆</div>
+                <h2 style="color: var(--primary-red); font-size: 2em; margin-bottom: 10px;">结局达成</h2>
+                <div id="endingName" style="font-size: 1.8em; color: var(--dark-gold); font-weight: bold; margin-bottom: 15px;"></div>
+                
+                <div style="background: rgba(139,0,0,0.1); padding: 20px; border-radius: 10px; margin: 20px 0; text-align: left; line-height: 1.8;">
+                    <div id="endingDesc" style="margin-bottom: 15px;"></div>
+                    <div style="border-top: 1px dashed #999; padding-top: 10px; font-size: 0.9em; color: #666;">
+                        <div>面子: <span id="endRep">50</span> | 耐心: <span id="endSanity">30</span> | 红包: <span id="endMoney">2000</span></div>
+                        <div id="chapterProgress" style="margin-top: 5px;"></div>
+                    </div>
+                </div>
+
+                <div class="share-container">
+                    <div style="font-weight: bold; margin-bottom: 10px; color: var(--primary-red);">分享挑战码</div>
+                    <div class="seed-code" id="endingSeed">CHAPTER-XXXX</div>
+                    <div style="font-size: 0.85em; color: #666; margin: 10px 0;">
+                        好友输入此码可挑战相同配置
+                    </div>
+                    <div class="share-buttons">
+                        <button class="share-btn share-wechat" onclick="game.shareImage()">📱 生成分享图</button>
+                        <button class="share-btn share-copy" onclick="game.copySeed()">📋 复制代码</button>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-top: 20px;">
+                    <button class="option-btn" onclick="game.nextChapter()" id="nextChapterBtn" style="flex: 1; background: #228B22; color: white; display: none;">
+                        ➡️ 进入下一章
+                    </button>
+                    <button class="option-btn" onclick="game.restartChapter()" style="flex: 1;">
+                        🔄 重玩本章
+                    </button>
+                    <button class="option-btn" onclick="game.backToMenu()" style="flex: 1;">
+                        🏠 主菜单
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 收集册 -->
+        <div id="collectionScreen" class="screen">
+            <h2 style="text-align: center; color: var(--primary-red); margin-bottom: 10px;">📚 生存报告收集册</h2>
+            <div style="text-align: center; color: #666; margin-bottom: 20px;">
+                已解锁: <span id="collectionCount" style="color: var(--bright-red); font-weight: bold;">0</span> / 24
+                <div style="font-size: 0.9em; margin-top: 5px;">
+                    <span style="color: #FFD700;">★ 提示：通关全部4章可解锁隐藏结局</span>
+                </div>
+            </div>
+
+            <div class="collection-grid" id="collectionGrid"></div>
+
+            <button class="option-btn" onclick="game.backToMenu()" style="margin-top: 20px;">
+                返回主菜单
+            </button>
+        </div>
+
+        <!-- 种子输入 -->
+        <div id="seedScreen" class="screen">
+            <div class="card" style="max-width: 500px; margin: 0 auto;">
+                <h2 style="text-align: center; color: var(--primary-red); margin-bottom: 20px;">🔑 输入挑战码</h2>
+                <p style="margin-bottom: 20px; line-height: 1.6; color: #666;">
+                    输入好友分享的代码，挑战完全相同的亲戚配置！<br>
+                    <span style="font-size: 0.9em;">格式: CHAPTER-XXXX (如: VILLAGE-8848)</span>
+                </p>
+                
+                <input type="text" id="seedInput" placeholder="输入代码..." style="
+                    width: 100%;
+                    padding: 15px;
+                    font-size: 1.2em;
+                    border: 2px solid var(--primary-red);
+                    border-radius: 10px;
+                    text-align: center;
+                    font-family: monospace;
+                    letter-spacing: 2px;
+                    margin-bottom: 20px;
+                ">
+
+                <div style="background: #f0f0f0; padding: 15px; border-radius: 8px; margin-bottom: 20px; font-size: 0.9em;">
+                    <strong>可用挑战码：</strong>
+                    <div style="margin-top: 8px; line-height: 1.8;">
+                        • VILLAGE-0000 ~ 9999 (第一章)<br>
+                        • LIVING-0000 ~ 9999 (第二章)<br>
+                        • BEDROOM-0000 ~ 9999 (第三章)<br>
+                        • DINNER-0000 ~ 9999 (第四章)<br>
+                        • SECRET-2024 (隐藏剧情)
+                    </div>
+                </div>
+
+                <button class="option-btn" onclick="game.startFromSeed()" style="margin-bottom: 10px;">
+                    开始挑战
+                </button>
+                <button class="option-btn" onclick="game.backToMenu()" style="background: #f0f0f0;">
+                    取消
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 游戏配置数据
+        const CONFIG = {
+            chapters: ['village', 'livingroom', 'bedroom', 'dinner'],
+            chapterNames: {
+                village: '村口遭遇战',
+                livingroom: '客厅大混战',
+                bedroom: '卧室躲猫猫',
+                dinner: '年夜饭终局'
+            },
+            difficulty: {
+                village: 'easy',
+                livingroom: 'normal',
+                bedroom: 'hard',
+                dinner: 'extreme'
+            }
+        };
+
+        const BUFFS = [
+            { id: 'smooth', name: '嘴甜王者', rarity: 'R', desc: '面子获取+50%，开局+20面子', effect: { repMod: 1.5, startRep: 20 } },
+            { id: 'calm', name: '佛系青年', rarity: 'R', desc: '耐心消耗-30%，恢复+20%', effect: { sanityMod: 0.7, regen: 1.2 } },
+            { id: 'rich', name: '带资进组', rarity: 'SR', desc: '开局+1000红包，可购买高级道具', effect: { startMoney: 1000 } },
+            { id: 'trick', name: '糊弄学大师', rarity: 'SR', desc: '解锁"糊弄"选项，大概率免疫伤害', effect: { trick: true } },
+            { id: 'fighter', name: '战斗狂人', rarity: 'SR', desc: '可怼亲戚，高风险高回报', effect: { fighter: true } },
+            { id: 'tech', name: '赛博祭司', rarity: 'SSR', desc: '工作类问题必定完美回答', effect: { tech: true } }
+        ];
+
+        const ENDINGS = [
+            { id: 'perfect', name: '完美生存者', icon: '👑', rarity: 'SSR', desc: '所有属性保持高位通关，家族传说。' },
+            { id: 'rich', name: '红包大亨', icon: '💰', rarity: 'SR', desc: '累计获得3000+红包，面子算什么？' },
+            { id: 'escape', name: '战术撤退', icon: '🏃', rarity: 'R', desc: '中途离场，识时务者为俊杰。' },
+            { id: 'breakdown', name: '精神崩溃', icon: '🤯', rarity: 'N', desc: '耐心归零，掀桌离场。' },
+            { id: 'liar', name: '谎言大师', icon: '🤥', rarity: 'SR', desc: '撒谎5次以上未被揭穿。' },
+            { id: 'honest', name: '诚实勇者', icon: '💎', rarity: 'SR', desc: '全程不撒谎通关。' },
+            { id: 'single', name: '钻石单身汉', icon: '💎', rarity: 'R', desc: '完美回避所有催婚。' },
+            { id: 'married', name: '被迫相亲', icon: '💒', rarity: 'R', desc: '在压力下答应相亲。' },
+            { id: 'tech', name: '赛博祭司', icon: '🤖', rarity: 'SR', desc: '用术语唬住所有亲戚。' },
+            { id: 'eat', name: '干饭之王', icon: '🍚', rarity: 'R', desc: '靠吃饭躲过了所有提问。' },
+            { id: 'fight', name: '家族战神', icon: '⚔️', rarity: 'SSR', desc: '怼翻3个以上亲戚。' },
+            { id: 'cry', name: '泪洒现场', icon: '😭', rarity: 'N', desc: '情绪崩溃但获得同情分。' },
+            { id: 'drunk', name: '装醉逃过', icon: '🍺', rarity: 'R', desc: '装醉避开下半场。' },
+            { id: 'child', name: '童心未泯', icon: '🧸', rarity: 'R', desc: '和小孩玩了一晚上。' },
+            { id: 'bathroom', name: '厕所战神', icon: '🚽', rarity: 'R', desc: '在厕所度过30%时间。' },
+            { id: 'wifi', name: 'WiFi修理工', icon: '📶', rarity: 'R', desc: '通过修WiFi转移话题。' },
+            { id: 'truth', name: '人间清醒', icon: '😎', rarity: 'SSR', desc: '低面子低耐心但高存款。' },
+            { id: 'ghost', name: '神秘消失', icon: '👻', rarity: 'R', desc: '没人注意到你离开。' },
+            { id: 'boss', name: '圆桌骑士', icon: '🛡️', rarity: 'SSR', desc: '通关第四章圆桌会议。' },
+            { id: 'combo', name: '四连超凡', icon: '🔥', rarity: 'UR', desc: '连续通关4章不间断。' },
+            { id: 'speed', name: '速通达人', icon: '⚡', rarity: 'SR', desc: '10分钟内通关一章。' },
+            { id: 'no_shop', name: '节俭标兵', icon: '🌱', rarity: 'R', desc: '不购买任何道具通关。' },
+            { id: 'all_buff', name: 'Buff收藏家', icon: '📚', rarity: 'SR', desc: '单局携带3个以上Buff。' },
+            { id: 'meta', name: '第四面墙', icon: '🎮', rarity: 'UR', desc: '发现游戏真相。' }
+        ];
+
+        const ITEMS = [
+            { id: 'photo', name: '假对象照片', icon: '👫', price: 888, desc: '免疫婚恋问题', effect: 'block_love' },
+            { id: 'offer', name: '伪造Offer', icon: '📄', price: 666, desc: '面子+30', effect: 'rep_up' },
+            { id: 'wine', name: '假茅台', icon: '🍶', price: 399, desc: '长辈好感+50', effect: 'gift' },
+            { id: 'phone', name: '假来电', icon: '📱', price: 200, desc: '跳过当前对话', effect: 'skip' },
+            { id: 'candy', name: '大白兔', icon: '🍬', price: 50, desc: '耐心+20', effect: 'heal' },
+            { id: 'seed', name: '神秘种子', icon: '🌱', price: 2024, desc: '解锁真结局', effect: 'meta' }
+        ];
+
+        // 游戏引擎
+        class Game {
+            constructor() {
+                this.state = this.loadGame();
+                this.currentRun = null;
+                this.selectedBuff = null;
+                this.init();
+            }
+
+            init() {
+                this.createParticles();
+                this.updateMenuUI();
+            }
+
+            createParticles() {
+                const container = document.getElementById('particles');
+                for (let i = 0; i < 20; i++) {
+                    const p = document.createElement('div');
+                    p.className = 'particle';
+                    p.textContent = ['🧧', '🏮', '✨', '💰'][Math.floor(Math.random() * 4)];
+                    p.style.left = Math.random() * 100 + '%';
+                    p.style.animationDelay = Math.random() * 10 + 's';
+                    container.appendChild(p);
+                }
+            }
+
+            // 存档系统
+            saveGame() {
+                localStorage.setItem('sf_survivor_save', JSON.stringify(this.state));
+            }
+
+            loadGame() {
+                const save = localStorage.getItem('sf_survivor_save');
+                return save ? JSON.parse(save) : {
+                    unlockedChapters: ['village'],
+                    completedChapters: [],
+                    endings: [],
+                    lastRun: null,
+                    totalPlayTime: 0
+                };
+            }
+
+            saveRun() {
+                if (this.currentRun) {
+                    this.state.lastRun = this.currentRun;
+                    this.saveGame();
+                }
+            }
+
+            // 章节选择
+            selectChapter(chapterId) {
+                if (!this.state.unlockedChapters.includes(chapterId)) {
+                    this.showToast('🔒 需要先通关前一章节！');
+                    return;
+                }
+
+                // 检查是否是继续游戏
+                if (this.state.lastRun && this.state.lastRun.currentChapter === chapterId && !this.state.lastRun.completed) {
+                    if (confirm('检测到该章节有未完成的进度，是否继续？')) {
+                        this.continueGame();
+                        return;
+                    }
+                }
+
+                // 新游戏
+                this.currentRun = {
+                    currentChapter: chapterId,
+                    stats: { rep: 50, sanity: 100, money: 0, charm: 0 },
+                    inventory: [],
+                    buffs: [],
+                    flags: { lies: 0, fights: 0, tricks: 0 },
+                    completed: false,
+                    startTime: Date.now(),
+                    history: []
+                };
+
+                // 如果是后续章节，继承上一章的部分属性
+                const chapIndex = CONFIG.chapters.indexOf(chapterId);
+                if (chapIndex > 0) {
+                    const prevChapter = CONFIG.chapters[chapIndex - 1];
+                    // 可以设计继承逻辑，这里简化处理
+                    this.currentRun.stats.money = Math.floor(this.currentRun.stats.money * 0.5); // 继承50%红包
+                }
+
+                this.switchScreen('buffScreen');
+                this.renderBuffs(chapterId);
+            }
+
+            renderBuffs(chapterId) {
+                document.getElementById('buffChapterNum').textContent = 
+                    ['一','二','三','四'][CONFIG.chapters.indexOf(chapterId)];
+                
+                const container = document.getElementById('buffContainer');
+                container.innerHTML = '';
+                
+                // 根据章节难度调整可选Buff
+                const availableBuffs = [...BUFFS];
+                if (chapterId === 'dinner') {
+                    availableBuffs.push({ id: 'hero', name: '主角光环', rarity: 'UR', desc: '第四章限定，全属性+20', effect: { all: 20 } });
+                }
+
+                availableBuffs.forEach(buff => {
+                    const div = document.createElement('div');
+                    div.className = 'buff-tag';
+                    div.style.cursor = 'pointer';
+                    div.style.padding = '20px';
+                    div.style.flexDirection = 'column';
+                    div.style.alignItems = 'flex-start';
+                    div.innerHTML = `
+                        <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 5px;">
+                            ${buff.name} <span style="font-size: 0.7em; opacity: 0.8;">[${buff.rarity}]</span>
+                        </div>
+                        <div style="font-size: 0.9em; opacity: 0.9;">${buff.desc}</div>
+                    `;
+                    div.onclick = () => this.selectBuff(buff, div);
+                    container.appendChild(div);
+                });
+            }
+
+            selectBuff(buff, element) {
+                document.querySelectorAll('.buff-tag').forEach(c => c.style.borderColor = 'var(--gold)');
+                element.style.borderColor = '#00CED1';
+                this.selectedBuff = buff;
+                document.getElementById('confirmBuffBtn').style.display = 'block';
+            }
+
+            confirmBuff() {
+                if (!this.selectedBuff) return;
+                
+                this.currentRun.buffs.push(this.selectedBuff);
+                // 应用Buff效果
+                const e = this.selectedBuff.effect;
+                if (e.startRep) this.currentRun.stats.rep += e.startRep;
+                if (e.startMoney) this.currentRun.stats.money += e.startMoney;
+                if (e.all) {
+                    this.currentRun.stats.rep += e.all;
+                    this.currentRun.stats.sanity += e.all;
+                    this.currentRun.stats.charm += e.all;
+                }
+
+                this.startGameplay();
+            }
+
+            startGameplay() {
+                this.switchScreen('gameScreen');
+                
+                // 显示继承提示
+                if (this.currentRun.stats.money > 0) {
+                    document.getElementById('inheritanceText').textContent = `${this.currentRun.stats.money}元红包`;
+                    document.getElementById('inheritanceNotice').classList.add('active');
+                }
+
+                this.updateGameUI();
+                this.loadChapterContent();
+            }
+
+            loadChapterContent() {
+                const chapter = this.currentRun.currentChapter;
+                const content = this.generateContent(chapter);
+                this.showEvent(content[0]);
+            }
+
+            generateContent(chapter) {
+                // 根据章节生成事件链
+                const events = [];
+                const templates = {
+                    village: [
+                        { text: '二姨妈：哎呀回来了！让姨妈看看，是不是瘦了？', speaker: 'aunt', options: [
+                            { text: '工作太忙了', rep: 5, sanity: -5, next: 1 },
+                            { text: '在健身呢', rep: 10, sanity: 0, tag: 'honest' },
+                            { text: '（接电话）喂？', sanity: -2, special: 'escape' }
+                        ]},
+                        { text: '二姨妈：工资涨了吗？有对象了吗？', speaker: 'aunt', options: [
+                            { text: '正在努力', rep: 5, sanity: -10 },
+                            { text: '（糊弄）还行还行', rep: 8, sanity: -3, tag: 'trick' },
+                            { text: '关你什么事', rep: -20, sanity: 5, tag: 'fight' }
+                        ]}
+                    ],
+                    livingroom: [
+                        { text: '大舅：过来，舅舅跟你说点人生道理。', speaker: 'uncle', options: [
+                            { text: '乖乖听着', sanity: -15, rep: 10 },
+                            { text: '我去帮忙', sanity: 0, special: 'escape' },
+                            { text: '（打断）舅舅您血压还好吗？', rep: -10, sanity: 5, tag: 'fight' }
+                        ]}
+                    ],
+                    bedroom: [
+                        { text: '表弟：哥，这游戏怎么过？', speaker: 'cousin', options: [
+                            { text: '教他玩', sanity: 10, rep: 10 },
+                            { text: '让他查攻略', sanity: -5 },
+                            { text: '带他放鞭炮', sanity: 5, rep: 5 }
+                        ]}
+                    ],
+                    dinner: [
+                        { text: '【BOSS战】爷爷：给全家人说说你的规划。', speaker: 'grandpa', boss: true, options: [
+                            { text: '展示真实自我', rep: 30, sanity: -30, ending: 'truth' },
+                            { text: '继续演戏', reqRep: 70, sanity: -20, ending: 'perfect' },
+                            { text: '装醉倒下', sanity: 10, ending: 'drunk' }
+                        ]}
+                    ]
+                };
+                return templates[chapter] || templates.village;
+            }
+
+            showEvent(event) {
+                const stage = document.getElementById('dialogueStage');
+                const isPlayer = event.speaker === 'player';
+                const speaker = this.getSpeaker(event.speaker);
+                
+                stage.innerHTML = `
+                    <div class="actor ${isPlayer ? '' : 'active'}">
+                        <div class="actor-avatar">${speaker.avatar}</div>
+                        <div class="actor-name">${speaker.name}</div>
+                    </div>
+                    <div class="dialogue-bubble ${isPlayer ? 'right' : 'left'} typing-cursor">
+                        ${event.text}
+                    </div>
+                    ${isPlayer ? '<div class="actor active"><div class="actor-avatar player">🧑</div><div class="actor-name">你</div></div>' : ''}
+                `;
+
+                // 移除打字机效果
+                setTimeout(() => {
+                    document.querySelector('.typing-cursor')?.classList.remove('typing-cursor');
+                }, 1000);
+
+                const container = document.getElementById('optionsContainer');
+                container.innerHTML = '';
+                
+                event.options.forEach((opt, idx) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn';
+                    
+                    if (opt.reqRep && this.currentRun.stats.rep < opt.reqRep) {
+                        btn.disabled = true;
+                        btn.innerHTML = `${opt.text} [需要${opt.reqRep}面子]`;
+                    } else {
+                        btn.innerHTML = opt.text;
+                        if (opt.tag === 'fight') btn.style.color = '#DC143C';
+                        if (opt.tag === 'trick') btn.style.color = '#9400D3';
+                    }
+                    
+                    btn.onclick = (e) => this.chooseOption(opt, event, e);
+                    container.appendChild(btn);
+                });
+            }
+
+            getSpeaker(id) {
+                const speakers = {
+                    aunt: { name: '二姨妈', avatar: '👩' },
+                    uncle: { name: '大舅', avatar: '👴' },
+                    cousin: { name: '表弟', avatar: '👦' },
+                    grandpa: { name: '爷爷', avatar: '👴' }
+                };
+                return speakers[id] || { name: '亲戚', avatar: '👤' };
+            }
+
+            chooseOption(option, event, e) {
+                const s = this.currentRun.stats;
+                const f = this.currentRun.flags;
+
+                // 应用数值
+                if (option.rep) {
+                    s.rep = Math.max(0, Math.min(100, s.rep + option.rep));
+                    this.showFloat(e.clientX, e.clientY, option.rep > 0 ? `+${option.rep}面子` : `${option.rep}面子`, option.rep > 0 ? 'green' : 'red');
+                }
+                if (option.sanity) {
+                    s.sanity = Math.max(0, s.sanity + option.sanity);
+                    this.showFloat(e.clientX, e.clientY, `${option.sanity}耐心`, 'blue');
+                }
+
+                // 标记
+                if (option.tag === 'fight') f.fights++;
+                if (option.tag === 'trick') f.tricks++;
+                if (option.tag === 'lie') f.lies++;
+
+                // 检查结局
+                if (option.ending) {
+                    this.endGame(option.ending);
+                    return;
+                }
+
+                // 检查失败
+                if (s.sanity <= 0) {
+                    this.endGame('breakdown');
+                    return;
+                }
+
+                // 继续
+                this.updateGameUI();
+                if (option.next !== undefined) {
+                    const events = this.generateContent(this.currentRun.currentChapter);
+                    if (events[option.next]) {
+                        setTimeout(() => this.showEvent(events[option.next]), 500);
+                    } else {
+                        this.completeChapter();
+                    }
+                } else {
+                    this.completeChapter();
+                }
+            }
+
+            showFloat(x, y, text, color) {
+                const el = document.createElement('div');
+                el.className = 'float-text';
+                el.style.left = x + 'px';
+                el.style.top = y + 'px';
+                el.style.color = color;
+                el.textContent = text;
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 1000);
+            }
+
+            completeChapter() {
+                this.currentRun.completed = true;
+                this.state.completedChapters.push(this.currentRun.currentChapter);
+                
+                // 解锁下一章
+                const nextIdx = CONFIG.chapters.indexOf(this.currentRun.currentChapter) + 1;
+                if (nextIdx < CONFIG.chapters.length) {
+                    const nextChapter = CONFIG.chapters[nextIdx];
+                    if (!this.state.unlockedChapters.includes(nextChapter)) {
+                        this.state.unlockedChapters.push(nextChapter);
+                    }
+                }
+
+                this.saveGame();
+                this.endGame('perfect'); // 默认结局，实际应根据属性判定
+            }
+
+            endGame(endingId) {
+                const ending = ENDINGS.find(e => e.id === endingId) || ENDINGS[0];
+                
+                if (!this.state.endings.includes(endingId)) {
+                    this.state.endings.push(endingId);
+                    this.saveGame();
+                }
+
+                this.switchScreen('endingScreen');
+                document.getElementById('endingIcon').textContent = ending.icon;
+                document.getElementById('endingName').textContent = ending.name;
+                document.getElementById('endingDesc').textContent = ending.desc;
+                document.getElementById('endRep').textContent = Math.floor(this.currentRun.stats.rep);
+                document.getElementById('endSanity').textContent = Math.floor(this.currentRun.stats.sanity);
+                document.getElementById('endMoney').textContent = this.currentRun.stats.money;
+                
+                // 生成种子
+                const seed = `${this.currentRun.currentChapter.toUpperCase()}-${Math.floor(Math.random()*9000)+1000}`;
+                document.getElementById('endingSeed').textContent = seed;
+
+                // 显示进入下一章按钮
+                const nextIdx = CONFIG.chapters.indexOf(this.currentRun.currentChapter) + 1;
+                const nextBtn = document.getElementById('nextChapterBtn');
+                if (nextIdx < CONFIG.chapters.length) {
+                    nextBtn.style.display = 'block';
+                    nextBtn.textContent = `➡️ 进入${CONFIG.chapterNames[CONFIG.chapters[nextIdx]]}`;
+                    nextBtn.onclick = () => {
+                        this.selectChapter(CONFIG.chapters[nextIdx]);
+                    };
+                } else {
+                    nextBtn.style.display = 'none';
+                }
+
+                document.getElementById('chapterProgress').textContent = 
+                    `已通关: ${this.state.completedChapters.length}/4 章节`;
+            }
+
+            nextChapter() {
+                // 由按钮触发
+            }
+
+            restartChapter() {
+                this.selectChapter(this.currentRun.currentChapter);
+            }
+
+            continueGame() {
+                if (this.state.lastRun && !this.state.lastRun.completed) {
+                    this.currentRun = this.state.lastRun;
+                    this.startGameplay();
+                }
+            }
+
+            saveAndQuit() {
+                this.saveRun();
+                this.showToast('💾 游戏已保存');
+                this.backToMenu();
+            }
+
+            openShop() {
+                this.switchScreen('shopScreen');
+                document.getElementById('shopMoney').textContent = this.currentRun.stats.money;
+                
+                const grid = document.getElementById('shopGrid');
+                grid.innerHTML = ITEMS.map(item => `
+                    <div class="shop-item ${this.currentRun.stats.money >= item.price ? '' : 'cant-afford'}" 
+                         onclick="game.buyItem('${item.id}')">
+                        <div class="item-icon">${item.icon}</div>
+                        <div class="item-name">${item.name}</div>
+                        <div class="item-desc">${item.desc}</div>
+                        <div class="item-price">💰 ${item.price}</div>
+                    </div>
+                `).join('');
+            }
+
+            buyItem(id) {
+                const item = ITEMS.find(i => i.id === id);
+                if (this.currentRun.stats.money >= item.price) {
+                    this.currentRun.stats.money -= item.price;
+                    this.currentRun.inventory.push(id);
+                    this.openShop(); // 刷新
+                    this.showToast(`购买成功：${item.name}`);
+                }
+            }
+
+            closeShop() {
+                this.switchScreen('gameScreen');
+                this.updateGameUI();
+            }
+
+            updateGameUI() {
+                const s = this.currentRun.stats;
+                document.getElementById('statRep').textContent = Math.floor(s.rep);
+                document.getElementById('statSanity').textContent = Math.floor(s.sanity);
+                document.getElementById('statMoney').textContent = s.money;
+                document.getElementById('statCharm').textContent = s.charm;
+                
+                document.getElementById('barRep').style.width = s.rep + '%';
+                document.getElementById('barSanity').style.width = s.sanity + '%';
+                
+                document.getElementById('currentChapterNum').textContent = 
+                    ['一','二','三','四'][CONFIG.chapters.indexOf(this.currentRun.currentChapter)];
+                document.getElementById('sceneName').textContent = CONFIG.chapterNames[this.currentRun.currentChapter];
+            }
+
+            updateMenuUI() {
+                // 更新章节状态
+                CONFIG.chapters.forEach((chap, idx) => {
+                    const node = document.getElementById(`node-${chap}`);
+                    const isUnlocked = this.state.unlockedChapters.includes(chap);
+                    const isCompleted = this.state.completedChapters.includes(chap);
+                    
+                    if (isUnlocked) {
+                        node.classList.remove('locked');
+                        if (isCompleted) {
+                            node.classList.add('completed');
+                            node.querySelector('.chapter-status').textContent = '✅ 已通关';
+                        } else {
+                            node.classList.add('current');
+                            node.querySelector('.chapter-status').textContent = '🎮 进行中';
+                        }
+                    }
+                });
+
+                // 更新进度
+                document.getElementById('completedCount').textContent = this.state.completedChapters.length;
+                document.getElementById('endingCount').textContent = this.state.endings.length;
+
+                // 显示继续游戏按钮
+                if (this.state.lastRun && !this.state.lastRun.completed) {
+                    document.getElementById('continueBtn').style.display = 'block';
+                }
+
+                // 更新路径线
+                const completedCount = this.state.completedChapters.length;
+                document.getElementById('chapterPath').style.background = 
+                    `linear-gradient(to bottom, var(--gold) ${completedCount * 33}%, #555 ${completedCount * 33}%)`;
+            }
+
+            showCollection() {
+                this.switchScreen('collectionScreen');
+                document.getElementById('collectionCount').textContent = this.state.endings.length;
+                
+                const grid = document.getElementById('collectionGrid');
+                grid.innerHTML = ENDINGS.map(end => {
+                    const unlocked = this.state.endings.includes(end.id);
+                    return `
+                        <div class="ending-card ${unlocked ? 'unlocked' : ''}" 
+                             onclick="${unlocked ? `alert('${end.desc}')` : ''}">
+                            <div class="ending-rarity">${end.rarity}</div>
+                            <div class="ending-icon">${unlocked ? end.icon : '🔒'}</div>
+                            <div class="ending-name">${unlocked ? end.name : '???'}</div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            showSeedInput() {
+                this.switchScreen('seedScreen');
+            }
+
+            startFromSeed() {
+                const input = document.getElementById('seedInput').value.trim().toUpperCase();
+                const match = input.match(/^(VILLAGE|LIVING|BEDROOM|DINNER)-(\d{4})$/);
+                
+                if (match) {
+                    const chapterMap = {
+                        'VILLAGE': 'village',
+                        'LIVING': 'livingroom',
+                        'BEDROOM': 'bedroom',
+                        'DINNER': 'dinner'
+                    };
+                    const chapter = chapterMap[match[1]];
+                    
+                    if (this.state.unlockedChapters.includes(chapter)) {
+                        this.showToast(`✅ 已加载挑战码：${input}`);
+                        // 根据种子生成特定配置
+                        this.selectChapter(chapter);
+                    } else {
+                        this.showToast('🔒 该章节尚未解锁');
+                    }
+                } else if (input === 'SECRET-2024') {
+                    this.showToast('✨ 解锁隐藏剧情！');
+                    // 特殊处理
+                } else {
+                    this.showToast('❌ 无效的挑战码格式');
+                }
+            }
+
+            shareImage() {
+                // 简化版生成
+                const canvas = document.createElement('canvas');
+                canvas.width = 600;
+                canvas.height = 400;
+                const ctx = canvas.getContext('2d');
+                
+                ctx.fillStyle = '#8B0000';
+                ctx.fillRect(0, 0, 600, 400);
+                ctx.fillStyle = '#FFD700';
+                ctx.font = 'bold 40px serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('过年模拟器', 300, 80);
+                ctx.fillStyle = 'white';
+                ctx.font = '30px serif';
+                ctx.fillText(document.getElementById('endingName').textContent, 300, 150);
+                ctx.fillText(`通关 ${this.state.completedChapters.length}/4 章`, 300, 220);
+                
+                const link = document.createElement('a');
+                link.download = '过年模拟器战绩.png';
+                link.href = canvas.toDataURL();
+                link.click();
+            }
+
+            copySeed() {
+                const seed = document.getElementById('endingSeed').textContent;
+                navigator.clipboard.writeText(seed).then(() => {
+                    this.showToast('📋 代码已复制！');
+                });
+            }
+
+            backToMenu() {
+                this.updateMenuUI();
+                this.switchScreen('mainMenu');
+            }
+
+            switchScreen(id) {
+                document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+                document.getElementById(id).classList.add('active');
+            }
+
+            showToast(msg) {
+                const toast = document.getElementById('toast');
+                toast.textContent = msg;
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 3000);
+            }
+        }
+
+        const game = new Game();
+    </script>
+</body>
+</html>

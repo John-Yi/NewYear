@@ -1,0 +1,22 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 三姑 - 八卦的中年女性 -->
+  <circle cx="100" cy="100" r="90" fill="#FFE4E1" stroke="#8B4513" stroke-width="3"/>
+  <!-- 头发 -->
+  <ellipse cx="100" cy="60" rx="70" ry="40" fill="#2F4F4F" stroke="#333" stroke-width="2"/>
+  <!-- 眼睛（好奇） -->
+  <circle cx="70" cy="90" r="10" fill="#333"/>
+  <circle cx="130" cy="90" r="10" fill="#333"/>
+  <circle cx="73" cy="87" r="3" fill="#fff"/>
+  <circle cx="133" cy="87" r="3" fill="#fff"/>
+  <!-- 眉毛 -->
+  <path d="M 55 75 Q 70 70 85 75" stroke="#2F4F4F" stroke-width="3" fill="none"/>
+  <path d="M 115 75 Q 130 70 145 75" stroke="#2F4F4F" stroke-width="3" fill="none"/>
+  <!-- 嘴巴（微笑） -->
+  <path d="M 80 130 Q 100 145 120 130" stroke="#8B4513" stroke-width="3" fill="none"/>
+  <!-- 腮红 -->
+  <circle cx="50" cy="110" r="15" fill="#FFB6C1" opacity="0.5"/>
+  <circle cx="150" cy="110" r="15" fill="#FFB6C1" opacity="0.5"/>
+  <!-- 标签 -->
+  <rect x="50" y="160" width="100" height="30" fill="#8B0000" rx="5"/>
+  <text x="100" y="180" font-family="Arial" font-size="16" fill="#FFD700" text-anchor="middle">三姑</text>
+</svg>
